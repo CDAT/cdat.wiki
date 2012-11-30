@@ -1,3 +1,35 @@
+# All
+* CMake 2.8.9
+* Qt 4.7 or greater
+* gfortran 4.6 or greater
+
+# Mac
+## 10.8 (Mountain Lion) Specifics
+* Mountain Lion seems to put the SDk in a new location so please run:
+sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk /Developer/SDKs/MacOSX10.8.sdk
+* Install XQuartz: http://xquartz.macosforge.org/
+* create link as mentioned at: http://stackoverflow.com/questions/11924217/error-cannot-build-tcl-tk-apps-on-montain-lion-omnet
+* set the cmake flags: CMAKE_SHARED_LINKER_FLAGS to -headerpad_max
+* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710
+
+# Linux
+The following are listed with their ubunutu names, but apply to all Linux distributions
+
+* libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available form the binaries website)
+* libpng-dev
+* libxml2-dev
+* libxslt2-dev
+* xorg-dev
+* sqlite3
+* libsqlite3-dev
+* libbz2-dev
+* libgdbm-dev
+* libxt-dev
+* openssl-dev
+* gfortran
+* g++
+* qt4-dev-tools
+* Probably a few more, let us know if you run into one.
 ## Ubuntu
 ### Ubuntu 12.04
 1. libbz2-dev - required for scirun at compile time or you get:
