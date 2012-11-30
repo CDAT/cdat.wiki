@@ -11,6 +11,7 @@
 
 * Install XQuartz: http://xquartz.macosforge.org/
 * create link as mentioned at: http://stackoverflow.com/questions/11924217/error-cannot-build-tcl-tk-apps-on-montain-lion-omnet
+`sudo ln -s /opt/X11/include/X11 /usr/include`
 * set the cmake flags: CMAKE_SHARED_LINKER_FLAGS to -headerpad_max
 * Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710
 
