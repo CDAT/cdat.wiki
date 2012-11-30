@@ -6,7 +6,9 @@
 # Mac
 ## 10.8 (Mountain Lion) Specifics
 * Mountain Lion seems to put the SDk in a new location so please run:
-sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk /Developer/SDKs/MacOSX10.8.sdk
+
+`sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
+
 * Install XQuartz: http://xquartz.macosforge.org/
 * create link as mentioned at: http://stackoverflow.com/questions/11924217/error-cannot-build-tcl-tk-apps-on-montain-lion-omnet
 * set the cmake flags: CMAKE_SHARED_LINKER_FLAGS to -headerpad_max
