@@ -60,5 +60,3 @@ compilation terminated.
 ## SUSE
 
 ## Fedora
-
-## Mac
