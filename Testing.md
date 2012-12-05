@@ -59,7 +59,8 @@ github in the usual way.
 
 ## Existing Tests
 
-1. successful build - indicated by 0 errors in the build Errors column of cdash
+0. successful build - indicated by 0 errors in the build Errors column of cdash.
+The results of any of the remaining test are in the dashboard's Test:Pass|Fail columns. Click on the number of Passing/Failing tests to see details.
 2. run_uvcdat - starts and quits the uvcdat GUI to verify that the built program will run
 3. cdms_test - uses the VCS mesh fill operator to plot the testnc.nc file to verify we can do something meaningful
 4. cdms_verify - runs cdms_test and compares the produced image against a known good result to verify that we are doing it correctly
