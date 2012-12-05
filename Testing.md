@@ -28,7 +28,7 @@ The dashboard submitters run jobs that run the cmake script located in the UVCDA
 
 > "improve_build;kargad_maclion;krishna.cmake" 2>&1 /Users/demarle/Desktop/cdatcdash.log
 
-Other dashboard submitters choose to run top level scripts which encapsulate most of the above into a shorter cron entry. The important features though are the same. The job must run at a particular time (5 AM above), set up all of the system paths needed to run uvcdat unattended, and then run UVCDAT's **dashboard.cmake** script via **ctest -S** and give it a git branch name such as **improve_build**, a submitting machine name such as **kargad_maclion**, and a sample customization script name such as **krishna.cmake** (which you can find in CMake/dashboards/).
+Other dashboard submitters choose to run top level scripts which encapsulate most of the above into a shorter cron entry. The important features though are the same. The job must run at a particular time (5 AM above), set up all the environment needed to run uvcdat unattended, and run UVCDAT's **dashboard.cmake** script via **ctest -S** and give it a git branch name such as **improve_build**, a submitting machine name such as **kargad_maclion**, and a sample customization script name such as **krishna.cmake** (which you can find in CMake/dashboards/).
 
 The tests can run arbitrary scripts and executables.
 It is anticipated that most of our tests will make use of UVCDAT's provenance based architecture to play back recorded actions taken in the UVCDAT GUI. To play back a recorded action we run uvcdat in scripted mode via:
@@ -59,10 +59,10 @@ github in the usual way.
 
 ## Existing Tests
 
-successful build - indicated by 0 errors in the build Errors column of cdash
-run_uvcdat - starts and quits the uvcdat GUI to verify that the built program will run
-cdms_test - uses the VCS mesh fill operator to plot the testnc.nc file to verify we can do something meaningful
-cdms_verify - runs cdms_test and compares the produced image against a known good result to verify that we are doing it correctly
+1. successful build - indicated by 0 errors in the build Errors column of cdash
+2. run_uvcdat - starts and quits the uvcdat GUI to verify that the built program will run
+3. cdms_test - uses the VCS mesh fill operator to plot the testnc.nc file to verify we can do something meaningful
+4. cdms_verify - runs cdms_test and compares the produced image against a known good result to verify that we are doing it correctly
 
 ## Test Wish List
 
