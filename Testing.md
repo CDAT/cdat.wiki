@@ -68,3 +68,8 @@ The results of any of the remaining test are in the dashboard's Test:Pass|Fail c
 ## Test Wish List
 
 ?
+* uvcdat basic import test: just try to import a lot of key modules (numpy, cdms2, cdtime, genutil, vcs, matplotlib) and others to make sure they are available and do not miss any supporting library
+* cdms2 basic read test (no plots): import cdms2, open a file from sample_data, check that expected variables are here, read a subset of a masked variable, check the shape, the range and the number of unmasked points
+* cdms2 basic write test: create a dummy variable with a time axis, write it to a file. Reopen and add one time step. Reopen and alter part of the file using a file variable
+* vcs bg mode test: check that you can create a plot in bg=1 mode
+* vcs projections test: check that you can make plots with at least 3 projection types (linear, mollweide, polar)
