@@ -12,7 +12,7 @@
 
 > git add 'new file1' 'new file2' 'old file1'
 
-> 'Commit your changes'
+> git commit -m "your_message"
 
 ### And when ready do:
 > git checkout your_branch_name <if not on the branch already>
