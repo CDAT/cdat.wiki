@@ -1,6 +1,6 @@
-## Any new feature / bug fix should be addressed in a topic branch. To create a topic branch do:
-### git fetch origin --prune
-### git checkout master
+### Any new feature / bug fix should be addressed in a topic branch. To create a topic branch do:
+#### git fetch origin --prune
+#### git checkout master
 ### git reset --hard origin/master
 ### git checkout -b bug_number_some_short_description 
 ### <Make changes, add new files> 
