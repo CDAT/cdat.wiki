@@ -10,9 +10,9 @@
 
 > <Make changes, add new files> 
 
-> git add <new file1> <new file2> <old file1>
+> git add 'new file1' 'new file2' 'old file1'
 
-> <Commit your changes>
+> 'Commit your changes'
 
 ### And when ready do:
 > git checkout your_branch_name <if not on the branch already>
