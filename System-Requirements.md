@@ -35,7 +35,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * Probably a few more, let us know if you run into one.
 ## Ubuntu
 ### Ubuntu 12.04
-1. libbz2-dev - required for scirun at compile time or you get:
+1. libbz2-dev - required for scirun at compile time or, at runtime you will get:
 
 /Builds/CDAT/install/vistrails/vistrails/core/packagemanager.py, line 530
 Initialization of package <codepath scikit_learn> failed and will be disabled
@@ -45,8 +45,6 @@ Traceback (most recent call last):
 File "/Builds/CDAT/install/vistrails/vistrails/core/modules/package.py", line 260, in _import
     (name, globals, locals, fromlist, level))
 ImportError: No module named bz2
-
-at runtime when uvcdat starts up.
 
 2. libxi-dev - required for VisIt at compile time, or you get
 
