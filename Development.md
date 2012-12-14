@@ -5,13 +5,13 @@
 ##### git checkout -b bug_number_some_short_description 
 ##### <Make changes, add new files> 
 ##### git add <new file1> <new file2> <old file1>
-##### <Commit your changes> >
+##### <Commit your changes>
 
-## And when ready do:
+### And when ready do:
 ##### git checkout your_branch_name <if not on the branch already>
 ##### git push origin HEAD
 
-## Also merge the branch to next for nightly testing
+### Also merge the branch to next for nightly testing:
 ##### git fetch origin --prune
 ##### git checkout next
 ##### git reset --hard origin/next
