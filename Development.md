@@ -2,7 +2,9 @@
 
 ## First of all create a clone of the master repo and add a remote for the devel repo
 > git clone git@github.com:UV-CDAT/uvcdat.git
+
 > git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
+
 > git checkout -b devel-master devel/master
 
 ### Any new feature / bug fix should be addressed in a topic branch or even better from your own topic fork. 
