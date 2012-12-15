@@ -5,6 +5,7 @@
 
 # Mac
 ## 10.8 (Mountain Lion) Specifics
+* XCode
 * Mountain Lion seems to put the SDk in a new location so please run:
 
 `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
