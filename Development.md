@@ -1,12 +1,20 @@
-## Develop code using GIT
-### Any new feature / bug fix should be addressed in a topic branch. To create a topic branch do:
+# Develop code using GIT
+
+## First of all create a clone of the master repo and add a remote for the devel repo
+> git clone git@github.com:UV-CDAT/uvcdat.git
+> git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
+> git checkout -b devel-master devel/master
+
+### Any new feature / bug fix should be addressed in a topic branch or even better from your own topic fork. 
+
+#### To create a topic branch do:
 > git fetch origin --prune
 
 > git checkout master
 
 > git reset --hard origin/master
 
-> git checkout -b bug_number_some_short_description 
+> git checkout -b bug_number_some_short_description origin/master
 
 > <Make changes, add new files> 
 
@@ -17,15 +25,15 @@
 ### And when ready do:
 > git checkout your_branch_name <if not on the branch already>
 
-> git push origin HEAD
+> git push devel HEAD # Or replace devel with your fork/remote name
 
-### Also merge the branch to next for nightly testing:
-> git fetch origin --prune
+### Also merge the branch to devel for nightly testing:
+> git fetch devel --prune
 
-> git checkout next
+> git checkout devel-master
 
-> git reset --hard origin/next
+> git reset --hard devel/master
 
-> git merge --no-ff origin/your_branch_name
+> git merge --no-ff devel/your_branch_name   # devel could be your own fork here!
 
-> git push origin HEAD
+> git push devel HEAD
