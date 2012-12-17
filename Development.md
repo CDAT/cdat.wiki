@@ -1,13 +1,14 @@
 # Develop code using GIT
 
-## First of all create a clone of the master repo and add a remote for the devel repo
+### 1) First of all create a clone of the master repo, where proven code is, and add a remote for the devel repo, where new code is tested.
+
 > git clone git@github.com:UV-CDAT/uvcdat.git
 
 > git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
 
 > git checkout -b devel-master devel/master
 
-### Any new feature / bug fix should be addressed in a topic branch or even better from your own topic fork. 
+### 2) Any new feature / bug fix should be addressed in a topic branch or even better from your own topic fork. This topic will begin life as origin/master and end up being merged into devel/master (the old next).
 
 #### To create a topic branch do:
 > git fetch origin --prune
@@ -24,18 +25,31 @@
 
 > git commit -m "your_message"
 
-### And when ready do:
+### 3) When ready to share your change with the world do:
 > git checkout your_branch_name <if not on the branch already>
 
-> git push devel HEAD # Or replace devel with your fork/remote name
+> git push devel your_branch_name
 
-### Also merge the branch to devel for nightly testing:
+### 4) Next merge the branch to devel for nightly testing:
 > git fetch devel --prune
 
-> git checkout devel-master
+> git checkout -b devel-master devel/master
 
 > git reset --hard devel/master
 
 > git merge --no-ff devel/your_branch_name   # devel could be your own fork here!
 
-> git push devel HEAD
+> git push devel HEAD:master
+
+### 5) If the dashboards turn up issues and you need to make additional changes, continue from
+your topic and merge back into devel.
+
+> git checkout -b your_branch_name devel/your_branch_name 
+
+> make changes
+
+> git commit -m "description of changes"
+
+> git push devel/your_branch_name
+
+> go back to step 4
