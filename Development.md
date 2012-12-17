@@ -41,8 +41,7 @@
 
 > git push devel HEAD:master
 
-### 5) If the dashboards turn up issues and you need to make additional changes, continue from
-your topic and merge back into devel.
+### 5) If the dashboards turn up issues and you need to make additional changes, continue from your topic and merge back into devel.
 
 > git checkout -b your_branch_name devel/your_branch_name 
 
