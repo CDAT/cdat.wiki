@@ -6,10 +6,6 @@
 
 > git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
 
-> git fetch devel --prune
-
-> git checkout -b devel-master devel/master
-
 ### 2) Any new feature / bug fix should be addressed in a topic branch or even better from your own topic fork. This topic will begin life as origin/master and end up being merged into devel/master (the old next).
 
 #### To create a topic branch do:
