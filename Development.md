@@ -31,7 +31,9 @@
 ### 4) Next merge the branch to devel for nightly testing:
 > git fetch devel --prune
 
-> git checkout -b devel-master devel/master
+> git checkout -b devel-master devel/master (Only if you never checked out devel-master before)
+or
+> git checkout devel-master (If you have checked out devel-master before)
 
 > git reset --hard devel/master
 
