@@ -2,7 +2,9 @@
 
 ### 1) First of all create a clone of the master repo, where proven code is, and add a remote for the devel repo, where new code is tested.
 
-> git clone git@github.com:UV-CDAT/uvcdat.git
+> git clone git@github.com:UV-CDAT/uvcdat.git source
+
+> cd source
 
 > git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
 
