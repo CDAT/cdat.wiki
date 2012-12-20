@@ -6,11 +6,15 @@
 
 > cd source
 
-> git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git (If you are one of the developer)
+If you are a developer with write permission:
 
-or 
+> git remote add devel git@github.com:UV-CDAT/uvcdat-devel.git
 
-> git remote add devel git://github.com/UV-CDAT/uvcdat-devel.git (If you are one of the user who do not have write permissions)
+or if you are a regular user w/o write permission that just wants to test the latest goodies:
+
+> git remote add devel git://github.com/UV-CDAT/uvcdat-devel.git
+
+After that keep going as follow:
 
 > git fetch --all
 
