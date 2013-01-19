@@ -33,6 +33,9 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * gfortran
 * g++
 * qt4-dev-tools
+* tcl-dev
+* tk-dev
+* libgdbm-dev
 * Probably a few more, let us know if you run into one.
 ## Ubuntu
 ### Ubuntu 12.04
