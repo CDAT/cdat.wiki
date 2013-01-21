@@ -42,20 +42,31 @@ It is anticipated that most of our tests will make use of UVCDAT's provenance ba
 To make a new test:
 
 1. Record a visualization:
-Take some actions. In the vistrails pipeline browser add aliases to any filenames you load so that we don't try to load full paths in your personal file system. In the vistrails history browser add a tag for the particular state that you want to play back. From the file menu save the vistrail.
-2. Run UVCDAT and load the vistrail and ensure that you can play back the state.
-3. Run it through the script interface described above as well.
-4. Add a new call to "add_test" to
+Take some actions. 
+2. Create aliases for any filenames you load so that we don't try to load full paths in your personal file system but instead can script a relative position to the cdat built to load them from.
+   a. Vistrails->Builder
+   b. Select CDMSVariable module, click configure
+   c. In the Module Information tab, click on word "File" in the "file" parameter entry.
+   d. Enter a parameter alias such as "datafile" in the Set Parameter popup dialog box
+3. Create a tag for the current state so that we can play it back by name from script mode.
+   a. Vistrails->Builder
+   b. History tab
+   c. Enter tag name such as "demonstrate_FOO" in the Tag field on the Properties tab.
+4. From the file menu of the main uvcdat gui, click save project to save the vistrail in a file such as "testFOO.vt" in the source/testing directory.
+5. Run UVCDAT and load the vistrail and ensure that you can play back the state.
+6. Run it through the script interface described above as well.
+   "cd install; bin/uvcdat -b "testFOO.vt:demonstrate_FOO -a datafile="filename.nc"
+7. Add a new call to "add_test" to
 ${SRC}/testing/uvcdat/CMakeLists.txt, giving it your script and tag
 name, your aliased datafile name, and a image result filename.
-5. Run your test by compiling and running "ctest -V".
-6. Copy the generated test image file from
+8. Run your test by compiling and running "ctest -V".
+9. Copy the generated test image file from
 ${BLD}/Testing/Temporary/testname.pngstripped.png to ${SRC}/testing/uvcdat/testname.png .
-7. Rerun you test and make sure it passes locally.
-8. Commit the modified CMakeList.txt file, your vistrail, the new
+10. Rerun you test and make sure it passes locally.
+11. Commit the modified CMakeList.txt file, your vistrail, the new
 baseline image and any new data files required, and push it all to
 github in the usual way.
-9. Watch the nightly dashboards to see if the test fails on any other platforms.
+12. Watch the nightly dashboards to see if the test fails on any other platforms.
 
 ## Existing Tests
 
