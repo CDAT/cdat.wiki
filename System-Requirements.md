@@ -61,7 +61,22 @@ compilation terminated.
 
 ## RedHat
 
-## CenOS
+## CentOS
+### CentOS 6.3
+ * bzip2-devel
+ * dbus-devel
+ * dbus-c++-devel
+ * dbus-glib-devel
+ * gtkglext-devel
+ * mesalibGL
+ * mesalibGLU
+ * openGL
+ * gstreamer-devel
+ * gstreamer-plugins-base*devel
+ * gstreamer-plugins-bad*devel
+ * gstreamer-plugins-good*devel
+ * libcurl4
+ * openssl-devel
 
 ## SUSE
 
