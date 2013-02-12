@@ -4,6 +4,10 @@
 * gfortran 4.6 or greater
 
 # Mac
+## All Versions
+ * Fink/MacPort
+   Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
+
 ## 10.8 (Mountain Lion) Specifics
 * XCode
 * Mountain Lion seems to put the SDk in a new location so please run:
