@@ -7,6 +7,9 @@
 ## All Versions
  * Fink/MacPort
    Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
+The safest way to proceed is to actually move /sw before building UVCDAT.
+`sudo mv /sw /sw_back`
+
 
 ## 10.8 (Mountain Lion) Specifics
 * XCode
