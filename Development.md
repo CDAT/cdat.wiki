@@ -65,6 +65,6 @@ or
 
 > git commit -m "description of changes"
 
-> git push devel/your_branch_name
+> git push devel your_branch_name
 
 > go back to step 4
