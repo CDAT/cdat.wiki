@@ -4,6 +4,7 @@
 * gfortran 4.6 or greater
 
 # Mac
+
 ## All Versions
  * Fink/MacPort
    Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
@@ -12,6 +13,7 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 
 
 ## 10.8 (Mountain Lion) Specifics
+
 * XCode
 * Mountain Lion seems to put the SDk in a new location so please run:
 
@@ -46,7 +48,9 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * libdb4.8-dev
 * Probably a few more, let us know if you run into one.
 ## Ubuntu
+
 ### Ubuntu 12.04
+
 1. libbz2-dev - required for scirun at compile time or, at runtime you will get:
 
 /Builds/CDAT/install/vistrails/vistrails/core/packagemanager.py, line 530
