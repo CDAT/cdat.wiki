@@ -63,8 +63,17 @@ ImportError: No module named bz2
 /Builds/CDAT/UVCDAT/builds/next/UVCDAT-Nightly-x86_64/build/VisIt/third_party_builtin/slivr/slivr/VideoCardInfo.c:45:35: fatal error: X11/extensions/XInput.h: No such file or directory
 compilation terminated.
 
-### Ubuntu 10.10
-### Ubuntu 10.04
+### Ubuntu 13.04
+
+In 1.3.1 VisIt will fail from your <BUILD> directory do:
+`cd build/VisIt
+vi CMakeLists.txt`
+after line 563:
+`VIST_3RDPARTY_VAR(QT_BIN ....`
+add
+`SET(QT_BIN /usr/bin)`
+save 
+return to your <BUILD> directory and rerun make
 
 ## RedHat
 
