@@ -28,7 +28,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available form the binaries website)
 * libpng-dev
 * libxml2-dev
-* libxslt2-dev
+* libxslt-dev
 * xorg-dev
 * sqlite3
 * libsqlite3-dev
