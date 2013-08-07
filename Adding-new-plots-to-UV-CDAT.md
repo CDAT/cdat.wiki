@@ -1,5 +1,7 @@
 In this tutorial we show how to add a new plot to UV-CDAT.
 
+![Pipeline Execution results](http://i.imgur.com/MOELUdj.jpg)
+
 # Prerequisites
 * Working installation of UVCDAT 1.3 or greater
 * VisTrails submodule updated to branch uvcdat-next (this will likely not be necessary in UVCDAT 1.4 and later)
