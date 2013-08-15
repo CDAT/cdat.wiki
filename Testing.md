@@ -59,7 +59,7 @@ Take some actions.
 7. Add a new call to "add_test" to
 ${SRC}/testing/uvcdat/CMakeLists.txt, giving it your script and tag
 name, your aliased datafile name, and a image result filename.
-8. Run your test by compiling and running "ctest -V" (to just run your test instead of all of them, use "ctest -V -R <name_of_your_test>").
+8. Run your test by compiling and running "ctest -V" (to just run your test instead of all of them, use "ctest -V -R \<name_of_your_test\>").
 9. Copy the generated test image file from
 ${BLD}/Testing/Temporary/testname.pngstripped.png to ${SRC}/testing/uvcdat/testname.png .
 10. Rerun you test and make sure it passes locally.
