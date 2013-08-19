@@ -14,7 +14,7 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 
 ## 10.8 (Mountain Lion) Specifics
 
-* XCode
+* XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools").
 * Mountain Lion seems to put the SDk in a new location so please run:
 
 `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
