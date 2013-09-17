@@ -13,7 +13,8 @@ To install CDAT under /blabla directory:
 * Make sure to have --enable-framework= to match --prefix=
 * 10.6 make sure you download 64bit version of Qt
 * Qt args:
-  * --with-qt-bin=/usr/bin --with-qt-lib=/Library/Frameworks --with-qt-inc=/Library/Frameworks
+
+        --with-qt-bin=/usr/bin --with-qt-lib=/Library/Frameworks --with-qt-inc=/Library/Frameworks
 
 ####Linux
 
@@ -32,7 +33,7 @@ To install CDAT under /blabla directory:
 
 * Correct qt args are:
 
-    --with-qt-bin=/usr/bin --with-qt-lib=/usr/lib --with-qt-inc=/usr/include/qt4
+        --with-qt-bin=/usr/bin --with-qt-lib=/usr/lib --with-qt-inc=/usr/include/qt4
 
 ####Externals Dependencies
 
