@@ -2,7 +2,7 @@
 ###This wiki is to help the [UVCDAT](http://uvcdat.llnl.gov) teams to communicate.###
 **Looking for help, have questions?** [SupportForum](askbot-uvcdat.llnl.gov)
 
-####Starting Points:
+####Starting Points
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)
 * [Installing UV-CDAT](https://github.com/UV-CDAT/uvcdat/wiki/Building-UVCDAT)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
