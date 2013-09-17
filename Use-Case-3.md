@@ -1,4 +1,3 @@
-##Use Case 3
 ###Compute ensemble mean
 
 **Use Case**: Compute ensemble mean    
