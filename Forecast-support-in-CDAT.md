@@ -51,4 +51,5 @@ From the source code, here is a description of all the ways you can initialize a
       3. An optional path for the data files; use this if the xml file contains filenames without complete paths.
          As for the forecast class, this opens files when initiated, so when you are finished with the forecasts, 
          you should close the files by calling forecasts.close() .
-        Please direct questions, bug reports, feature requests, etc. to Jeff Painter at PCMDI, Lawrence Livermore National Laboratory.
+         Please direct questions, bug reports, feature requests, etc. to Jeff Painter at PCMDI,
+         Lawrence Livermore National Laboratory.
