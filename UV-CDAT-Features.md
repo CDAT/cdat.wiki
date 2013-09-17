@@ -9,8 +9,7 @@
 * Colormap editors
 * Map projections
 * Template editor for plot annotation
-* Multiple 1D/2D/3D visualizations (e.g., VCS, VTK, [ParaView]()
-  
+* Multiple 1D/2D/3D visualizations (e.g., VCS, VTK, [ParaView]()  
 * 3D samples of visualizations:
     * Glyph Slicer
     * Glyph Volume
@@ -42,7 +41,6 @@
   * [VisIt]()
     * Contour
     * [PseudoColor]()
-
 * Custom Visualizations/Analysis:
   * Wheeler Kiladis
   * Thermodynamic Diagrams (skewT plots)
