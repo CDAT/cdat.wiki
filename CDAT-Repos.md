@@ -8,7 +8,7 @@
 
 **[Qt](mailto:git@uv-cdat.llnl.gov)**
 
-  git clone git@uv-cdat.llnl.gov/cdat/Qt/cdat.git
+    git clone git@uv-cdat.llnl.gov/cdat/Qt/cdat.git
 
 
 **[CMake](mailto:git@uv-cdat.llnl.gov)**
