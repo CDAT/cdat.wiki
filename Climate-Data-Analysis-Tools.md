@@ -1,5 +1,5 @@
 * CDAT install: [Building CDAT](https://github.com/UV-CDAT/uvcdat/wiki/Building-CDAT)
-* Reporting a bug to Bugzilla [http://uv-cdat.llnl.gov/bugzilla](http://uv-cdat.llnl.gov/bugzilla)
+* Reporting a bug to Bugzilla: [http://uv-cdat.llnl.gov/bugzilla](http://uv-cdat.llnl.gov/bugzilla)
 * ESMF and LibCF regridding facility in CDAT: [https://ice.txcorp.com/trac/modave/wiki/regrid](https://ice.txcorp.com/trac/modave/wiki/regrid)
-* Support for distributed arrays in CDAT:[https://ice.txcorp.com/trac/modave/wiki/DistArrays](https://ice.txcorp.com/trac/modave/wiki/DistArrays)
+* Support for distributed arrays in CDAT: [https://ice.txcorp.com/trac/modave/wiki/DistArrays](https://ice.txcorp.com/trac/modave/wiki/DistArrays)
 * CDAT core parallelization: [Uses Cases For Parallelization](https://github.com/UV-CDAT/uvcdat/wiki/Uses-Cases-For-Parallelizing)
