@@ -6,13 +6,12 @@ Example:
     <diagnostic 
       author="PCMDI's software team" 
       programminglanguage="Python" 
-      type="class" 
-      url="http://cdat.sf.net" 
+      type="class" url="http://cdat.sf.net">" 
       version="5.0.0.alpha7" 
       codepath="vcs.Canvas.Canvas"
     >
 
-I also added a **required** attribute to the input elements in '<input> </input>' to specify if an input is required for the method to be executed.     
+I also added a **required** attribute to the input elements in *<input> </input>* to specify if an input is required for the method to be executed.     
 Example:
 
     <input>
