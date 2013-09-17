@@ -3,5 +3,5 @@
 * [Paraview Group](https://github.com/UV-CDAT/uvcdat/wiki/Paraview-Group)
 * [Proposalone Group](https://github.com/UV-CDAT/uvcdat/wiki/Proposal-Group)
 * [R Users Group](https://github.com/UV-CDAT/uvcdat/wiki/R-Group)
-* [Visit Group]()
-* [Vistrails Group]()
+* [Visit Group](https://github.com/UV-CDAT/uvcdat/wiki/VisIt-Group)
+* [Vistrails Group](https://github.com/UV-CDAT/uvcdat/wiki/Vistrails-Group)
