@@ -4,13 +4,14 @@ The installation on Titan includes pre-built Python scripts that do image output
 
 ---
 
-Edit conflict - other version:
+**Edit conflict** - other version:
 
 * Additionally, other Python scripts can easily be generated. See the   UV-CDAT STP Wiki document for more information on that.[Paraview STP Page](https://docs.google.com/a/kitware.com/document/d/1KE-yu9NnhcrR6YI6HxLTsysscxCfXXoa1yyZmY0It-0/edit?usp=drive_web)
 
 ---
 
-Edit conflict - your version:
+**Edit conflict** - your version:
+
 * Additionally, other Python scripts can easily be generated. See the UV-CDAT STP Wiki document for more information on that. [UV-CDAT STP Page](https://docs.google.com/a/kitware.com/document/d/1KE-yu9NnhcrR6YI6HxLTsysscxCfXXoa1yyZmY0It-0/edit?usp=drive_web)
 
 ---
