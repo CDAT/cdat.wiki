@@ -59,7 +59,9 @@
 * yasm 1.2.0
 * zlib 1.2.7 (can also choose 1.2.3 or 1.2.5)
 * zmq 2.2.0
-* 1.0.alpha
+
+####1.0.alpha
+
 * Python 2.7.2
 * Cython 0.15
 * Pmw 1.3.2
