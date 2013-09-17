@@ -1,4 +1,4 @@
-<img src="uvcdat.llnl.gov/media/images/UseCaseDiagram2.jpg">
+<img src="http://uvcdat.llnl.gov/media/images/UseCaseDiagram2.jpg">
 
 1. [High spatial resolution, parallel, image sequence production](https://github.com/UV-CDAT/uvcdat/wiki/Use-Case-1)
 2. [High spatial resolution, parallel, time average](https://github.com/UV-CDAT/uvcdat/wiki/Use-Case-2)
