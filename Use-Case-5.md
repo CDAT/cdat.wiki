@@ -16,7 +16,7 @@ Repeat the first part of the process for computing the climatology, obtaining th
 5. remove climatology from #4
 6. dump out result
 
-**Difficulties: 
+**Difficulties**: 
 
 * Time bounds matter!
 * Missing values!
