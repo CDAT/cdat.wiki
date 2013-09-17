@@ -11,7 +11,7 @@ Example:
       codepath="vcs.Canvas.Canvas"
     >
 
-I also added a **required** attribute to the input elements in *<input> </input>* to specify if an input is required for the method to be executed.     
+I also added a **required** attribute to the input elements in `<input> </input>` to specify if an input is required for the method to be executed.     
 Example:
 
     <input>
