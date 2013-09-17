@@ -11,7 +11,7 @@
 * Template editor for plot annotation
 * Multiple 1D/2D/3D visualizations (e.g., VCS, VTK, [ParaView]()
   
-  * 3D samples of visualizations:
+* 3D samples of visualizations:
     * Glyph Slicer
     * Glyph Volume
     * Hovmuller Slicer
@@ -23,7 +23,7 @@
     * Streamline Slicer
     * Volume Renderer
     * Volume Renderer with Slicer
-  * 2D samples of visualizations:
+* 2D samples of visualizations:
     * Taylor Diagrams
     * isofill
     * boxfill
@@ -31,7 +31,7 @@
     * isolines (with streamlines)
     * vectors
     * histograms
-  * 1D sample of visualizations:
+* 1D sample of visualizations:
     * Y(x) vs x
     * X(y) vs y
     * X vs Y
@@ -95,20 +95,20 @@
 * Template editor for plot annotation
 * Multiple 1D/2D/3D visualizations (e.g., VCS, VTK, [ParaView]())
   
-  * 3D samples of visualizations:
+* 3D samples of visualizations:
     * 3D Hoffmuller
     * 3D volume slicer
     * 3D vector plot
     * 3D volume isosurface
     * 3D volume rendering
-  * 2D samples of visualizations:
+* 2D samples of visualizations:
     * Taylor Diagrams
     * isofill
     * boxfill
     * meshfill (curvilinear grids for example)
     * isolines (with streamlines)
     * vectors
-  * 1D sample of visualizations:
+* 1D sample of visualizations:
     * Y(x) vs x
     * X(y) vs y
     * X vs Y
