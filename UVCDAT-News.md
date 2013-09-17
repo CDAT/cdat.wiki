@@ -16,4 +16,4 @@ The installation on Titan includes pre-built Python scripts that do image output
 
 ---
 
-End of edit conflict
+**End of edit conflict**
