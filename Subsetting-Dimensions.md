@@ -10,8 +10,8 @@ Method 1: Edit the "longitude" dimensions coordinate value entry window. In the 
 Remember: the text string represents first : last by stride.    
 Method 2: Select the arrow button to the right of the "latitude" entry window. Select the -70 value in the item list to get the first or single value. Repeat the process and select 70. This will complete the range for the "latitude" dimension (i.e., "-70 : 70 by 1") . See images below.    
 
-<img src="http://uvcdat.llnl.gov/media/images/wiki/vcdatsel1.png">    
- 
+<img src="http://uvcdat.llnl.gov/media/images/wiki/vcdatsel1.png">
+<img src="http://uvcdat.llnl.gov/media/images/wiki/vcdatsel2.png">    
 Method 3: For the time dimension, move the top slider to "1982-1-1 0:0" to set the first value and the bottom slider to "1984-12-1 0:0" to set the last value. The first values under the sliders represent the first value (i.e., 1982-1-1 0:0) and the second value under the sliders represent the second or last value (i.e., 1984-12-1 0:0). These values are dynamically updated as the sliders move.    
 
 <img src="http://uvcdat.llnl.gov/media/images/wiki/vcdatsubtime.png">    
