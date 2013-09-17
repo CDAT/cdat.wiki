@@ -1,5 +1,5 @@
 ##Welcome to the uvcdat wiki!
-###This wiki is to help the [UVCDAT]()(http://uvcdat.llnl.gov) teams to communicate.###
+###This wiki is to help the [UVCDAT](http://uvcdat.llnl.gov) teams to communicate.###
 **Looking for help, have questions?** [SupportForum](askbot-uvcdat.llnl.gov)
 
 ####Interesting starting points:
