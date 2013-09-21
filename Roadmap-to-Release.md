@@ -1,5 +1,5 @@
 ##2.0
-####Release Planned: 1st Quarter 2014
+###Release Planned: 1st Quarter 2014
 * Add OpenGIS to display observational and point data.
 * [ParaView]:
   * Produce more plot types
