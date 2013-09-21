@@ -4,7 +4,8 @@
 * [ParaView]:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
-* Better Binaries System (dmg, rpms, deb, etc...)
+* DV3D: 
+  * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)* Better Binaries System (dmg, rpms, deb, etc...)
 * Windows Support ????
 
 ##1.4
@@ -16,8 +17,7 @@
 * UV-CDAT Lite (various build levels)
 * Add more system tests 
 * More preferences in the GUI (e.g., ability to set the font size, producing [YouTube](http://www.youtube.com/channel/UCi08s8xII45WKWrfl96eMWA) movies, etc.)
-* DV3D: 
-  * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)
+
 
 ##1.3 Maintenance Release
 ###Release planned April 29th 2013 (code freeze April 22th 2013)
