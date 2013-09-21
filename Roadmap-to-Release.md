@@ -1,18 +1,23 @@
+###2.0
+#####Release Planned: 1st Quarter 2014
+* Add OpenGIS to display observational and point data.
+* [ParaView]:
+  * Produce more plot types
+  * Improve integration with CDMS variable in parallel
+* Better Binaries System (dmg, rpms, deb, etc...)
+* Windows Support ????
+
 ###1.4
-####Release planned: Early August 2013
+####Release planned: Fall 2013
 
 * Parallel regridding from GUI
 * Add 1D and 2D VCS Animations
 * Better documentation
-* UV-CDAT Lite
+* UV-CDAT Lite (various build levels)
 * Add more system tests 
 * More preferences in the GUI (e.g., ability to set the font size, producing [YouTube](http://www.youtube.com/channel/UCi08s8xII45WKWrfl96eMWA) movies, etc.)
-* Add OpenGIS to display observational and point data.
 * DV3D: 
   * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)
-* [ParaVie]():
-  * Produce more plot types
-  * Improve integration with CDMS variable in parallel
 
 ###1.3 Maintenance Release
 ####Release planned April 29th 2013 (code freeze April 22th 2013)
