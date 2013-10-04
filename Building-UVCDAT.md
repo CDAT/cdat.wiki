@@ -57,11 +57,11 @@ Press **Configure** again (or c if you're using ccmake) until you don't see anym
 
 After the process finishes, you have to setup your environment. Under bash:
 
-    source /path/to/cmake/install/bin/setup_cdat.sh
+    source /path/to/cmake/install/bin/setup_runtime.sh
 
 Or if you are using (t)csh:
 
-    source /path/to/cmake/install/bin/setup_cdat.csh
+    source /path/to/cmake/install/bin/setup_runtime.csh
 
 
 ####Special Builds
@@ -91,7 +91,7 @@ If the comands above didn't raise any errors, proceed to the "Running UV-CDAT" s
 
 ####Running UV-CDAT
 
-After sourcing the setup_cdat.sh as mentioned above:
+After sourcing the setup_runtime.sh as mentioned above:
 
     uvcdat
 
