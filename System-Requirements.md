@@ -46,6 +46,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * Probably a few more, let us know if you run into one.
 
 ## Ubuntu
+* libicu48    
 
 ### Ubuntu 12.04
 
