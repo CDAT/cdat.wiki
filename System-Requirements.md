@@ -46,7 +46,8 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * Probably a few more, let us know if you run into one.
 
 ## Ubuntu
-* libicu48    
+* libicu48   
+* libxi-dev 
 
 ### Ubuntu 12.04
 
@@ -60,11 +61,6 @@ Traceback (most recent call last):
 File "/Builds/CDAT/install/vistrails/vistrails/core/modules/package.py", line 260, in _import
     (name, globals, locals, fromlist, level))
 ImportError: No module named bz2
-
-2. libxi-dev - required for VisIt at compile time, or you get
-
-/Builds/CDAT/UVCDAT/builds/next/UVCDAT-Nightly-x86_64/build/VisIt/third_party_builtin/slivr/slivr/VideoCardInfo.c:45:35: fatal error: X11/extensions/XInput.h: No such file or directory
-compilation terminated.
 
 ### Ubuntu 13.04
 
