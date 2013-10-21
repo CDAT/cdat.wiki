@@ -64,7 +64,7 @@ ImportError: No module named bz2
 
 ### Ubuntu 13.04
 
-In 1.3.1 VisIt will fail from your <BUILD> directory do:
+Not needed for 1.4 but in 1.3.1 VisIt will fail from your <BUILD> directory do:
 `cd build/VisIt
 vi CMakeLists.txt`
 after line 563:
