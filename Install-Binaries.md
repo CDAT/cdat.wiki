@@ -32,13 +32,13 @@ Current Version is: 1.2.0rc1
   * GUI - /usr/local/uvcdat/[version number]/bin/uvcdat
   * bash/sh - You can run your old CDAT script via: First make sure your environment is set correctly:
 
-            source /usr/local/uvcdat/[version number]/bin/setup_cdat.sh
-            /usr/local/uvcdat/[version number]/bin/python [your_scritp_name_here].py
+            source /usr/local/uvcdat/[version number]/bin/setup_runtime.sh
+            /usr/local/uvcdat/[version number]/bin/python [your_script_name_here].py
 
   * csh/tcsh - You can run your old CDAT script via: First make sure your environment is set correctly:
 
-            source /usr/local/uvcdat/[version number]/bin/setup_cdat.csh
-            /usr/local/uvcdat/[version number]/bin/python [your_scritp_name_here].py
+            source /usr/local/uvcdat/[version number]/bin/setup_runtime.csh
+            /usr/local/uvcdat/[version number]/bin/python [your_script_name_here].py
   
 * NOTE -On mac if you are using the vcs module you will need to start the scripts using "cdat" instead of python
 
