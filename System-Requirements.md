@@ -48,6 +48,8 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 ## Ubuntu
 * libicu48   
 * libxi-dev 
+* libglu1-mesa-dev
+* libgl1-mesa   -dev
 
 ### Ubuntu 12.04
 
