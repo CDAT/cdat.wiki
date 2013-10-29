@@ -49,7 +49,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * libicu48   
 * libxi-dev 
 * libglu1-mesa-dev
-* libgl1-mesa   -dev
+* libgl1-mesa-dev
 
 ### Ubuntu 12.04
 
@@ -65,6 +65,7 @@ File "/Builds/CDAT/install/vistrails/vistrails/core/modules/package.py", line 26
 ImportError: No module named bz2
 
 ### Ubuntu 13.04
+* libqt4-opengl-dev
 
 Not needed for 1.4 but in 1.3.1 VisIt will fail from your <BUILD> directory do:
 `cd build/VisIt
