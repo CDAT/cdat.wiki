@@ -19,8 +19,9 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 
 `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
 
+For version 1.3.x and earlier.
 * Install XQuartz: http://xquartz.macosforge.org/
-* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710
+* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710 (broken link, we're looking into its new URL)
 
 # Linux
 The following are listed with their ubunutu names, but apply to all Linux distributions
