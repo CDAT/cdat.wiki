@@ -3,7 +3,8 @@
 ---
 
 ####This wiki is to help the [UVCDAT](http://uvcdat.llnl.gov) teams to communicate.
-**Looking for help, have questions?** [Support Forum](http://askbot-uvcdat.llnl.gov)
+**Looking for help, have questions?** [Support Forum](http://askbot-uvcdat.llnl.gov)    
+**Looking to report a bug or issue?** [Issues](https://github.com/UV-CDAT/uvcdat/issues)
 
 ---
 
@@ -33,4 +34,3 @@
 * [VisIt](https://github.com/UV-CDAT/uvcdat/wiki/VisIt-Group)
 
 ---
-
