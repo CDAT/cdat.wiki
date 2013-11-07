@@ -36,7 +36,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 * libbz2-dev
 * libgdbm-dev
 * libxt-dev
-* openssl-dev
+* openssl-dev (libssl-dev)
 * gfortran
 * g++
 * qt4-dev-tools  / qtcreator does the job as well
