@@ -1,5 +1,5 @@
 # All
-* CMake 2.8.8 or greater
+* CMake 2.8.8 (recommended) or greater
 * Qt 4.7 or greater
 * gfortran 4.6 or greater
 
