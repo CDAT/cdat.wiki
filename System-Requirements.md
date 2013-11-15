@@ -12,6 +12,14 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 `sudo mv /sw /sw_back`
 
 
+## 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
+
+* XCode command line needs to be installed after xcode, run: 
+
+    xcode-select --install
+
+* gfortran, recommended to use the one we provide, which we got at: http://hpc.sourceforge.net/
+
 ## 10.8 (Mountain Lion) Specifics
 
 * XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools").
