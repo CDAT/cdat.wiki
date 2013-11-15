@@ -1,4 +1,7 @@
 # All
+
+THese requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics)
+
 * CMake 2.8.8 (recommended) or greater
 * Qt 4.7 or greater
 * gfortran 4.6 or greater
