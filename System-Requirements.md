@@ -3,7 +3,7 @@
 These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics)
 
 * CMake 2.8.8 (recommended) or greater
-* Qt 4.8.x ($.7 might work, 5.x will not)
+* Qt 4.8.x (4.7 might work, 5.x will not)
 * gfortran 4.6 or greater
 
 # Mac
