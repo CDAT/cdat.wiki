@@ -3,7 +3,7 @@
 These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics)
 
 * CMake 2.8.8 (recommended) or greater
-* Qt 4.7 or greater
+* Qt 4.8.x ($.7 might work, 5.x will not)
 * gfortran 4.6 or greater
 
 # Mac
@@ -13,7 +13,9 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
    Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
 `sudo mv /sw /sw_back`
-
+ * gfortran and binaries
+   If you are using the binaries then you MUST use the gfortran provided on the same page a sthe binaries. 
+ * Xcode 5.x will NOT work at the moment, please downgrade to 4.8.x
 
 ## 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
 
