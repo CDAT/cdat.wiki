@@ -4,7 +4,8 @@
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
 * DV3D: 
-  * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)* Better Binaries System (dmg, rpms, deb, etc...)
+  * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)
+* Better Binaries System (dmg, rpms, deb, etc...)
 * Windows Port
 * UV-CDAT API for visualization/graphics engines
 * Port VCS to VTK (this will include VCS animations)
