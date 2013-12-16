@@ -1,12 +1,22 @@
 ##2.0
-###Release Planned: 1st Quarter 2014
-* Add OpenGIS to display observational and point data.
+###Release Planned: March 24, 2014
 * [ParaView]:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
 * DV3D: 
   * Streamline and Potential Velocity integration into DV3D (Andrew Dawson project)* Better Binaries System (dmg, rpms, deb, etc...)
-* Windows Support ????
+* Windows Port
+* UV-CDAT API for visualization/graphics engines
+* Port VCS to VTK (this will include VCS animations)
+* Modify VTK to include annotated isolines and annotated continental outlines
+* Reduce VTK build to include only what is needed for VCS, DV3D, etc.
+* Production release of light version of UV-CDAT Live
+* Production release of server-side analysis and visualization
+* Include AMWG diagnostics in production release
+* Include more Matplotlib visualization into UV-CDAT release
+* Include OpenGIS in UV-CDAT to display observational and point data
+* Include exploratory analysis in production release of UV-CDAT Live
+* Release basic Online Tutorials 
 
 ##1.4
 ###Release planned: Fall 2013
