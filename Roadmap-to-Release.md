@@ -14,7 +14,7 @@
 * Production release of server-side analysis and visualization
 * Include AMWG diagnostics in production release
 * Include more Matplotlib visualization into UV-CDAT release
-* Include OpenGIS in UV-CDAT to display observational and point data
+* Include OpenClimateGIS in UV-CDAT to display observational and point data
 * Include exploratory analysis in production release of UV-CDAT Live
 * Release basic Online Tutorials 
 
