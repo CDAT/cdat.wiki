@@ -3,7 +3,7 @@
 ####Prerequisites and Install Tips
 Building UV-CDAT with CMake is supported on Max OSX and Linux platforms. To build UV-CDAT on your system you will need common devel packages for your OS distribution along with fortran (gfortran) and Qt (4.8.4 but not 5.x). Also, you will need CMake 2.8.8 or later. You can get CMake from [http://cmake.org/cmake/resources/software.html](http://cmake.org/cmake/resources/software.html).
 
-See UV-CDAT [Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
+For detailed information on required pacakges and versions, please see UV-CDAT [Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
 
 ####To build CMake with the Qt-GUI  follow the instructions below
 
@@ -22,19 +22,15 @@ If you do not install QT in a standard location, don't forget to setup the "QT_Q
     or if you have a github account    
     git clone git@github.com:UV-CDAT/uvcdat.git
     
-    Alternatively you can download a zip file of the repo from:
-    
+    Alternatively you can download a zip file of the repo from:    
     https://github.com/UV-CDAT/uvcdat
 
-
 Adjacent to your source checkout you should make a build directory. From within the build directory we invoke either ccmake which uses an ncurses interface (great when you only have terminal acces) or cmake-gui which launches CMake's Qt gui interface:
-
     mkdir build-uvcdat
     cd build-uvcdat
     cmake-gui ../uvcdat
 
 Alternatively you can use the command line only configuration:
-
     ccmake ../uvcdat
 
 The cmake-gui window (or a text version of it if you used ccmake) will appear. Press the **Configure** button (or C if you're using ccmake). If you are behind a firewall in which the git:// protocol is blocked, you should set **GIT_PROTOCOL** CMake variable to use [http://]() instead. CMake will checkout all dependencies during this step and this might take a while. Make sure you have an internet connection during the Configure and Building process. The window will look like this:
