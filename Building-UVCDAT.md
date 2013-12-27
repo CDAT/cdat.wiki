@@ -31,9 +31,10 @@ If you do not install QT in a standard location, don't forget to setup the "QT_Q
    
     git checkout devel-master --track devel/master
    
-If you have already done the checkout and added the devel repository and want to build a specific branch then do the following:
+**If you have already done the checkout and added the devel repository and want to build a specific branch then do the following:**
   
     cd your_top_level_uvcdat_source_directory
+    git fetch --all -p
     git checkout branch_name --track devel/branch_name  
 
 Adjacent to your source checkout you should make a build directory. From within the build directory we invoke either ccmake which uses an ncurses interface (great when you only have terminal acces) or cmake-gui which launches CMake's Qt gui interface:
