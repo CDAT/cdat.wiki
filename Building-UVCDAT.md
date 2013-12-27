@@ -11,7 +11,6 @@ For detailed information on required pacakges and versions, please see UV-CDAT [
 
 ####Getting Started
 If you do not install QT in a standard location, don't forget to setup the "QT_QMAKE_EXECUTABLE" in the ccmake step bellow. Once you have CMake installed on your system you can begin configuring UVCDAT with CMake. To do this you first need to get the source using git by running the following:
-
     git clone git://github.com/UV-CDAT/uvcdat.git    
     or    
     git clone https://github.com/UV-CDAT/uvcdat.git    
