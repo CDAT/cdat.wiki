@@ -36,7 +36,7 @@ If you do not install QT in a standard location, don't forget to setup the "QT_Q
     git fetch --all -p
     git checkout -b branch_name --track devel/branch_name  
 
-If you have already built the UV-CDAT and want to use a different branch of VisTrails then do the following:
+**If you have already built the UV-CDAT and want to use a different branch of VisTrails then do the following:**
 
     cd your_top_level_uvcdat_install_directory
     cd vistrails
