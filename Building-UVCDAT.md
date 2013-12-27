@@ -23,7 +23,7 @@ If you do not install QT in a standard location, don't forget to setup the "QT_Q
     https://github.com/UV-CDAT/uvcdat
 
     
-To build a specific branch or UV-CDAT from devel repository follow these instructions (after you have checked out UV-CDAT from the repositories above)
+**To build a specific branch or UV-CDAT from devel repository follow these instructions (after you have checked out UV-CDAT from the repositories above)**
   
     git remote add devel git://github.com/UV-CDAT/uvcdat-devel.git
     or 
