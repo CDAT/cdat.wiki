@@ -28,7 +28,7 @@ Adjacent to your source checkout you should make a build directory. From within 
     cd build-uvcdat
     cmake-gui ../uvcdat
 
-Alternatively you can use the command line only configuration:
+Alternatively you can use the command line only configuration:    
     ccmake ../uvcdat    
 
 The cmake-gui window (or a text version of it if you used ccmake) will appear. Press the **Configure** button (or C if you're using ccmake). If you are behind a firewall in which the git:// protocol is blocked, you should set **GIT_PROTOCOL** CMake variable to use [http://]() instead. CMake will checkout all dependencies during this step and this might take a while. Make sure you have an internet connection during the Configure and Building process. The window will look like this:
