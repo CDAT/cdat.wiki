@@ -2,6 +2,10 @@
 
 Building UV-CDAT with CMake is supported on Max OSX and Linux platforms. To build UV-CDAT on your system you will need common devel packages for your OS distribution along with fortran (gfortran) and Qt (4.8.4 but not 5.x). Also, you will need CMake 2.8.8 or later. You can get CMake from [http://cmake.org/cmake/resources/software.html](http://cmake.org/cmake/resources/software.html).
 
+####Fortran compiler
+* Need 4.3 or higher
+* For Mac you can download pre-compiled gfortran from here:
+
 ####To build CMake with the gui do:
 
     tar xvf cmake-2.8.9.tar.gz
