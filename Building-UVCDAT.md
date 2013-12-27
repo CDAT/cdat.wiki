@@ -4,14 +4,12 @@ Building UV-CDAT with CMake is supported on Max OSX and Linux platforms. To buil
 For detailed information on required pacakges and versions, please see UV-CDAT [Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
 
 ####To build CMake with the Qt-GUI  follow the instructions below
-
     tar xvf cmake-2.8.9.tar.gz
     cd cmake-2.8.9
     ./configure --prefix=/install/directory/cmake-2.8.9 --qt-gui
     gmake install
 
 ####Getting Started
-
 If you do not install QT in a standard location, don't forget to setup the "QT_QMAKE_EXECUTABLE" in the ccmake step bellow. Once you have CMake installed on your system you can begin configuring UVCDAT with CMake. To do this you first need to get the source using git by running the following:
 
     git clone git://github.com/UV-CDAT/uvcdat.git    
