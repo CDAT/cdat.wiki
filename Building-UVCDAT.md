@@ -1,8 +1,9 @@
 ##Installing UVCDAT from the Source
 
+####Prerequisites and Install Tips
 Building UV-CDAT with CMake is supported on Max OSX and Linux platforms. To build UV-CDAT on your system you will need common devel packages for your OS distribution along with fortran (gfortran) and Qt (4.8.4 but not 5.x). Also, you will need CMake 2.8.8 or later. You can get CMake from [http://cmake.org/cmake/resources/software.html](http://cmake.org/cmake/resources/software.html).
 
-For complete list of dependencies please visit this page: https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements
+See UV-CDAT [Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
 
 ####To build CMake with the Qt-GUI  follow the instructions below
 
@@ -11,25 +12,14 @@ For complete list of dependencies please visit this page: https://github.com/UV-
     ./configure --prefix=/install/directory/cmake-2.8.9 --qt-gui
     gmake install
 
-####Prerequisites and Install Tips
-
-See UV-CDAT [Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
-
-If you do not install QT in a standard location, don't forget to setup the "QT_QMAKE_EXECUTABLE" in the ccmake step bellow.
-
 ####Getting Started
 
-Once you have CMake installed on your system you can begin configuring UVCDAT with CMake. To do this you first need to get the source using git by running the following:
+If you do not install QT in a standard location, don't forget to setup the "QT_QMAKE_EXECUTABLE" in the ccmake step bellow. Once you have CMake installed on your system you can begin configuring UVCDAT with CMake. To do this you first need to get the source using git by running the following:
 
-
-    git clone git://github.com/UV-CDAT/uvcdat.git
-    
-    or
-    
-    git clone https://github.com/UV-CDAT/uvcdat.git
-    
-    or if you have a github account
-    
+    git clone git://github.com/UV-CDAT/uvcdat.git    
+    or    
+    git clone https://github.com/UV-CDAT/uvcdat.git    
+    or if you have a github account    
     git clone git@github.com:UV-CDAT/uvcdat.git
     
     Alternatively you can download a zip file of the repo from:
