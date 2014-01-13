@@ -15,7 +15,9 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 `sudo mv /sw /sw_back`
  * gfortran and binaries
    If you are using the binaries then you MUST use the gfortran provided on the same page a sthe binaries. 
- * Xcode 5.x will NOT work at the moment, please downgrade to 4.8.x
+ * Xcode 5.x should work.
+   You will need to make sure your removed left overs ofprevious XCodes, see instructions at:
+     [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
 ## 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
 
