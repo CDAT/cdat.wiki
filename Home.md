@@ -11,6 +11,7 @@
 #####Starting Points
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)
 * [Build UV-CDAT](https://github.com/UV-CDAT/uvcdat/wiki/Building-UVCDAT)
+* [What is actually built?](https://github.com/UV-CDAT/uvcdat/wiki/What-Is-Built)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
 * [Use Cases](https://github.com/UV-CDAT/uvcdat/wiki/Use-Cases)
 
