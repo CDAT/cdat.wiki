@@ -4,6 +4,7 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 
 * CMake 2.8.8 (recommended) or greater
 * Qt 4.8.x (4.7 might work, 5.x will not)
+   * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version from our [binaries page](https://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5)
 * gfortran 4.6 or greater
 
 # Mac
