@@ -10,7 +10,7 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 # Mac
 
 ## All Versions
- ### ** The current release of UV-CDAT for MAC requires gfortran 4.8.2. You can get it from here: http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg**
+**The current release of UV-CDAT for MAC requires gfortran 4.8.2. You can get it from here: http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg.**
 
  * Fink/MacPort
    Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
