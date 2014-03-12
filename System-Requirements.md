@@ -15,9 +15,7 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
  * Fink/MacPort
    Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
-`sudo mv /sw /sw_back`
- * gfortran and binaries
-   If you are using the binaries then you MUST use the gfortran provided on the same page a sthe binaries. 
+`sudo mv /sw /sw_back` 
  * Xcode 5.x should work.
    You will need to make sure your removed left overs ofprevious XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
