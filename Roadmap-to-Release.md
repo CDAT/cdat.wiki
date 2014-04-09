@@ -1,5 +1,5 @@
 ##2.0
-###Release Planned: March 24, 2014
+###Release Planned: June, 2014
 * [ParaView]:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
@@ -18,6 +18,20 @@
 * Include OpenClimateGIS in UV-CDAT to display observational and point data
 * Include exploratory analysis in production release of UV-CDAT Live
 * Release basic Online Tutorials 
+
+##1.5.1: April 9th, 2014
+###This is a bug fix release from 1.5.0 
+### New features
+* added a "pack=False/True" to the write function of cdms2 files object. This allows for slightly lossy compression see: [Unidata Explanation]( https://www.unidata.ucar.edu/software/netcdf/docs/BestPractices.html) (#420)
+
+### Bug fixes
+* cdms2 better CF compliance can detect axes type (lat/lon/level) based on units (#418)
+* fixed search variable bug (#405)
+* unified export options, fixed output from vcs in GUI (#408 & #422)
+* fixed bug where you could not edit/ad dplots in GUI (#414)
+* fixed GUI vistrails tag point string in splash screen
+* fixed bug on Linux system where Python would'nt build with readline support (#424)
+* fixed bug where only the first vcs canvas could dump gif (#425)
 
 ##1.4
 ###Release planned: Fall 2013
