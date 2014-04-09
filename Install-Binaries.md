@@ -1,6 +1,6 @@
 **You will need admin privileges**
 
-Current Version is: 1.2.0rc1
+Current Version is: 1.5.1
 
 1. Download and untar the binaries best matching your OS.
 
