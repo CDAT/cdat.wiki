@@ -10,6 +10,7 @@ A set of desktop machines have been configured via cronjobs to download the UVCD
 
 ### Technical Details
 
+#### Dashboard Setup
 The dashboard submitters run jobs that run the cmake script located in the UVCDAT source code's CMake/dashboard/dashboard.cmake script like so:
 
 > 0 5 * * * export PATH=${PATH}:\
