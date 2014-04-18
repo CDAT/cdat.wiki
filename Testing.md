@@ -16,11 +16,7 @@ The dashboard submitter run jobs that run the cmake script located in the UVCDAT
 > 0 5 * * * uvcdat_nightly.sh
 
 And then the content of uvcdat_nighlty.sh would be (the exact PATH, DASHROOT, and DISPLAY may vary)
-> export PATH=${PATH}:\
-> /Source/mpi/openmpi-1.4.4-install/bin:\
-> /Source/Qt/4.8.1/install/bin:\
-> /Users/demarle/bin:/opt/local/bin:/opt/local/sbin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin: \
-> /usr/X11/bin;
+> export PATH=${PATH}:/Source/mpi/openmpi-1.4.4-install/bin:/Source/Qt/4.8.1/install/bin:/Users/demarle/bin:/opt/local/bin:/opt/local/sbin:/usr/bin:/bin:/urr/sbin:/sbin:/usr/local/bin:/usr/X11/bin;
 
 > export DASHROOT=/Builds/CDAT; 
 
@@ -28,8 +24,7 @@ And then the content of uvcdat_nighlty.sh would be (the exact PATH, DASHROOT, an
 
 > export DISPLAY=:0;
 
-> /opt/local/bin/ctest -S /Source/CDAT/improve_build/CMake/dashboard/dashboard.cmake,\
-> "improve_build;kargad_maclion;krishna.cmake" 2>&1 /Users/demarle/Desktop/cdatcdash.log
+> /opt/local/bin/ctest -S /Source/CDAT/improve_build/CMake/dashboard/dashboard.cmake,"improve_build;kargad_maclion;krishna.cmake" 2>&1 /Users/demarle/Desktop/cdatcdash.log
 
 Other dashboard submitters choose to run top level scripts which encapsulate most of the above into a shorter cron entry. The important features though are the same. The job must run at a particular time (5 AM above), set up all the environment needed to run uvcdat unattended, and run UVCDAT's **dashboard.cmake** script via **ctest -S** and give it a git branch name such as **improve_build**, a submitting machine name such as **kargad_maclion**, and a sample customization script name such as **krishna.cmake** (which you can find in CMake/dashboards/).
 
