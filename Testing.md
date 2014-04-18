@@ -20,11 +20,13 @@ And then the content of uvcdat_nighlty.sh would be (the exact PATH, DASHROOT, an
 > /Source/mpi/openmpi-1.4.4-install/bin:\
 > /Source/Qt/4.8.1/install/bin:\
 > /Users/demarle/bin:/opt/local/bin:/opt/local/sbin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin: \
-> /usr/X11/bin; \
+> /usr/X11/bin;
 
-> export DASHROOT=/Builds/CDAT; export DASHTYPE=Nightly; \
+> export DASHROOT=/Builds/CDAT; 
 
-> export DISPLAY=:0; \
+> export DASHTYPE=Nightly;
+
+> export DISPLAY=:0;
 
 > /opt/local/bin/ctest -S /Source/CDAT/improve_build/CMake/dashboard/dashboard.cmake,\
 > "improve_build;kargad_maclion;krishna.cmake" 2>&1 /Users/demarle/Desktop/cdatcdash.log
