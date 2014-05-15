@@ -1,3 +1,6 @@
+# Please look at the [system requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements) **FIRST**
+
+
 **You will need admin privileges**
 
 Current Version is: 1.5.1
