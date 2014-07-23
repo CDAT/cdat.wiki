@@ -39,6 +39,12 @@ These instructions are based off using the mac package manager [homebrew].
 * duel core i5 = 4
 * quad core i7 = 8
 
+if the install fails, this can be to process be operated out of order, first try re running
+
+    make -j$
+
+if it still fails, please report a ticket with your output
+
 #### Running UV-CDAT
 
     /usr/local/uvcdat/YY-MM-DD/bin/uvcdat
