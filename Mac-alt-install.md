@@ -10,7 +10,7 @@ These instructions are based off using the mac package manager [homebrew].
 
     brew install cmake gcc qt flex
 
-**You must have Xcode and the Xcode command line tools installed**
+**! You must have Xcode and the Xcode command line tools installed !**
 
 #### Getting UV-CDAT source
 
