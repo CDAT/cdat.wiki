@@ -32,12 +32,12 @@ These instructions are based off using the mac package manager [homebrew].
     sudo cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
 
 #### Building UV-CDAT
+
+    make -j$
+
 * $ = the number of threads your mac has. 2 per core. 
 * duel core i5 = 4
 * quad core i7 = 8
-
-    
-    make -j$
 
 #### Running UV-CDAT
 
