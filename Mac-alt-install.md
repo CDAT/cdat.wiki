@@ -39,7 +39,7 @@ These instructions are based off using the mac package manager [homebrew](http:/
 * duel core i5 = 4
 * quad core i7 = 8
 
-if the install fails, this can be to process be operated out of order, first try re running
+if the install fails, this can be to out of order operations, first try re running
 
     make -j$
 
