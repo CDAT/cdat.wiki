@@ -56,6 +56,21 @@ if it fails to load because of netcdf++ try setting your flags
     sudo make
     sudo make install
 
+now lets move the sample data somewhere accessible, open a new tab in Terminal 
+
+    mkdir ~/DevTools/sampledata
+    cp /usr/lcp /usr/local/uvcdat/14_07_23/Library/Frameworks/Python.framework/Versions/2.7/sample_data/geos5-sample.nc ~/DevTools/sampledata/
+
+from UV-CDAT
+* click on the green + to add data
+* click the ...
+* in Finder click your home directory, devtools, sampledata, geos5-sample.nc, open
+* click load and close
+* Drag the data (--zle ...) on to a canvas
+* under Plots VCS, Boxfill, drag a_boxfill on to the canvas
+
+---
+
 **Getting cdatweb source**
 
     cd ~/projects
