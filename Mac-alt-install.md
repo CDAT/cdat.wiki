@@ -9,7 +9,7 @@
 
     brew install cmake gcc qt flex
 
-**<font color="red">! You must have Xcode and the Xcode command line tools installed !</font>**
+**! You must have Xcode and the Xcode command line tools installed !**
 
 ##### Getting UV-CDAT source
 
