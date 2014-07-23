@@ -1,5 +1,5 @@
-##Mac alt-install instructions from source using homebrew
-###These instructions are based off using the mac package manager [homebrew].
+####Mac alt-install instructions from source using homebrew
+####These instructions are based off using the mac package manager [homebrew].
 
 ####Installing [homebrew]
 
