@@ -1,0 +1,44 @@
+##Mac alt-install instructions from source using homebrew
+###These instructions are based off using the mac package manager [homebrew].
+
+####Installing [homebrew]
+
+    sudo ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+
+#### Installing [pre-requestes]
+
+    brew install cmake gcc qt flex
+
+**You must have Xcode and the Xcode command line tools installed**
+
+#### Getting UV-CDAT source
+
+    cd ~/
+    mkdir projects
+    cd projects
+    git clone git://github.com/UV-CDAT/uvcdat.git or git clone https://github.com/UV-CDAT/uvcdat.git
+    cd uvcdat
+    git submodule init
+    git submodule update
+
+#### Configuring UV-CDAT
+
+    cd ~/
+    mkdir devtools
+    cd devtools
+    mkdir build-uvcdat
+    cd build-uvcdat
+    sudo cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+
+#### Building UV-CDAT
+* $ = the number of threads your mac has. 2 per core. 
+* duel core i5 = 4
+* quad core i7 = 8
+    
+    make -j$
+
+#### Running UV-CDAT
+
+    /usr/local/uvcdat/YY-MM-DD/bin/uvcdat
+
+[homebrew]: http://brew.sh
