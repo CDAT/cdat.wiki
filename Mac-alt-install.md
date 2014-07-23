@@ -17,7 +17,7 @@ These instructions are based off using the mac package manager [homebrew].
     cd ~/
     mkdir projects
     cd projects
-    git clone git://github.com/UV-CDAT/uvcdat.git or git clone https://github.com/UV-CDAT/uvcdat.git
+    git clone https://github.com/UV-CDAT/uvcdat.git
     cd uvcdat
     git submodule init
     git submodule update
@@ -35,6 +35,7 @@ These instructions are based off using the mac package manager [homebrew].
 * $ = the number of threads your mac has. 2 per core. 
 * duel core i5 = 4
 * quad core i7 = 8
+
     
     make -j$
 
