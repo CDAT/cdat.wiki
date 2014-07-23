@@ -1,8 +1,8 @@
 Mac alt-install instructions from source using homebrew
 
-These instructions are based off using the mac package manager [homebrew].
+These instructions are based off using the mac package manager [homebrew](http://brew.sh).
 
-####Installing [homebrew]
+####Installing homebrew
 
     sudo ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
@@ -49,4 +49,7 @@ if it still fails, please report a ticket with your output
 
     /usr/local/uvcdat/YY-MM-DD/bin/uvcdat
 
-[homebrew]: http://brew.sh
+#### Getting cdat source
+
+    cd ~/projects
+    git clone https://github.com/UV-CDAT/cdatweb.git
