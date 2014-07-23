@@ -57,7 +57,6 @@ if it fails to load because of netcdf++ try setting your flags
     sudo make install
 
 **Testing UV-CDAT**
-now lets move the sample data somewhere accessible, open a new tab in Terminal 
 
     mkdir ~/DevTools/sampledata
     cp /usr/lcp /usr/local/uvcdat/YY-MM-DD/Library/Frameworks/Python.framework/Versions/2.7/sample_data/geos5-sample.nc ~/DevTools/sampledata/
