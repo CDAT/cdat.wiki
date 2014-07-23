@@ -1,18 +1,17 @@
-Mac alt-install instructions from source using homebrew
+* Mac alt-install instructions from source using homebrew
+* These instructions are based off using the mac package manager [homebrew](http://brew.sh).
 
-These instructions are based off using the mac package manager [homebrew](http://brew.sh).
-
-####Installing homebrew
+#####Installing homebrew
 
     sudo ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
-#### Installing pre-requestes
+##### Installing pre-requestes
 
     brew install cmake gcc qt flex
 
 **! You must have Xcode and the Xcode command line tools installed !**
 
-#### Getting UV-CDAT source
+##### Getting UV-CDAT source
 
     cd ~/
     mkdir projects
@@ -22,7 +21,7 @@ These instructions are based off using the mac package manager [homebrew](http:/
     git submodule init
     git submodule update
 
-#### Configuring UV-CDAT
+##### Configuring UV-CDAT
 
     cd ~/
     mkdir devtools
@@ -31,7 +30,7 @@ These instructions are based off using the mac package manager [homebrew](http:/
     cd build-uvcdat
     sudo cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
 
-#### Building UV-CDAT
+##### Building UV-CDAT
 
     make -j$
 
@@ -45,11 +44,11 @@ if the install fails, this can be to out of order operations, first try re runni
 
 if it still fails, please report a ticket with your output
 
-#### Running UV-CDAT
+##### Running UV-CDAT
 
     /usr/local/uvcdat/YY-MM-DD/bin/uvcdat
 
-#### Getting cdat source
+##### Getting cdatweb source
 
     cd ~/projects
     git clone https://github.com/UV-CDAT/cdatweb.git
