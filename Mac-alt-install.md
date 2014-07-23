@@ -6,7 +6,7 @@ These instructions are based off using the mac package manager [homebrew].
 
     sudo ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
-#### Installing [pre-requestes]
+#### Installing pre-requestes
 
     brew install cmake gcc qt flex
 
