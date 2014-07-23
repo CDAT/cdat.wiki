@@ -46,7 +46,15 @@ if it still fails, please report a ticket with your output
 
 **Running UV-CDAT**
 
-    /usr/local/uvcdat/YY-MM-DD/bin/uvcdat
+    /usr/local/uvcdat/YY-MM-DD/bin/uvcdat --output=""
+
+if it fails to load because of netcdf++ try setting your flags
+
+    cd ~/devtools/uvcdat-build/build/netcdf-c++
+    make clean
+    sudo env CXXFLAGS="-lstdc++" CPPFLAGS="-I/usr/local/uvcdat/YY-MM-DD/Externals/include" ./configure --prefix=/usr/local/uvcdat/14_07_23/Externals
+    sudo make
+    sudo make install
 
 **Getting cdatweb source**
 
