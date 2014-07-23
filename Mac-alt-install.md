@@ -38,7 +38,7 @@
 * duel core i5 = 4
 * quad core i7 = 8
 
-if the install fails, this can be to out of order operations, first try re running
+if the install fails, it may be because of out of order operations, first try re running make
 
     make -j$
 
@@ -52,14 +52,15 @@ if it fails to load because of netcdf++ try setting your flags
 
     cd ~/devtools/uvcdat-build/build/netcdf-c++
     make clean
-    sudo env CXXFLAGS="-lstdc++" CPPFLAGS="-I/usr/local/uvcdat/YY-MM-DD/Externals/include" ./configure --prefix=/usr/local/uvcdat/14_07_23/Externals
+    sudo env CXXFLAGS="-lstdc++" CPPFLAGS="-I/usr/local/uvcdat/YY-MM-DD/Externals/include" ./configure --prefix=/usr/local/uvcdat/YY-MM-DD/Externals
     sudo make
     sudo make install
 
+**Testing UV-CDAT**
 now lets move the sample data somewhere accessible, open a new tab in Terminal 
 
     mkdir ~/DevTools/sampledata
-    cp /usr/lcp /usr/local/uvcdat/14_07_23/Library/Frameworks/Python.framework/Versions/2.7/sample_data/geos5-sample.nc ~/DevTools/sampledata/
+    cp /usr/lcp /usr/local/uvcdat/YY-MM-DD/Library/Frameworks/Python.framework/Versions/2.7/sample_data/geos5-sample.nc ~/DevTools/sampledata/
 
 from UV-CDAT
 * click on the green + to add data
