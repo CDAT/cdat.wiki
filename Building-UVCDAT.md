@@ -72,6 +72,7 @@ Or if you are using (t)csh:
 
     source /path/to/cmake/install/bin/setup_runtime.csh
 
+The installed version of UV-CDAT will be by default in the 'install' subdirectory of build.
 
 ####Special Builds
 
