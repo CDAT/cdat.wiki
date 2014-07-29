@@ -13,11 +13,11 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 **The current release of UV-CDAT for MAC requires gfortran 4.8.2. You can get it from here: http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg.**
 
  * Fink/MacPort
-   Fink/MacPort while usefull are definitely polluting your system and  confusing build systems (other than themselves of course). You should remove ALL referecne to /sw and others from your environment.
+   Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
 `sudo mv /sw /sw_back` 
  * Xcode 5.x should work.
-   You will need to make sure your removed left overs ofprevious XCodes, see instructions at:
+   You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
 ## 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
@@ -40,9 +40,9 @@ For version 1.3.x and earlier.
 * Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710 (broken link, we're looking into its new URL)
 
 # Linux
-The following are listed with their ubunutu names, but apply to all Linux distributions
+The following are listed with their ubuntu names, but apply to all Linux distributions
 
-* libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available form the binaries website)
+* libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available from the binaries website)
 * libpng-dev
 * libxml2-dev
 * libxslt-dev
@@ -65,7 +65,7 @@ The following are listed with their ubunutu names, but apply to all Linux distri
 ## Any Linux flavors (optional but highly recommended)
 X Window System from ORNL to Other Sites (applies to other X forwarding systems as well)
 
-The UV-CDAT GUI makes extensive use of the X Window System. Over long distances, a plain X WIndow System may encounter network latency issues which slow it down to the point of un-usability. For serving UV-CDAT windows from Oak Ridge at Lawrence Livermore, we have seen NX almost eliminate this problem. The following tips have been tested on only one machine, rhea.ccs.ornl.gov, but should work with other Oak Ridge machines, at least.
+The UV-CDAT GUI makes extensive use of the X Window System. Over long distances, a plain X Window System may encounter network latency issues which slow it down to the point of unusability. For serving UV-CDAT windows from Oak Ridge at Lawrence Livermore, we have seen NX almost eliminate this problem. The following tips have been tested on only one machine, rhea.ccs.ornl.gov, but should work with other Oak Ridge machines, at least.
 
 
 To install a Free NX client (also known as the NoMachine player) on your desktop computer, follow the instructions at:
@@ -77,7 +77,7 @@ curl -k -o home.key https://users.nccs.gov/~csep99/home.key
 ```
 The NX client has lots of special keystroke commands. Just remember Ctrl-Alt-0. This will give you a menu which you can use to make the window adjustments you will probably need.
 
-The NX client may become unresponsive if you run emacs in its own X window. The solution is simple - run Emacs inside a terminal window by unsetting DISPLAY. (There is no problem with running UV-CDAT in its own X window.)
+The NX client may become unresponsive if you run Emacs in its own X window. The solution is simple - run Emacs inside a terminal window by unsetting DISPLAY. (There is no problem with running UV-CDAT in its own X window.)
 
 
 ## Ubuntu
