@@ -6,6 +6,7 @@
 Current Version is: 1.5.1
 
 1. Download and untar the binaries best matching your OS.
+        Download here: http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.4/
 
         cd /
         sudo tar xjvf UV-CDAT-[version number]-[your OS here].tar.bz2
