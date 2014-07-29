@@ -12,7 +12,7 @@ Current Version is: 1.5.1
         sudo tar xjvf UV-CDAT-[version number]-[your OS here].tar.bz2
 
 2. Mac and RedHAT6 **ONLY**
-  * Download the tarsal containing the version of QT UVCDAT has been compiled against
+  * Download the tarball containing the version of QT UVCDAT has been compiled against
 
             **RedHAT6**
             cd /
