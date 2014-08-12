@@ -28,7 +28,7 @@
     cd devtools
     mkdir build-uvcdat
     cd build-uvcdat
-    sudo cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
 
 **Building UV-CDAT**
 
