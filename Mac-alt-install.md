@@ -28,11 +28,11 @@
     cd devtools
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    sudo cmake ~/projects/uvcdat -DGIT_PROTOCOL=http:// -DCDAT_BUILD_PARALLEL=ON -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
 
 **Building UV-CDAT**
 
-    make -j$
+    sudo make -j$
 
 * $ = the number of threads your mac has. 2 per core. 
 * duel core i5 = 4
@@ -40,7 +40,7 @@
 
 if the install fails, it may be because of out of order operations, first try re running make
 
-    make -j$
+    sudo make -j$
 
 if it still fails, please report a ticket with your output
 
