@@ -3,9 +3,8 @@
 ###System Requirements
 
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
-  * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> 
-  * choose Preferences --> click Downloads --> Under Components download Command Line Tools
-  
+  * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
+  ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
 2. [CMAKE]
   * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
   * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin-universal.dmg)
@@ -15,31 +14,33 @@
 ---
 
 ###Building & Install
-From the command line
+From the command line using bash shell
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
-    cd uvcdat
     mkdir build-uvcdat
     cd build-uvcdat
     ccmake ../uvcdat
     make
-    source /path/to/cmake/install/bin/setup_runtime.sh  [for bash users]
-    [or]
-    source /path/to/cmake/install/bin/setup_runtime.csh [for csh users]
+    source /path/to/cmake/install/bin/setup_runtime.sh
+
+Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file
 
 ---
 
 ###Testing
-How to run the test suite and post the results to the UV-CDAT Dashboard
+Running the test suite
 
-    cd ~/uvcdat/uvcdat-build
+   cd ~/uvcdat-build
+   ctest
+
+To post the results to the UV-CDAT Dashboard
+
     ctest -D Experimental
 
-For testing VCS
+To only test VCS
 
-    cd ~/uvcdat/uvcdat-build
     ctest -VVV
 
 ---
