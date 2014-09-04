@@ -1,5 +1,8 @@
 ###Supporting Mac OS X 10.8.x and 10.9.x
+#We strongly suggest installing from binaries
+##Installing the Binaries
 
+##Building from Source
 ###System Requirements
 
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
