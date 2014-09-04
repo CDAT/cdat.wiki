@@ -24,12 +24,19 @@ From the command line
     cd build-uvcdat
     ccmake ../uvcdat
     make
-    source /path/to/cmake/install/bin/setup_runtime.sh
+    source /path/to/cmake/install/bin/setup_runtime.sh  [for bash users]
+    [or]
+    source /path/to/cmake/install/bin/setup_runtime.csh [for csh users]
 
 ##Testing
+How to run the test suite and post the results to the UV-CDAT Dashboard
+    cd ~/uvcdat/uvcdat-build
+    ctest -D Experimental
+
+For testing VCS
 
     cd ~/uvcdat/uvcdat-build
-    ctest
+    ctest -VVV
 
 ##Running UV-CDAT GUI
 
