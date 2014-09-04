@@ -43,6 +43,8 @@ For testing VCS
 
     uvcdat
 
+![alt text](http://uvcdat.llnl.gov/media/images/uv-cdat_new_window.png) 
+
 [Xcode]: https://developer.apple.com/xcode/downloads/
 [CMAKE]: http://www.cmake.org
 [Qt4]: http://qt-project.org
