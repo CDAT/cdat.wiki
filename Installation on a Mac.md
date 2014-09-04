@@ -14,6 +14,8 @@
 3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 4. Fortran - [download link](http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg)
 
+---
+
 ##Building & Install
 From the command line
 
@@ -29,6 +31,8 @@ From the command line
     [or]
     source /path/to/cmake/install/bin/setup_runtime.csh [for csh users]
 
+---
+
 ##Testing
 How to run the test suite and post the results to the UV-CDAT Dashboard
 
@@ -39,6 +43,8 @@ For testing VCS
 
     cd ~/uvcdat/uvcdat-build
     ctest -VVV
+
+---
 
 ##Running UV-CDAT GUI
 
