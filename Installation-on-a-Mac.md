@@ -25,7 +25,7 @@ From the command line using bash shell
     make
     source /path/to/cmake/install/bin/setup_runtime.sh
 
-Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file
+**Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 
 ---
 
