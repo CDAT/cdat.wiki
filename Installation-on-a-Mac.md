@@ -1,6 +1,23 @@
 ###Supporting Mac OS X 10.8.x and 10.9.x
+
+###Current Stable Release 1.5
+
 ##We strongly suggest installing from binaries
+
 ##Installing the Binaries
+
+###System Requirements
+* **You must be Root**
+* [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
+* [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
+* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
+### Installing uvcdat
+    mv ~/Downloads/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
+    tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
+    source /path/to/cmake/install/bin/setup_runtime.sh
+
+**Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+
 
 ##Building from Source
 ###System Requirements
