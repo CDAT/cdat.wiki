@@ -1,5 +1,5 @@
 ###Supporting Mac OS X 10.8.x and 10.9.x
-#We strongly suggest installing from binaries
+##We strongly suggest installing from binaries
 ##Installing the Binaries
 
 ##Building from Source
