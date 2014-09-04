@@ -22,7 +22,7 @@ From a bash shell
     source /path/to/cmake/install/bin/setup_runtime.sh
 
 **Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
-Skip to Testing
+#####Skip to Testing
 
 ---
 
