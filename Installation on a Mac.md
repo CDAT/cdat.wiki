@@ -4,8 +4,8 @@ Currently supporting Mac OSX *10.9* & *10.8*
   * visit the app store and download and install Xcode 5
   * [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
 * [CMAKE]
-  * [64 bit](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
-  * [32 bit](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin-universal.dmg)
+  * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
+  * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin-universal.dmg)
 * [Qt4]
   * [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 * Fortran
