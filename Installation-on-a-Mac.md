@@ -1,4 +1,6 @@
-###Supporting Mac OS X 10.8.x and 10.9.x - Current Release 1.5
+###Supporting Mac OS X 10.8.x and 10.9.x 
+Current Stable Release 1.5
+
 ##We strongly suggest installing from binaries
 
 ##Installing the Binaries
