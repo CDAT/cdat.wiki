@@ -32,8 +32,8 @@ From the command line using bash shell
 ###Testing
 Running the test suite
 
-   cd ~/uvcdat-build
-   ctest
+    cd ~/uvcdat-build
+    ctest
 
 To post the results to the UV-CDAT Dashboard
 
