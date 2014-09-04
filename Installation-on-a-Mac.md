@@ -5,7 +5,7 @@ Currently supporting Mac OSX **10.9** & **10.8**
   * [Removing old version of Xcode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
   * once Xcode is installed, next install the command line tools
 
-        xcode-select --install
+          xcode-select --install
 
 * [CMAKE]
   * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
