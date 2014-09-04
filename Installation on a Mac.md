@@ -1,7 +1,11 @@
 ###Supporting Mac OS X 10.8.x and 10.9.x 
 Current Stable Release 1.5
 
+---
+
 ##We strongly suggest installing from binaries
+
+---
 
 ##Installing the Binaries
 ###System Requirements
@@ -20,6 +24,7 @@ From a bash shell
 **Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 Skip to Testing
 
+---
 
 ##Building from Source
 ###System Requirements
