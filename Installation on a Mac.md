@@ -14,10 +14,26 @@ Currently supporting Mac OSX **10.9** & **10.8**
 * Fortran - [download link](http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg)
 
 ##Building & Install
+From the command line
+
+    export GIT_SSL_NO_VERIFY=1
+    cd ~/
+    git clone git://github.com/UV-CDAT/uvcdat.git
+    cd uvcdat
+    mkdir build-uvcdat
+    cd build-uvcdat
+    ccmake ../uvcdat
+    make
+    source /path/to/cmake/install/bin/setup_runtime.sh
 
 ##Testing
 
+    cd ~/uvcdat/uvcdat-build
+    ctest
+
 ##Running UV-CDAT GUI
+
+    uvcdat
 
 [Xcode]: https://developer.apple.com/xcode/downloads/
 [CMAKE]: http://www.cmake.org
