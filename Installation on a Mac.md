@@ -17,6 +17,7 @@ Current Stable Release 1.5
     source /path/to/cmake/install/bin/setup_runtime.sh
 
 **Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+Skip to Testing
 
 
 ##Building from Source
