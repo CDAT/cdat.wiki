@@ -1,4 +1,4 @@
-Currently supporting Mac OSX **10.9** & **10.8**
+#Currently supporting Mac OSX **10.9** & **10.8**
 
 ##System Requirements
 * [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
