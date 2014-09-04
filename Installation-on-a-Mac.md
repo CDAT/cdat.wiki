@@ -1,10 +1,11 @@
-###Supporting Mac OS 10.9 & 10.8
+###Supporting Mac OS X 10.8.x and 10.9.x
 
 ###System Requirements
 
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
-  * [Removing old version of Xcode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
-  * once Xcode is installed, install the command line tools, from the command line enter `xcode-select --install`
+  * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> 
+  * choose Preferences --> click Downloads --> Under Components download Command Line Tools
+  
 2. [CMAKE]
   * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
   * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin-universal.dmg)
