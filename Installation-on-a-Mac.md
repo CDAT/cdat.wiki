@@ -1,4 +1,5 @@
-Currently supporting Mac OSX *10.9* & *10.8*
+Currently supporting Mac OSX **10.9** & **10.8**
+
 ##System Requirements
 * [Xcode]
   * visit the app store and download and install Xcode 5
