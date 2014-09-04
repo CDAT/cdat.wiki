@@ -11,6 +11,7 @@ Current Stable Release 1.5
 * [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
 
 ### Installing uvcdat
+From a bash shell
 
     mv ~/Downloads/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
