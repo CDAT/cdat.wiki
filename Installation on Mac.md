@@ -19,10 +19,10 @@ From a bash shell
 
     mv ~/Downloads/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
-    source /path/to/install/bin/setup_runtime.sh
+    source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-**Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
-#####Skip to Testing
+**Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+#####Skip to Running UV-CDAT GUI
 
 ---
 
@@ -50,7 +50,7 @@ From the command line using bash shell
     cd build-uvcdat
     ccmake ../uvcdat
     make
-    source /path/to/cmake/install/bin/setup_runtime.sh
+    source /path/to/install/bin/setup_runtime.sh
 
 **Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 
