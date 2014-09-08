@@ -30,6 +30,18 @@ From a bash shell
 ##Building from Source
 ###Building & Install
 
+    From the command line using bash shell
+
+    export GIT_SSL_NO_VERIFY=1
+    cd ~/
+    git clone git://github.com/UV-CDAT/uvcdat.git
+    mkdir build-uvcdat
+    cd build-uvcdat
+    ccmake ../uvcdat
+    make
+    source /path/to/cmake/install/bin/setup_runtime.sh
+
+**Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 
 ---
 
