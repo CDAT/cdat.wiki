@@ -13,7 +13,7 @@ Download and install these .dmg files
 From a bash shell
 
     cd /
-    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
+    wget --no-check-certifiacte http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
@@ -39,7 +39,7 @@ Download and install these files
 
 ---
 
-####Building & Install
+####Building & Install (Any User)
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
 To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON    
