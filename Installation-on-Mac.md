@@ -40,9 +40,9 @@ Download and install these files
 ---
 
 ####Building & Install
-* From the command line using bash shell
-* Change YY-MM-DD to todays date
-* To install the full UV-CDAT add `-DCDAT_BUILD_PARALLEL=ON`
+From the command line using bash shell    
+Change YY-MM-DD to todays date    
+To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON    
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
