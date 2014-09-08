@@ -24,7 +24,7 @@ From a bash shell
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
 **Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
-#####Skip to Testing
+#####Skip to Running UV-CDAT GUI
 
 ---
 
