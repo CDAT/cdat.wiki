@@ -14,7 +14,7 @@ Current Stable Release 1.5
 
 *[Qt](http://qt-project.org)
   * [RedHat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2)
-  * CentOS](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2)
+  * [CentOS](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2)
 ---
 
 ##Installing the Binaries
