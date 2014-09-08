@@ -17,8 +17,8 @@ From a bash shell
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-**Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
-** Or add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to the bottom of your `~/tshrc` file **
+* **For Bash add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **For Tsh add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file **
 
 #####Skip to Running UV-CDAT GUI
 
