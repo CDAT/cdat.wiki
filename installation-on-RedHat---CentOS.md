@@ -3,29 +3,28 @@ Current Stable Release 1.5
 
 ---
 
-##We strongly suggest installing from binaries
-
----
-
-###System Requirements
-**You must be Root**
+###System Requirements (Must be Root)
 **You must have access to the EPEL Repos** [help link](http://www.thegeekstuff.com/2012/06/enable-epel-repository)
 
     sudo yum install cmake cmake-gui wget libpng-devel libxml2-devel libxslt-devel xorg* sqlite-devel bzip2 gdbm-devel libXt-devel openssl-devel gcc-gfortran libgfortran tcl-devel tk-devel libdbi-devel libicu-devel libXi-devel mesa-libGLU-devel mesa-libGL-devel PyQt4-devel
 
-* [Qt](http://qt-project.org)
+* [Qt](http://qt-project.org) 
   * RedHat use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
   * CentOS use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2
 
 Installing Qt
 
+    cd /
     wget --no-check-certificate Qt-URL-from-above
     tar xvjf qt-YOUR-VERSION-4.8.4.tar.bz2
 
 ---
 
-##Installing the Binaries
+##Installing the Binaries (Strongly Suggested)
 **You must be Root**
+ 
+    sudo -s
+
 From a bash shell
 
     cd /
@@ -33,26 +32,30 @@ From a bash shell
     tar xvjf UV-CDAT-1.5.1-RedHat6-64bit.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-**Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
+
 #####Skip to Running UV-CDAT GUI
 
 ---
 
-##Building from Source
+##Building from Source (Any User)
 ###Building & Install
-**Any User** (root not required)
-From the command line using bash shell
+From the command line using bash shell    
+Change YY-MM-DD to todays date    
+To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON    
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    ccmake ../uvcdat
-    make
-    source /path/to/install/bin/setup_runtime.sh
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    make -j4
+    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-**Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
 
 ---
 
@@ -60,15 +63,11 @@ From the command line using bash shell
 Running the test suite
 
     cd ~/uvcdat-build
-    ctest
+    ctest -j4
 
 To post the results to the UV-CDAT Dashboard
 
     ctest -D Experimental
-
-To only test VCS
-
-    ctest -VVV
 
 ---
 
