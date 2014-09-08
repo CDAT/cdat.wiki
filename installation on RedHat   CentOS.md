@@ -11,7 +11,7 @@ Current Stable Release 1.5
 **You must be Root**
 **You must have access to the EPEL Repos** [help link](http://www.thegeekstuff.com/2012/06/enable-epel-repository)
 
-    sudo yum install cmake wget libpng12-dev libxml2-dev libxslt1-dev xorg-dev sqlite3 libsqlite3-dev libbz2-dev libgdbm-dev libxt-dev libssl-dev gfortran g++ tcl-dev tk-dev libgdbm-dev libdb-dev libicu-dev libxi-dev libglu1-mesa-dev libgl1-mesa-dev libqt4-opengl-dev libbz2-dev 
+    sudo yum install cmake cmake-gui wget libpng-devel libxml2-devel libxslt-devel xorg* sqlite-devel bzip2 gdbm-devel libXt-devel openssl-devel gcc-gfortran libgfortran tcl-devel tk-devel libdbi-devel libicu-devel libXi-devel mesa-libGLU-devel mesa-libGL-devel 
 
 * [Qt](http://qt-project.org)
   * RedHat use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
@@ -29,8 +29,8 @@ Installing Qt
 From a bash shell
 
     cd /
-    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2 --no-check-certificate
-    tar xvjf UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2
+    wget --no-check-certificate http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-RedHat6-64bit.tar.bz2
+    tar xvjf UV-CDAT-1.5.1-RedHat6-64bit.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
 **Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
