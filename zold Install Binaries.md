@@ -1,4 +1,4 @@
-# Please look at the [system requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements) **FIRST**
+# Please look at the [system requirements](https://github.com/UV-CDAT/uvcdat/wiki/zold-System-Requirements) **FIRST**
 
 
 **You will need admin privileges**
