@@ -41,7 +41,7 @@ From a bash shell
     cd build-uvcdat
     ccmake ../uvcdat
     make
-    source /path/to/cmake/install/bin/setup_runtime.sh
+    source /path/to/install/bin/setup_runtime.sh
 
 **Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 
