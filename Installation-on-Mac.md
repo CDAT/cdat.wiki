@@ -53,8 +53,8 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
-* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
+* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file
 
 ---
 
