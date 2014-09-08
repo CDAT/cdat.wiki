@@ -3,47 +3,48 @@ Current Stable Release 1.5
 
 ---
 
-##We strongly suggest installing from binaries
-
----
-
-###System Requirements
-**You must be Root**
+###System Requirements 
 
     sudo apt-get install cmake cmake-curses-gui wget libqt4-dev libpng12-dev libxml2-dev libxslt1-dev xorg-dev sqlite3 libsqlite3-dev libbz2-dev libgdbm-dev libxt-dev libssl-dev gfortran g++ qt4-dev-tools tcl-dev tk-dev libgdbm-dev libdb-dev libicu-dev libxi-dev libglu1-mesa-dev libgl1-mesa-dev libqt4-opengl-dev libbz2-dev 
 
 ---
 
-##Installing the Binaries
+##Installing the Binaries (Strongly Suggested)
 **You must be Root**
+
+    sudo -s
+
 From a bash shell
 
     cd /
-    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2 --no-check-certificate
+    wget --no-check-certificate http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2 
     tar xvjf UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-**Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
+
 #####Skip to Running UV-CDAT GUI
 
 ---
 
-##Building from Source
+##Building from Source (All Users)
 ###Building & Install
-**Any User** (root not required)
-
-    From the command line using bash shell
+From the command line using bash shell    
+Change YY-MM-DD to todays date    
+To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON    
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    ccmake ../uvcdat
-    make
-    source /path/to/install/bin/setup_runtime.sh
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    make -j4
+    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-**Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
 
 ---
 
@@ -51,15 +52,11 @@ From a bash shell
 Running the test suite
 
     cd ~/uvcdat-build
-    ctest
+    ctest -j4
 
 To post the results to the UV-CDAT Dashboard
 
     ctest -D Experimental
-
-To only test VCS
-
-    ctest -VVV
 
 ---
 
