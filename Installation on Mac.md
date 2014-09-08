@@ -41,8 +41,8 @@ Download and install these files
 
 ####Building & Install
 * From the command line using bash shell
-* To install the full UV-CDAT add `-DCDAT_BUILD_PARALLEL=ON`
 * Change YY-MM-DD to todays date
+* To install the full UV-CDAT add `-DCDAT_BUILD_PARALLEL=ON`
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
@@ -53,8 +53,8 @@ Download and install these files
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-**Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
-** Or add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to the bottom of your `~/tshrc` file **
+* **Bash: add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
+* **Tsh: add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
 
 ---
 
