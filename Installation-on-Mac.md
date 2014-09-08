@@ -3,32 +3,29 @@ Current Stable Release 1.5
 
 ---
 
-##We strongly suggest installing from binaries
-
----
-
-##Installing the Binaries
-###System Requirements
-* **You must be Root**
+##Installing the Binaries (Strongly Suggested)
+###System Requirements (Must Be Root)
+Download and install these .dmg files
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
 * [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
-* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
 
 ### Installing uvcdat
 From a bash shell
 
-    mv ~/Downloads/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
+    cd /
+    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
 **Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+** Or add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to the bottom of your `~/tshrc` file **
 #####Skip to Running UV-CDAT GUI
 
 ---
 
 ##Building from Source
 ###System Requirements
-
+Download and install these files
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
   * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
   ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
@@ -41,18 +38,21 @@ From a bash shell
 ---
 
 ###Building & Install
-From the command line using bash shell
+* From the command line using bash shell
+* To install the full UV-CDAT add `-DCDAT_BUILD_PARALLEL=ON`
+* Change YY-MM-DD to todays date
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    ccmake ../uvcdat
-    make
-    source /path/to/install/bin/setup_runtime.sh
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    make -j4
+    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
 **Now add `source /path/to/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
+** Or add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to the bottom of your `~/tshrc` file **
 
 ---
 
@@ -65,10 +65,6 @@ Running the test suite
 To post the results to the UV-CDAT Dashboard
 
     ctest -D Experimental
-
-To only test VCS
-
-    ctest -VVV
 
 ---
 
