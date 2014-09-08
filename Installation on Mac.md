@@ -4,12 +4,12 @@ Current Stable Release 1.5
 ---
 
 ##Installing the Binaries (Strongly Suggested)
-###System Requirements (Must Be Root)
+####System Requirements (Must Be Root)
 Download and install these .dmg files
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
 * [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
 
-### Installing uvcdat
+#### Installing uvcdat (Must Be Root)
 From a bash shell
 
     cd /
@@ -19,12 +19,13 @@ From a bash shell
 
 **Now add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 ** Or add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to the bottom of your `~/tshrc` file **
+
 #####Skip to Running UV-CDAT GUI
 
 ---
 
-##Building from Source
-###System Requirements
+##Building from Source (Any User)
+####System Requirements
 Download and install these files
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
   * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
@@ -37,7 +38,7 @@ Download and install these files
 
 ---
 
-###Building & Install
+####Building & Install
 * From the command line using bash shell
 * To install the full UV-CDAT add `-DCDAT_BUILD_PARALLEL=ON`
 * Change YY-MM-DD to todays date
