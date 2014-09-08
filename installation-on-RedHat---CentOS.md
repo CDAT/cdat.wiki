@@ -9,8 +9,9 @@ Current Stable Release 1.5
 
 ###System Requirements
 **You must be Root**
+**You must have access to the EPEL Repos** [help link](http://www.thegeekstuff.com/2012/06/enable-epel-repository)
 
-    sudo apt-get install cmake wget libpng12-dev libxml2-dev libxslt1-dev xorg-dev sqlite3 libsqlite3-dev libbz2-dev libgdbm-dev libxt-dev libssl-dev gfortran g++ tcl-dev tk-dev libgdbm-dev libdb-dev libicu-dev libxi-dev libglu1-mesa-dev libgl1-mesa-dev libqt4-opengl-dev libbz2-dev 
+    sudo yum install cmake wget libpng12-dev libxml2-dev libxslt1-dev xorg-dev sqlite3 libsqlite3-dev libbz2-dev libgdbm-dev libxt-dev libssl-dev gfortran g++ tcl-dev tk-dev libgdbm-dev libdb-dev libicu-dev libxi-dev libglu1-mesa-dev libgl1-mesa-dev libqt4-opengl-dev libbz2-dev 
 
 * [Qt](http://qt-project.org)
   * RedHat use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
