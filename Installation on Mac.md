@@ -18,7 +18,7 @@ From a bash shell
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
 * **For Bash add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file**
-* **For Tsh add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file **
+* **For Tsh add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file**
 
 #####Skip to Running UV-CDAT GUI
 
