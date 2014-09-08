@@ -62,7 +62,7 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
 Running the test suite
 
     cd ~/uvcdat-build
-    ctest
+    ctest -j4
 
 To post the results to the UV-CDAT Dashboard
 
