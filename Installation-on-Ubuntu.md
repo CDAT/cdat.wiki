@@ -15,6 +15,7 @@ Current Stable Release 1.5
 ---
 
 ##Installing the Binaries
+**You must be Root**
 From a bash shell
 
     cd /
@@ -29,6 +30,7 @@ From a bash shell
 
 ##Building from Source
 ###Building & Install
+**Any User** (root not required)
 
     From the command line using bash shell
 
