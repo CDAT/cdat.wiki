@@ -4,7 +4,7 @@ Current Stable Release 1.5
 ---
 
 ##Installing the Binaries (Strongly Suggested)
-####System Requirements (Must Be Root)
+####System Requirements
 Download and install these .dmg files
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
 * [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
