@@ -19,7 +19,7 @@ From a bash shell
 
     mv ~/Downloads/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
-    source /path/to/cmake/install/bin/setup_runtime.sh
+    source /path/to/install/bin/setup_runtime.sh
 
 **Now add `source /path/to/cmake/install/bin/setup_runtime.sh` to the bottom of your `~/.bashrc` file**
 #####Skip to Testing
