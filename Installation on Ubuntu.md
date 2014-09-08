@@ -28,7 +28,7 @@ From a bash shell
 
 ---
 
-##Building from Source (All Users)
+##Building from Source (Any Users)
 ###Building & Install
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
