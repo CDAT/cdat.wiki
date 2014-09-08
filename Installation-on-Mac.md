@@ -27,6 +27,7 @@ From a bash shell
 ##Building from Source (Any User)
 ####System Requirements
 Download and install these files
+
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
   * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
   ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
