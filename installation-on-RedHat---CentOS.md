@@ -41,8 +41,7 @@ From a bash shell
 ##Building from Source
 ###Building & Install
 **Any User** (root not required)
-
-    From the command line using bash shell
+From the command line using bash shell
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
