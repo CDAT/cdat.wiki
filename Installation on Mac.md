@@ -4,8 +4,8 @@ Current Stable Release 1.5
 ---
 
 ##Installing the Binaries (Strongly Suggested)
-####System Requirements
-Download and install these files (Must Be Root)
+####System Requirements (Must Be Root)
+Download and install these files 
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
 * [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
 * [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
@@ -27,7 +27,7 @@ From a bash shell
 ---
 
 ##Building from Source (Any User)
-####System Requirements
+####System Requirements (Must Be Root)
 Download and install these files
 
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
