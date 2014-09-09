@@ -26,7 +26,7 @@ From a bash shell
 
 ---
 
-##Building from Source (Any User)
+##Building from Source 
 ####System Requirements (Must Be Root)
 Download and install these files
 
