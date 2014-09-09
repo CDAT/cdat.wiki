@@ -8,12 +8,14 @@ Current Stable Release 1.5
 Download and install these .dmg files
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
 * [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
+* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
 
 #### Installing uvcdat (Must Be Root)
 From a bash shell
 
+    sudo mv ~/Downloads UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
+    sudo -s
     cd /
-    wget --no-check-certifiacte http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
