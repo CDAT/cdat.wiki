@@ -19,8 +19,8 @@ From a bash shell
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file
+* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bash_profile` file
+* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tsh_profile` file
 
 #####Skip to Running UV-CDAT GUI
 
@@ -51,17 +51,17 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-app/YY-MM-DD
     make -j4
-    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
+    source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file
+* Bash users add `source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bash_profile` file
+* Tsh users add  `source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.tsh' to your `~/tsh_profile` file
 
 ---
 
 ###Testing
-Running the test suite
+Running the test suite (Don't forget to source setup_runtime.sh)
 
     cd ~/uvcdat-build
     ctest -j4
@@ -72,7 +72,7 @@ To post the results to the UV-CDAT Dashboard
 
 ---
 
-###Running UV-CDAT GUI
+###Running UV-CDAT GUI (Don't forget to source setup_runtime.sh)
 
     uvcdat
 
