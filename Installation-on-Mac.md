@@ -49,14 +49,15 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
-    mkdir build-uvcdat
-    cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-app/YY-MM-DD
+    mkdir uvcdat-build
+    cd uvcdat-build
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-app/YY-MM-DD -DGIT_PROTOCOL=http://
     make -j4
     source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.sh
 
 * Bash users add `source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bash_profile` file
 * Tsh users add  `source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.tsh' to your `~/tsh_profile` file
+* [Which remote URL should I use](https://help.github.com/articles/which-remote-url-should-i-use)
 
 ---
 
