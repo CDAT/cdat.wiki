@@ -6,7 +6,7 @@ Current Stable Release 1.5
 ###System Requirements (Must be Root)
 **You must have access to the EPEL Repos** [help link](http://www.thegeekstuff.com/2012/06/enable-epel-repository)
 
-    sudo yum install cmake cmake-gui wget libpng-devel libxml2-devel libxslt-devel xorg* sqlite-devel bzip2 gdbm-devel libXt-devel openssl-devel gcc-gfortran libgfortran tcl-devel tk-devel libdbi-devel libicu-devel libXi-devel mesa-libGLU-devel mesa-libGL-devel PyQt4-devel
+    sudo yum install cmake cmake-gui wget libpng-devel libxml2-devel libxslt-devel xorg* sqlite-devel bzip2 gdbm-devel libXt-devel openssl-devel gcc-gfortran libgfortran tcl-devel tk-devel libdbi-devel libicu-devel libXi-devel mesa-libGLU-devel mesa-libGL-devel PyQt4-devel gcc-c++
 
 ---
 ###[Qt](http://qt-project.org) 
