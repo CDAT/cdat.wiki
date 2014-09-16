@@ -19,8 +19,8 @@ Current Stable Release 1.5
 
   * please add Qt to your path (example in bash) add this to your .bashrc
 
-         export Qt=/usr/local/Qt/4.8.5/bin/
-         export PATH=$PATH:$Qt
+          export Qt=/usr/local/Qt/4.8.5/bin/
+          export PATH=$PATH:$Qt
 
 * **CentOS**
 
