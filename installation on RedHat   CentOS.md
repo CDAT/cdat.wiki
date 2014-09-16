@@ -8,15 +8,29 @@ Current Stable Release 1.5
 
     sudo yum install cmake cmake-gui wget libpng-devel libxml2-devel libxslt-devel xorg* sqlite-devel bzip2 gdbm-devel libXt-devel openssl-devel gcc-gfortran libgfortran tcl-devel tk-devel libdbi-devel libicu-devel libXi-devel mesa-libGLU-devel mesa-libGL-devel PyQt4-devel
 
-* [Qt](http://qt-project.org) 
-  * RedHat use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
-  * CentOS use http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2
+---
+###[Qt](http://qt-project.org) 
+* **RedHat**
 
-Installing Qt
+       cd /
+       wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
+       mv qt-RH6-64bit-4.8.5.tar.bz2 qt-RH6-64bit-4.8.5.tar
+       tar xvjf qt-RH6-64bit-4.8.5.tar
 
-    cd /
-    wget --no-check-certificate Qt-URL-from-above
-    tar xvjf qt-YOUR-VERSION-4.8.4.tar.bz2
+  * please add Qt to your path (example in bash) add this to your .bashrc
+
+        export Qt=/usr/local/Qt/4.8.5/bin/
+        export PATH=$PATH:$Qt
+
+* **CentOS**
+
+        wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2
+        tar xvjf qt-YOUR-VERSION-4.8.4.tar.bz2
+
+  * please add Qt to your path (example in bash) add this to your .bashrc
+
+        export Qt=/usr/local/uvcdat/Qt/4.8.5/bin/
+        export PATH=$PATH:$Qt
 
 ---
 
