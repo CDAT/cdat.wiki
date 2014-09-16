@@ -12,10 +12,10 @@ Current Stable Release 1.5
 ###[Qt](http://qt-project.org) 
 * **RedHat**
 
-       cd /
-       wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
-       mv qt-RH6-64bit-4.8.5.tar.bz2 qt-RH6-64bit-4.8.5.tar
-       tar xvjf qt-RH6-64bit-4.8.5.tar
+        cd /
+        wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
+        mv qt-RH6-64bit-4.8.5.tar.bz2 qt-RH6-64bit-4.8.5.tar
+        tar xvjf qt-RH6-64bit-4.8.5.tar
 
   * please add Qt to your path (example in bash) add this to your .bashrc
 
@@ -25,7 +25,7 @@ Current Stable Release 1.5
 * **CentOS**
 
         wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2
-        tar xvjf qt-YOUR-VERSION-4.8.4.tar.bz2
+        tar xvjf qt-CentOS-6.3-64bit-4.8.4.tar.bz2
 
   * please add Qt to your path (example in bash) add this to your .bashrc
 
