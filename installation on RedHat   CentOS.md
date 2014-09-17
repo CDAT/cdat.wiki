@@ -47,7 +47,7 @@ From a bash shell
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
 * Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file
+* Csh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.csh' to your `~/.cshrc` file
 
 #####Skip to Running UV-CDAT GUI
 
@@ -69,7 +69,7 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
 * Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tshrc` file
+* Csh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.csh' to your `~/.cshrc` file
 
 ---
 
