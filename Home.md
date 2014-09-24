@@ -26,18 +26,18 @@ scripts/setup_for_development.sh
 ##### Commit
 -------------------------------------------
 ``
-> git fetch --all -p 
-> git checkout master 
-> git reset --hard origin/master 
-> git checkout -b your_branch_name 
-> ** make changes here ** 
-> git commit 
-> git push origin HEAD 
-> ** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request ** 
+git fetch --all -p
+git checkout master
+git reset --hard origin/master
+git checkout -b your_branch_name
+** make changes here **
+git commit
+git push origin HEAD
+** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request **
 ``
 
 #### Starting Points
-* [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)
+* [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)   
 * [What is actually built?](https://github.com/UV-CDAT/uvcdat/wiki/What-Is-Built)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
 * [Use Cases](https://github.com/UV-CDAT/uvcdat/wiki/Use-Cases)
