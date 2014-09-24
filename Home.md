@@ -26,14 +26,14 @@ scripts/setup_for_development.sh
 ##### Commit
 -------------------------------------------
 ``
-git fetch --all -p 
-git checkout master 
-git reset --hard origin/master 
-git checkout -b your_branch_name 
-** make changes here ** 
-git commit 
-git push origin HEAD 
-** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request ** 
+> git fetch --all -p 
+> git checkout master 
+> git reset --hard origin/master 
+> git checkout -b your_branch_name 
+> ** make changes here ** 
+> git commit 
+> git push origin HEAD 
+> ** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request ** 
 ``
 
 #### Starting Points
@@ -48,4 +48,3 @@ git push origin HEAD
 * [System Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
 * [Dashboard, Testing, and Validation](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
 * [Development](https://github.com/UV-CDAT/uvcdat/wiki/Development)
-
