@@ -11,15 +11,16 @@
 
 #### For Developers
 ##### Clone
+-------------------------------------------
 git clone git@github.com:UV-CDAT/uvcdat.git
 
 ##### Setup developement enviroment
-=============================
+-------------------------------------------
 cd uvcdat
 scripts/setup_for_development.sh
 
 ##### Commit
-=============================
+-------------------------------------------
 git fetch --all -p
 git checkout master
 git reset --hard origin/master
