@@ -11,7 +11,6 @@
 
 #### For Developers
 ##### Clone
-=============================
 git clone git@github.com:UV-CDAT/uvcdat.git
 
 ##### Setup developement enviroment
