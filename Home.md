@@ -27,15 +27,13 @@ git commit
 git push origin HEAD  
 ** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request **  
 
-#### Starting Points
+* [System Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
+* [Dashboard, Testing, and Validation](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
+
+---
+
+#### Related
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)   
 * [What is actually built?](https://github.com/UV-CDAT/uvcdat/wiki/What-Is-Built)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
 * [Use Cases](https://github.com/UV-CDAT/uvcdat/wiki/Use-Cases)
-
----
-
-#### Useful Information
-* [System Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
-* [Dashboard, Testing, and Validation](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
-* [Development](https://github.com/UV-CDAT/uvcdat/wiki/Development)
