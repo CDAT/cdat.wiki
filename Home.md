@@ -15,13 +15,10 @@
 ``
 git clone git@github.com:UV-CDAT/uvcdat.git
 ``
-
 ##### Setup developement enviroment
 -------------------------------------------
-``
-cd uvcdat
-scripts/setup_for_development.sh
-``
+cd uvcdat  
+scripts/setup_for_development.sh  
 
 ##### Commit
 -------------------------------------------
