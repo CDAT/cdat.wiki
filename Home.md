@@ -9,7 +9,7 @@
 
 ---
 
-#### For Developers
+#### Developers
 ##### Clone
 -------------------------------------------
 git clone git@github.com:UV-CDAT/uvcdat.git
@@ -30,7 +30,7 @@ git commit
 git push origin HEAD
 ** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request **
 
-#####Starting Points
+#### Starting Points
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)
 * [What is actually built?](https://github.com/UV-CDAT/uvcdat/wiki/What-Is-Built)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
@@ -38,7 +38,7 @@ git push origin HEAD
 
 ---
 
-#####Useful Information
+#### Useful Information
 * [System Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
 * [Dashboard, Testing, and Validation](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
 * [Development](https://github.com/UV-CDAT/uvcdat/wiki/Development)
