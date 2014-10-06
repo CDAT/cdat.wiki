@@ -1,5 +1,6 @@
-###Welcome to the UVCDAT wiki!
+### Welcome to the UVCDAT wiki!
 
+Installation instructions: [Ubuntu](Installation-on-Ubuntu), [Mac OS X](Installation-on-Mac)
 ---
 
 #### Support
