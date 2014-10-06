@@ -22,9 +22,6 @@ From a bash shell
     tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
     source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bash_profile` file
-* Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tsh_profile` file
-
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
 
 ---
@@ -48,8 +45,8 @@ Download and install these files
 
 #### Building & Install (Any User)
 
-From the command line using bash shell
-Change YY-MM-DD to todays date
+From the command line using bash shell  
+Change YY-MM-DD to todays date  
 To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
 
     export GIT_SSL_NO_VERIFY=1
@@ -64,6 +61,7 @@ To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
 ---
 
 ### Testing
+
 Running the test suite (Don't forget to source setup_runtime.sh)
 
     cd ~/uvcdat-build
