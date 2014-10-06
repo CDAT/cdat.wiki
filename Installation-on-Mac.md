@@ -25,7 +25,7 @@ From a bash shell
 * Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bash_profile` file
 * Tsh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.tsh' to your `~/tsh_profile` file
 
-**Skip to [Running UV-CDAT GUI]**
+**Skip to [Running UV-CDAT GUI](#Running UV-CDAT GUI)**
 
 ---
 
