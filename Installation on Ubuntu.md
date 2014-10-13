@@ -1,5 +1,5 @@
 ### Supporting Ubuntu 13.x and 14.x
-Current Stable Release 1.5
+Current Stable Release 2.0
 
 ---
 
@@ -18,31 +18,31 @@ Current Stable Release 1.5
 From a bash shell
 
     cd /
-    wget --no-check-certificate http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2 
-    tar xvjf UV-CDAT-1.5.1-Ubuntu-13.10-64bit.tar.bz2
-    source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
+    wget hhttp://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Ubuntu-14.04-64bit.tar.gz 
+    tar xvjf UV-CDAT-2.0.0-Ubuntu-14.04-64bit.tar.gz
+    source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
 
 ---
 
-## Building from Source (Any Users)
-
-### Building & Install
-
-From the command line using bash shell  
-Change YY-MM-DD to todays date  
-To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
+##Building from Source (Any User)
+###Building & Install
+From the command line using bash shell    
+Change YY-MM-DD to todays date    
+There are three build option LITE/DEFAULT/ALL
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
-    cmake
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
+
+* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 ---
 
