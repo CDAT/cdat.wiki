@@ -7,20 +7,22 @@ Current Stable Release 1.5
 
 #### System Requirements (Must Be Root)
 
-Download and install these files
-* [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-mac-opensource-4.8.5.dmg/download)
-* [gfortran](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/gfortran-4.8.2-MountainLion.dmg/download)
-* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-Darwin-10.8.tar.bz2/download)
+Download and install these files for your version only
+* [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/qt-opensource-mac-4.8.6-1.dmg/download)
+* [gfortran 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.8.2-MountainLion.dmg/download)
+* [gfortran 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.9.0-Mavericks.dmg/download)
+* [uvcdat 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Darwin-10.8.tar.gz/download)
+* [uvcdat 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Mac-10.9.tar.gz/download)
 
 #### Installing uvcdat (Must Be Root)
 
 From a bash shell
 
-    sudo mv ~/Downloads UV-CDAT-1.5.1-Darwin-10.8.tar.bz2 /
+    sudo mv ~/Downloads/UV-CDAT-2.0.0-Mac-10.X.tar.gz /
     sudo -s
     cd /
-    tar xvjf UV-CDAT-1.5.1-Darwin-10.8.tar.bz2
-    source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
+    tar xvjf UV-CDAT-2.0.0-Mac-10.X.tar.gz
+    source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
 
@@ -43,20 +45,22 @@ Download and install these files
 
 ---
 
-#### Building & Install (Any User)
-
-From the command line using bash shell  
-Change YY-MM-DD to todays date  
-To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON
+###Building & Install
+From the command line using bash shell    
+Change YY-MM-DD to todays date    
+There are three build option LITE/DEFAULT/ALL
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
-    mkdir uvcdat-build
-    cd uvcdat-build
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-app/YY-MM-DD -DGIT_PROTOCOL=http://
+    mkdir build-uvcdat
+    cd build-uvcdat
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
     make -j4
-    source ~/uvcdat-app/YY-MM-DD/bin/setup_runtime.sh
+    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
+
+* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 ---
 
