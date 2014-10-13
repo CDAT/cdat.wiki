@@ -1,5 +1,5 @@
 ###Supporting RedHat6 / CentOS6
-Current Stable Release 1.5
+Current Stable Release 2.0
 
 ---
 
