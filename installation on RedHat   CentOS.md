@@ -10,26 +10,14 @@ Current Stable Release 2.0
 
 ---
 ###[Qt](http://qt-project.org) 
-* **RedHat**
 
-        cd /
-        wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-RH6-64bit-4.8.5.tar.bz2
-        mv qt-RH6-64bit-4.8.5.tar.bz2 qt-RH6-64bit-4.8.5.tar
-        tar xvjf qt-RH6-64bit-4.8.5.tar
+    cd /
+    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2
+    tar xvjf qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2
 
   * please add Qt to your path (example in bash) add this to your .bashrc
 
-          export Qt=/usr/local/Qt/4.8.5/bin/
-          export PATH=$PATH:$Qt
-
-* **CentOS**
-
-        wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/qt-CentOS-6.3-64bit-4.8.4.tar.bz2
-        tar xvjf qt-CentOS-6.3-64bit-4.8.4.tar.bz2
-
-  * please add Qt to your path (example in bash) add this to your .bashrc
-
-          export Qt=/usr/local/uvcdat/Qt/4.8.5/bin/
+          export Qt=/usr/local/uvcdat/Qt/4.8.4/bin/
           export PATH=$PATH:$Qt
 
 ---
@@ -42,12 +30,12 @@ Current Stable Release 2.0
 From a bash shell
 
     cd /
-    wget --no-check-certificate http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5/UV-CDAT-1.5.1-RedHat6-64bit.tar.bz2
-    tar xvjf UV-CDAT-1.5.1-RedHat6-64bit.tar.bz2
-    source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh
+    wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-CentOS6.5-RedHat6-64bit.tar.gz
+    tar xvjf UV-CDAT-2.0.0-CentOS6.5-RedHat6-64bit.tar.gz
+    source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Csh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.csh` to your `~/.cshrc` file
+* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 #####Skip to Running UV-CDAT GUI
 
@@ -57,19 +45,19 @@ From a bash shell
 ###Building & Install
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
-To install the full UV-CDAT add -DCDAT_BUILD_PARALLEL=ON    
+There are three build option LITE/DEFAULT/ALL
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Csh users add  `source /usr/local/uvcdat/1.5.1/bin/setup_runtime.csh` to your `~/.cshrc` file
+* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 ---
 
