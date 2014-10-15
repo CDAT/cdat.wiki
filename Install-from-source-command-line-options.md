@@ -6,6 +6,11 @@
 * DEFAULT:
 * ALL:
 
+Packages | LEAN | DEFAULT | ALL
+---      | ---  | ---     | ---
+QT       |      |         |  X
+Example  | X    | X       | X
+
 ### -DGIT_PROTOCOL=
 * http://
 * ~~https://~~
