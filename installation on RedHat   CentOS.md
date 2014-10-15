@@ -45,19 +45,21 @@ From a bash shell
 ###Building & Install
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
-There are three build option LITE/DEFAULT/ALL
+There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL -DGIT_PROTOCOL=git://
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    #repeat this line
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
+* Bash users add `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 ---
 
