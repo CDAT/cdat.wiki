@@ -43,8 +43,8 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
+* Bash users add `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
 
 ---
 
