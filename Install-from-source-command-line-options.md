@@ -1,5 +1,15 @@
-##LEAN:
+### -DCMAKE_INSTALL_PREFIX=
+* /path/to/directory/to/install
 
-##DEFAULT:
+### -DCDAT_BUILD_MODE=
+* LEAN:
+* DEFAULT:
+* ALL:
 
-##ALL:
+### -DGIT_PROTOCOL=
+* http://
+* ~~https://~~
+* git://
+
+### -DQT_QMAKE_EXECUTABLE=
+* /path/to/qmake
