@@ -38,6 +38,8 @@ There are three build option LITE/DEFAULT/ALL
     mkdir build-uvcdat
     cd build-uvcdat
     cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
+    #repeat this line
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
