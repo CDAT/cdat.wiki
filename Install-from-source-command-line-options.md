@@ -13,3 +13,7 @@
 
 ### -DQT_QMAKE_EXECUTABLE=
 * /path/to/qmake
+
+### -DCDAT_BUILD_CMOR=
+* ON
+* OFF
