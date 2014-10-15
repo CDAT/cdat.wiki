@@ -52,7 +52,7 @@ There are three build option LITE/DEFAULT/ALL
     git clone git://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD -DCDAT_BUILD_MODE=ALL -DGIT_PROTOCOL=git://
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
