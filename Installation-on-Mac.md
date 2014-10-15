@@ -1,5 +1,5 @@
 ### Supporting Mac OS X 10.8.x and 10.9.x 
-Current Stable Release 1.5
+Current Stable Release 2.0
 
 ---
 
