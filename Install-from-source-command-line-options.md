@@ -17,3 +17,7 @@
 ### -DCDAT_BUILD_CMOR=
 * ON
 * OFF
+
+### -DCDAT_BUILD_GUI=
+* ON
+* OFF
