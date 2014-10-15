@@ -37,7 +37,7 @@ From a bash shell
 * Bash users add `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh` to your `~/.bashrc` file
 * Csh users add  `source /usr/local/uvcdat/2.0.0/bin/setup_runtime.csh` to your `~/.cshrc` file
 
-#####Skip to Running UV-CDAT GUI
+**Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
 
 ---
 
