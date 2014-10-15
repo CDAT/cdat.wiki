@@ -1,23 +1,30 @@
-### -DCMAKE_INSTALL_PREFIX=
+#####-DCMAKE_INSTALL_PREFIX=
+* This option will define where the build binary of UV-CDAT will be built
 * /path/to/directory/to/install
 
-### -DGIT_PROTOCOL=
+
+##### -DGIT_PROTOCOL=
+* This option set what protocol to use when using git to fetch files
 * http://
 * ~~https://~~
 * git://
 
-### -DQT_QMAKE_EXECUTABLE=
+##### -DQT_QMAKE_EXECUTABLE=
+* This option tells cmake where Qt is installed 
 * /path/to/qmake
 
-### -DCDAT_BUILD_CMOR=
+##### -DCDAT_BUILD_CMOR=
+* This option sets wether or not CMOR will be built regardless of Mode
 * ON
 * OFF
 
-### -DCDAT_BUILD_GUI=
+##### -DCDAT_BUILD_GUI=
+* This Option will include or exclude all the packages required for the GUI
 * ON
 * OFF
 
-### -DCDAT_BUILD_MODE=
+##### -DCDAT_BUILD_MODE=
+* This option defines what packages will be built by cmake
 * LEAN:
 * DEFAULT:
 * ALL:
