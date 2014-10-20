@@ -1,5 +1,4 @@
 
-
 ***
 ***
 # About UVCDAT regression testing.
@@ -13,6 +12,19 @@ UVCDAT's CMake based build system includes a set of regression test targets. The
 A set of desktop machines have been configured via cronjobs to download the UVCDAT source code, build, run the tests, and submit the results every night to a [CDash](http://open.cdash.org/index.php?project=UV-CDAT) server running at kitware. By looking at the results one can easily see if any of the features described below are working properly on any given day.
 
 ### Technical Details
+
+#### Testdata Repository
+
+The [uvcdat-testdata repository](https://github.com/UV-CDAT/uvcdat-testdata) contains the baseline images for the regression tests. It is cloned by default to ${CMAKE_BINARY_DIR}/uvcdat-testdata, though this can be configured to use another (possibly shared) location by changing the UVCDAT_GIT_TESTDATA_DIR cmake variable.
+
+The "update-testdata" build target will:
+1) Clone the testdata repo to the specified directory if the directory does not exist.
+2) If the local directory is an existing, clean clone of the proper repository's master branch, the repository is updated.
+3) A warning is printed if the update/clone fails, but the build will continue.
+
+By default, history is not fetched for the testdata repo. The full repository history can be obtained by running "git clone --unshallow" in the uvcdat-testdata directory.
+
+To update a baseline image or add a new one, create a branch of the testdata repo and submit a pull request. Refer to the testdata pull request in any associated uvcdat pull requests to ensure that the repositories are updated appropriately.
 
 #### Dashboard setup
 The dashboard submitter run jobs that run the cmake script located in the UVCDAT source code's CMake/dashboard/dashboard.cmake via a _crontab_ script like so:
@@ -64,11 +76,11 @@ ${SRC}/testing/uvcdat/CMakeLists.txt, giving it your script and tag
 name, your aliased datafile name, and a image result filename.
 8. Run your test by compiling and running "ctest -V" (to just run your test instead of all of them, use "ctest -V -R \<name_of_your_test\>").
 9. Copy the generated test image file from
-${BLD}/Testing/Temporary/testname.pngstripped.png to ${SRC}/testing/uvcdat/testname.png .
+${BLD}/Testing/Temporary/testname.pngstripped.png to ${BLD}/uvcdat-testdata/baselines/uvcdat/testname.png .
 10. Rerun you test and make sure it passes locally.
 11. Commit the modified CMakeList.txt file, your vistrail, the new
 baseline image and any new data files required, and push it all to
-github in the usual way.
+github in the usual way. Note that the uvcdat-testdata repository is a separate repository from the source code and needs its own pull request.
 12. Watch the nightly dashboards to see if the test fails on any other platforms.
 
 ## Existing Tests
