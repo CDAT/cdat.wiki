@@ -42,6 +42,7 @@ For version 1.3.x and earlier.
 # Linux
 The following are listed with their ubuntu names, but apply to all Linux distributions
 
+* git
 * libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available from the binaries website)
 * libpng-dev
 * libxml2-dev
@@ -60,6 +61,7 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * tk-dev
 * libgdbm-dev
 * libdb4.8-dev
+* yasm
 * Probably a few more, let us know if you run into one.
 
 ## Any Linux flavors (optional but highly recommended)
