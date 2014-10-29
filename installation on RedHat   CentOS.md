@@ -49,7 +49,7 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
-     git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
+    git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
     cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
