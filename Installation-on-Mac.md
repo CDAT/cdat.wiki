@@ -52,18 +52,17 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
-    git clone git://github.com/UV-CDAT/uvcdat.git
+    git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
     #repeat this line
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/YY-MM-DD
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
-* Bash users add `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
-* Csh users add  `source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
-
+* Bash users add `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
+* Csh users add  `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
 ---
 
 ### Testing
