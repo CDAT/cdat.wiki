@@ -37,9 +37,7 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
     git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
-    #repeat this line
-    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
+    cmake ../uvcdat -DGIT_PROTOCOL=git:// -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 
