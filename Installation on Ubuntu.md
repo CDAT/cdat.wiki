@@ -39,7 +39,7 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
     cd build-uvcdat
     cmake ../uvcdat -DGIT_PROTOCOL=git:// -DCMAKE_INSTALL_PREFIX=~/uvcdat-2.0.0/YY-MM-DD
     make -j4
-    source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
+    source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh
 
 * Bash users add `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
 * Csh users add  `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
