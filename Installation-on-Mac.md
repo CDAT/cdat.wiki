@@ -38,10 +38,10 @@ Download and install these files
   * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
   ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
 2. [CMAKE]
-  * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin64-universal.dmg)
-  * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.1-Darwin-universal.dmg)
+  * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg)
+  * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin-universal.dmg)
 3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
-4. Fortran - [download link](http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg)
+4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
 
 ---
 
