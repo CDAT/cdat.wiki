@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Dashboard, Testing, and Validation**
 
-[CDASH Dashboard] (https://open.cdash.org/index.php?project=UV-CDAT&display=project) - Continuous and Nightly Dashboard
+## Resources
+* [CDASH Dashboard] (https://open.cdash.org/index.php?project=UV-CDAT&display=project) - Continuous and Nightly Dashboard
 
 ## About UVCDAT regression testing.
 
