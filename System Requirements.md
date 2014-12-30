@@ -1,4 +1,4 @@
-# All
+## All
 
 These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics)
 
@@ -7,9 +7,9 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
    * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version from our [binaries page](https://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5)
 * gfortran 4.6 or greater
 
-# Mac
+## Mac
 
-## All Versions
+### All Versions
 **The current release of UV-CDAT for MAC requires gfortran 4.8.2. You can get it from here: http://coudert.name/software/gfortran-4.8.2-MountainLion.dmg.**
 
  * Fink/MacPort
@@ -20,7 +20,7 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
    You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
-## 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
+### 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
 
 * XCode command line needs to be installed after xcode, run: 
 
@@ -28,7 +28,7 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 
 * gfortran, recommended to use the one we provide, which we got at: http://hpc.sourceforge.net/
 
-## 10.8 (Mountain Lion) Specifics
+### 10.8 (Mountain Lion) Specifics
 
 * XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools"). DO NOT install any greater than 4.6
 * Mountain Lion seems to put the SDk in a new location so please run:
@@ -39,7 +39,7 @@ For version 1.3.x and earlier.
 * Install XQuartz: http://xquartz.macosforge.org/
 * Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710 (broken link, we're looking into its new URL)
 
-# Linux
+## Linux
 The following are listed with their ubuntu names, but apply to all Linux distributions
 
 * git
@@ -64,7 +64,7 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * yasm
 * Probably a few more, let us know if you run into one.
 
-## Any Linux flavors (optional but highly recommended)
+### Any Linux flavors (optional but highly recommended)
 X Window System from ORNL to Other Sites (applies to other X forwarding systems as well)
 
 The UV-CDAT GUI makes extensive use of the X Window System. Over long distances, a plain X Window System may encounter network latency issues which slow it down to the point of unusability. For serving UV-CDAT windows from Oak Ridge at Lawrence Livermore, we have seen NX almost eliminate this problem. The following tips have been tested on only one machine, rhea.ccs.ornl.gov, but should work with other Oak Ridge machines, at least.
@@ -82,7 +82,7 @@ The NX client has lots of special keystroke commands. Just remember Ctrl-Alt-0. 
 The NX client may become unresponsive if you run Emacs in its own X window. The solution is simple - run Emacs inside a terminal window by unsetting DISPLAY. (There is no problem with running UV-CDAT in its own X window.)
 
 
-## Ubuntu
+### Ubuntu
 * libicu48   
 * libxi-dev 
 * libglu1-mesa-dev
@@ -114,10 +114,10 @@ add
 save 
 return to your <BUILD> directory and rerun make
 
-## RedHat
+### RedHat
 
-## CentOS
-### CentOS 6.3
+### CentOS
+#### CentOS 6.3
  * bzip2-devel
  * dbus-devel
  * dbus-c++-devel
@@ -133,6 +133,6 @@ return to your <BUILD> directory and rerun make
  * libcurl4
  * openssl-devel
 
-## SUSE
+### SUSE
 
-## Fedora
+### Fedora
