@@ -1,2 +1,0 @@
-* Berkgeveci
-* Aashish Chaudhary
