@@ -1,4 +1,4 @@
-## Developers
+##  Checkout developers source tree
 ### Clone
 git clone git@github.com:UV-CDAT/uvcdat.git
 
