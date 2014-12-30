@@ -22,4 +22,4 @@ git checkout -b your_branch_name
 git commit  
 git push origin HEAD  
 ```
-* Visit [UV-CDAT Github] (https://github.com/UV-CDAT/uvcdat) to create a pull request
+* Visit [UV-CDAT Github] (https://github.com/UV-CDAT/uvcdat/pulls) to create a pull request
