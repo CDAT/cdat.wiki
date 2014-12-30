@@ -13,8 +13,8 @@ Installation instructions: [Ubuntu](Installation-on-Ubuntu), [Mac OS X](Installa
 [UV-CDAT Documentation](wiki/Documentation)
 * [[Install/Build]] - Top-level visualization properties.
 * [[Developers]] - Define and load data to visualize.
-* [[System Requirements]] (https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
-* [[Dashboard, Testing, and Validation]](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
+* [[System Requirements]] - Runtime dependencies of UV-CDAT
+* [[Dashboard, Testing, and Validation]] - Resources for Administrators and Develoeprs
 
 ## Related
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)   
