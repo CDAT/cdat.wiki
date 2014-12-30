@@ -3,12 +3,9 @@
 ## Resources
 * [CDASH Dashboard] (https://open.cdash.org/index.php?project=UV-CDAT&display=project) - Continuous and Nightly Dashboard
 
-## About UVCDAT regression testing.
-
 The UVCDAT project is tested nightly by a variety of machines to ensure that the program builds and functions correctly. This page describes the process and documents both the existing tests and the wish lists of features that we need to cover.
 
 ## How it works
-
 UVCDAT's CMake based build system includes a set of regression test targets. These targets, found in the testing subdirectory of the source tree are arbitrary scripts and programs that exercise various features and return status via their exit code. When UVCDAT is configured with the BUILD_TESTING flag turned on, these targets are built. To run them type "ctest" at a prompt from within the build directory.
 
 A set of desktop machines have been configured via cronjobs to download the UVCDAT source code, build, run the tests, and submit the results every night to a [CDash](http://open.cdash.org/index.php?project=UV-CDAT) server running at kitware. By looking at the results one can easily see if any of the features described below are working properly on any given day.
