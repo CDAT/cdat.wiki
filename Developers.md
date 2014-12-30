@@ -6,7 +6,7 @@ git clone git@github.com:UV-CDAT/uvcdat.git
 cd uvcdat
 scripts/setup_for_development.sh
 
-##### Commit
+### Commit
 git fetch --all -p  
 git checkout master  
 git reset --hard origin/master  
