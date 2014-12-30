@@ -7,7 +7,7 @@
 
 ## Documentation and Tutorials
 [UV-CDAT Documentation](wiki/Documentation)
-* [[Install/Build]] - Top-level visualization properties.
+* [[Install]] - Top-level visualization properties.
 * [[Developers]] - Define and load data to visualize.
 * [[System Requirements]] - Runtime dependencies of UV-CDAT
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Develoeprs
