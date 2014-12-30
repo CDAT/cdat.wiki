@@ -2,8 +2,7 @@
 
 ## Support
 * Email (uvcdat-support@llnl.gov) - Send us an email for bug reports and feature requests
-* [Support Forum](http://askbot-uvcdat.llnl.gov)- Ask questions here
-* [Issues](https://github.com/UV-CDAT/uvcdat/issues) - File a bug report or feature request
+* [Issues](https://github.com/UV-CDAT/uvcdat/issues) - File a bug report or feature request, track issues
 
 ## Documentation and Tutorials
 [UV-CDAT Documentation](wiki/Documentation)
