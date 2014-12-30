@@ -17,9 +17,9 @@ git checkout master
 git reset --hard origin/master  
 git checkout -b your_branch_name  
 ```
-** make changes here **  
+* Add/Remove/Change and then Commit
 ```
 git commit  
 git push origin HEAD  
 ```
-** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request **  
+* Visit [UV-CDAT Github] (https://github.com/UV-CDAT/uvcdat) to create a pull request
