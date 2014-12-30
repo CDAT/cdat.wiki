@@ -1,6 +1,8 @@
 ##  Checkout developers source tree
-* Clone 
+* Clone
+``` 
 git clone git@github.com:UV-CDAT/uvcdat.git
+```
 
 * Setup developement environment
 cd uvcdat
