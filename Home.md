@@ -1,9 +1,5 @@
 ## Welcome to the UVCDAT wiki!
 
-Installation instructions: [Ubuntu](Installation-on-Ubuntu), [Mac OS X](Installation-on-Mac)
-
----
-
 ## Support
 **Email** uvcdat-support@llnl.gov
 **Looking for help, have questions?** [Support Forum](http://askbot-uvcdat.llnl.gov)    
