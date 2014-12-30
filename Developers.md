@@ -1,12 +1,12 @@
 ##  Checkout developers source tree
-### Clone
+* Clone 
 git clone git@github.com:UV-CDAT/uvcdat.git
 
-### Setup developement environment
+* Setup developement environment
 cd uvcdat
 scripts/setup_for_development.sh
 
-### Commit
+* Commit
 git fetch --all -p  
 git checkout master  
 git reset --hard origin/master  
