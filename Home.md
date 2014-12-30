@@ -1,9 +1,9 @@
 [UV-CDAT](http://uvcdat.llnl.gov/) is a powerful and complete front-end to a rich set of visual-data exploration and analysis capabilities well suited for climate-data analysis problems. 
 
 ## Support
-**Email** uvcdat-support@llnl.gov
-**Looking for help, have questions?** [Support Forum](http://askbot-uvcdat.llnl.gov)    
-**Looking to report a bug or issue?** [Issues](https://github.com/UV-CDAT/uvcdat/issues)
+* [Email] - uvcdat-support@llnl.gov
+* [Support Forum](http://askbot-uvcdat.llnl.gov)- Ask question here
+* [Issues](https://github.com/UV-CDAT/uvcdat/issues) - File a bug report or feature request
 
 ## Documentation and Tutorials
 [UV-CDAT Documentation](wiki/Documentation)
