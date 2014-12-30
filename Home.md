@@ -9,8 +9,8 @@
 [UV-CDAT Documentation](wiki/Documentation)
 * [[Install]] - Top-level visualization properties.
 * [[System Requirements]] - Runtime dependencies of UV-CDAT
-* [[Developers]] - Define and load data to visualize.
-* [[Dashboard, Testing, and Validation]] - Resources for Administrators and Develoeprs
+* [[Developers]] - Git workflow, build process, and other resources for developers
+* [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
 
 ## Related
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)   
