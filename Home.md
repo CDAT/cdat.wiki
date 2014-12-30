@@ -1,4 +1,4 @@
-## Welcome to the UVCDAT wiki!
+[UV-CDAT](http://uvcdat.llnl.gov/) is a powerful and complete front-end to a rich set of visual-data exploration and analysis capabilities well suited for climate-data analysis problems. 
 
 ## Support
 **Email** uvcdat-support@llnl.gov
