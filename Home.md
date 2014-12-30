@@ -1,43 +1,22 @@
-### Welcome to the UVCDAT wiki!
+## Welcome to the UVCDAT wiki!
 
 Installation instructions: [Ubuntu](Installation-on-Ubuntu), [Mac OS X](Installation-on-Mac)
 
 ---
 
-#### Support
+## Support
 **Email** uvcdat-support@llnl.gov
 **Looking for help, have questions?** [Support Forum](http://askbot-uvcdat.llnl.gov)    
 **Looking to report a bug or issue?** [Issues](https://github.com/UV-CDAT/uvcdat/issues)
 
----
+## Documentation and Tutorials
+[UV-CDAT Documentation](wiki/Documentation)
+* [[Install/Build]] - Top-level visualization properties.
+* [[Developers]] - Define and load data to visualize.
+* [[System Requirements]] (https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
+* [[Dashboard, Testing, and Validation]](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
 
-#### Developers
-##### Clone
-git clone git@github.com:UV-CDAT/uvcdat.git
-
-##### Setup developement environment
-cd uvcdat
-scripts/setup_for_development.sh
-
-##### Commit
-git fetch --all -p  
-git checkout master  
-git reset --hard origin/master  
-git checkout -b your_branch_name  
-** make changes here **  
-git commit  
-git push origin HEAD  
-** Now visit https://github.com/UV-CDAT/uvcdat to create a pull request **  
-
-##### System environment
-[System Requirements](https://github.com/UV-CDAT/uvcdat/wiki/System-Requirements)
-
-##### Testing
-[Dashboard, Testing, and Validation](https://github.com/UV-CDAT/uvcdat/wiki/Testing)
-
----
-
-#### Related
+## Related
 * [Releases Roadmaps](https://github.com/UV-CDAT/uvcdat/wiki/Roadmap-to-Release)   
 * [What is actually built?](https://github.com/UV-CDAT/uvcdat/wiki/What-Is-Built)
 * [UVCDAT GUI](https://github.com/UV-CDAT/uvcdat/wiki/UVCDAT-GUI-Tutorials)
