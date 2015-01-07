@@ -44,6 +44,21 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 * Bash users add `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
 * Csh users add  `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
 
+####Common Build Issue
+
+Recent Ubuntu OpenGL package have a bug in the glxext.h header. If you encounter an error such as
+
+```/usr/include/GL/glxext.h:480:143: error: 'GLintptr' has not been declared```
+
+during compliation, edit `/usr/include/GL/glxext.h` as root, and add the lines
+
+```
+typedef ptrdiff_t GLsizeiptr;
+typedef ptrdiff_t GLintptr;
+```
+
+at line 480 and rerun `make`.
+
 ---
 
 ### Testing
