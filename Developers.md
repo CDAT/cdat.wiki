@@ -54,17 +54,12 @@ cd build_uvcdat
 sudo rm –rf /usr/local/uvcdat/2.1.0
 ```
 
-7 Choose which option to build in ccmake: DEFAULT or FULL
-```
-CMAKE_BUILD_MODE=<LEAN,DEFAULT,ALL>
-```
-
-8 BASIC BUILD: Create the BASIC makefile from the Cmake command
+7 Choose which option to build in cmake/ccmake: DEFAULT or FULL
+  * BASIC BUILD: Create the BASIC makefile from the Cmake command
 ```
 sudo cmake -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/2.1.0 -DCDAT_DOWNLOAD_SAMPLE_DATA=OFF ../uvcdat
 ```
-
-9 FULL BUILD
+  * FULL BUILD
 ```
 sudo cmake -DCDAT_BUILD_MODE=ALL 
 -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/2.1.0 -DCDAT_DOWNLOAD_SAMPLE_DATA=OFF ../uvcdat
