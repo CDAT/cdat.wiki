@@ -65,70 +65,70 @@ sudo cmake -DCDAT_BUILD_MODE=ALL
 -DCMAKE_INSTALL_PREFIX=/usr/local/uvcdat/2.1.0 -DCDAT_DOWNLOAD_SAMPLE_DATA=OFF ../uvcdat
 ```
 
-10 Make the installation 
+8 Make the installation 
 ```
 sudo make -j4
 ```
 
-11 Make sure to remove all traces of any old UV-CDAT settings
+9 Make sure to remove all traces of any old UV-CDAT settings
 ```
 rm $HOME/.uvcdat
 ```
 
-12 Source the setup to make sure the environment variables are set properly
+10 Source the setup to make sure the environment variables are set properly
 ```
 source /usr/local/uvcdat/2.1.0/bin/setup_runtime.sh
 ```
 
-13 Verify that you are pointing to the newly created python in the /usr/local/uvcdat/2.1.0 subdirectory
+11 Verify that you are pointing to the newly created python in the /usr/local/uvcdat/2.1.0 subdirectory
 ```
 which python
 ```
 
-14 Run Python
+12 Run Python
 ```
 python
 ```
 
-15 Import vcs to create a new $HOME/.uvcdat for testing. Also remember to answer “yes” to the question
+13 Import vcs to create a new $HOME/.uvcdat for testing. Also remember to answer “yes” to the question
 ```
 >>> import vcs   ### answer yes and exist python
 ```
 
-16 Run Ctest to verify that UV-CDAT is installed properly
+14 Run Ctest to verify that UV-CDAT is installed properly
 ```
 sudo ctest -j4 -D Experimental
 ```
 
-17 If you do not get 100% tests passed, then report all errors to the team to fix the errors and stop the process. Do not proceed until ALL errors have been fixed, then proceed back to step 1
+15 If you do not get 100% tests passed, then report all errors to the team to fix the errors and stop the process. Do not proceed until ALL errors have been fixed, then proceed back to step 1
 ```
 100% tests passed, 0 tests failed out of 342
 ```
-18 Total Test time (real) = 595.29 sec 
+16 Total Test time (real) = 595.29 sec 
 100% tests passed, 0 tests failed out of 342
 
-19 Change directory up one level to the easily find the TARBALL. 
+17 Change directory up one level to the easily find the TARBALL. 
 ```
 cd ../
 ```
 
-20 Create the TARBALL.
+18 Create the TARBALL.
 ```
 tar -czPvf UV-CDAT-2.1.0-Ubuntu-13.10-64bit.tar.gz /usr/local/uvcdat/2.1.0
 ```
 
-21 If you do not have an admin account then you will not be able to upload the TARBALL
+19 If you do not have an admin account then you will not be able to upload the TARBALL
 ```
 Using a browser (firefox), go to https://sourceforge.net/projects/cdat/ and login
 ```
 
-22 Go to (or create) the release version number
+20 Go to (or create) the release version number
 ```
 Select “Files” in the tool bar, then select “Releases”, then “UV-CDAT”
 If the release version number (e.g., 2.1.0) is not there, then add the release number (e.g., 2.1.0) folder by selecting the “Add Folder”. If the release version number is there, then select it
 ```
 
-23 Upload TARBALL
+21 Upload TARBALL
 ```
 Upload your TARBALL from your directory by selecting the “Add File” button.
 ```
