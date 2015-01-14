@@ -106,8 +106,11 @@ sudo ctest -j4 -D Experimental
 ```
 100% tests passed, 0 tests failed out of 342
 ```
+
 16 Total Test time (real) = 595.29 sec 
+```
 100% tests passed, 0 tests failed out of 342
+```
 
 17 Change directory up one level to the easily find the TARBALL. 
 ```
