@@ -1,5 +1,5 @@
 ##  Checkout developers source tree
-1 Clone
+1 . Clone
 ``` 
 git clone git@github.com:UV-CDAT/uvcdat.git
 ```
