@@ -1,9 +1,9 @@
 ##  Checkout developers source tree
-1. Clone
+1 Clone
 ``` 
 git clone git@github.com:UV-CDAT/uvcdat.git
 ```
-2. Setup developement environment
+2 Setup developement environment
 ```
 cd uvcdat
 scripts/setup_for_development.sh
@@ -120,3 +120,4 @@ If the release version number (e.g., 2.1.0) is not there, then add the release n
 ```
 Upload your TARBALL from your directory by selecting the “Add File” button.
 ```
+
