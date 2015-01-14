@@ -25,13 +25,26 @@ git push origin HEAD
 * Visit [UV-CDAT Github] (https://github.com/UV-CDAT/uvcdat/pulls) to create a pull request
 
 ## Create release tarball
+
+* Make a directory for the building of UV-CDAT
 ```
-* mkdir /Users/williams13/work/uvcdata
-* cd /Users/williams13/work/uvcdata
-3
+mkdir /Users/williams13/work/uvcdata
+```
+* Change directory to the newly created directory
+```
+cd /Users/williams13/work/uvcdata
+```
+
+* Get the master source code from the Git repository
+```
 git clone –b release-2.1.0 git://github.com/UV-CDAT/uvcdat.git
-4
+```
+
+* Make a build directory to build UV-CDAT 
+```
 mkdir build_uvcdat
+```
+
 5
 cd build_uvcdat
 6
