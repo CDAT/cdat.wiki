@@ -46,7 +46,7 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 
 ####Common Build Issue
 
-Recent Ubuntu OpenGL package have a bug in the glxext.h header. If you encounter an error such as
+Recent Ubuntu OpenGL packages have a bug in the glxext.h header. If you encounter an error such as
 
 ```/usr/include/GL/glxext.h:480:143: error: 'GLintptr' has not been declared```
 
