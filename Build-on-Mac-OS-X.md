@@ -11,10 +11,10 @@ Download and install these files
 3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
 
-## Building & Install
-From the command line using bash shell    
-Change YY-MM-DD to todays date    
-There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
+## ## Building from Source using GIT
+* From the command line using bash shell    
+* Change YY-MM-DD to todays date    
+* There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
@@ -40,7 +40,6 @@ To post the results to the UV-CDAT Dashboard
 ```
     ctest -D Experimental
 ```
-
 ## Tools used
 [Xcode]: https://developer.apple.com/xcode/downloads/
 [CMAKE]: http://www.cmake.org
