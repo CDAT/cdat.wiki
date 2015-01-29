@@ -15,7 +15,7 @@ in the instructions below.
     git clone https://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
-    cmake ../uvcdat -DGIT_PROTOCOL=git:// -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
+    cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
     make -j4
     source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
