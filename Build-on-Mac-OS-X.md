@@ -1,15 +1,7 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Mac OS X**
 
-## System Requirements (Must Be Root)
-Download and install these files
-1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
-  * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
-  ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
-2. [CMAKE]
-  * [64 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin64-universal.dmg)
-  * [32 bit download link](http://www.cmake.org/files/v3.0/cmake-3.0.2-Darwin-universal.dmg)
-3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
-4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
+## System Requirements
+Visit [[System Requirements]] for more information
 
 ## Building from Source using GIT
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
