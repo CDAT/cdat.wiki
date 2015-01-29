@@ -1,7 +1,6 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
 ##Building from Source (Any User)
-###Building & Install
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
 There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
@@ -18,7 +17,7 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 * Bash users add `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
 * Csh users add  `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
 
-####Common Build Issue
+###Common Build Issue
 
 Recent Ubuntu OpenGL packages have a bug in the glxext.h header. If you encounter an error such as
 
