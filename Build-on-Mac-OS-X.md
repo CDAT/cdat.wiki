@@ -30,6 +30,9 @@ in the instructions below.
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 ```
 
+## Build issues
+Visit [[Build Issues]] for more information
+
 ## Testing
 Running the test suite (Don't forget to source setup_runtime.sh)
 ```
