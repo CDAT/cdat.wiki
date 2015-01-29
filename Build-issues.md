@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build Issues**
 
 1. 'GLintptr' has not been declared    
+
 Recent Ubuntu OpenGL packages have a bug in the glxext.h header. If you encounter an error such as
 
 ```/usr/include/GL/glxext.h:480:143: error: 'GLintptr' has not been declared```
