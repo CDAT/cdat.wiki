@@ -12,9 +12,11 @@ Download and install these files
 4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
 
 ## ## Building from Source using GIT
-* From the command line using bash shell    
-* Change YY-MM-DD to todays date    
+* From the command line using bash shell or if using C shell, then use setup_runtime.csh
+in the instructions below.
+* Change the YY-MM-DD format to current date.
 * There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
+* Follow the instructions below:
 
     export GIT_SSL_NO_VERIFY=1
     cd ~/
