@@ -139,4 +139,4 @@ Upload your TARBALL from your directory by selecting the “Add File” button.
 ```
 
 ## Build issues
-Visit [[Build Issue]] 
+Visit [[Build Issues]] for more information
