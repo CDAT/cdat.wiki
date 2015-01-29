@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
-##Building from Source using GIT clone
+## Building from Source using GIT
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
 * Change the YY-MM-DD format to current date.
