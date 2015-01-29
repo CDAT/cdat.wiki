@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
-##Building from Source (Any User)
+##Building from Source using GIT clone
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
 There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
