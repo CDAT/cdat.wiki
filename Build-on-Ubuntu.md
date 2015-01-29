@@ -20,20 +20,13 @@
 
 ## Testing
 Running the test suite
-
+````
     cd ~/uvcdat-build
     ctest -j4
+```
 
 To post the results to the UV-CDAT Dashboard
-
+```
     ctest -D Experimental
+```
 
-## Running UV-CDAT GUI
-
-(Don't forget to source setup_runtime.sh)
-
-    uvcdat
-
-![alt text](http://uvcdat.llnl.gov/media/images/uv-cdat_new_window.png) 
-
-Need help, view our [tutorials](http://uvcdat.llnl.gov/tutorials.html)
