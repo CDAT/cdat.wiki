@@ -18,7 +18,8 @@ in the instructions below.
     make -j4
     source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
-# Build options
+
+## Build options
 There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
 ## Build Issues
