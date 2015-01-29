@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Documentation]] ▸ **Build on Mac OS X**
+> [Wiki](Home) ▸ [[Build]] ▸ **Build on Mac OS X**
 
 ## System Requirements (Must Be Root)
 Download and install these files
