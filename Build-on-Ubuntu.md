@@ -1,5 +1,8 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
+## System Requirements
+Visit [[System Requirements]] for more information
+
 ## Building from Source using GIT
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
@@ -30,4 +33,3 @@ To post the results to the UV-CDAT Dashboard
 ```
     ctest -D Experimental
 ```
-
