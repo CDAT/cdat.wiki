@@ -137,6 +137,8 @@ If the release version number (e.g., 2.1.0) is not there, then add the release n
 ```
 Upload your TARBALL from your directory by selecting the “Add File” button.
 ```
+# Build options
+There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
 ## Build issues
 Visit [[Build Issues]] for more information
