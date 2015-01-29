@@ -11,7 +11,7 @@ Download and install these files
 3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
 
-## ## Building from Source using GIT
+## Building from Source using GIT
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
 * Change the YY-MM-DD format to current date.
