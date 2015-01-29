@@ -12,7 +12,7 @@ in the instructions below.
 ```
     export GIT_SSL_NO_VERIFY=1
     cd ~/
-    git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
+    git clone https://github.com/UV-CDAT/uvcdat.git
     mkdir build-uvcdat
     cd build-uvcdat
     cmake ../uvcdat -DGIT_PROTOCOL=git:// -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
