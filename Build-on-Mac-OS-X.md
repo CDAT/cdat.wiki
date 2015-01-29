@@ -21,7 +21,7 @@ in the instructions below.
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 ```
 
-# Build options
+## Build options
 There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
 ## Build issues
