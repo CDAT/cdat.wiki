@@ -1,10 +1,11 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
 ##Building from Source using GIT clone
-* From the command line using bash shell    
-* Change YY-MM-DD to current date    
+* From the command line using bash shell
+* Change YY-MM-DD to current date
 * There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
-
+* Follow the instructions below:
+```
     export GIT_SSL_NO_VERIFY=1
     cd ~/
     git clone --branch uvcdat-2.0.0 https://github.com/UV-CDAT/uvcdat.git
@@ -13,7 +14,7 @@
     cmake ../uvcdat -DGIT_PROTOCOL=git:// -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
     make -j4
     source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
-
+```
 ###Common Build Issue
 
 Recent Ubuntu OpenGL packages have a bug in the glxext.h header. If you encounter an error such as
