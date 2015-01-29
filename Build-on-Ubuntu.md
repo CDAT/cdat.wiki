@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Documentation]] ▸ **Build on Ubuntu**
+> [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
 ##Building from Source (Any User)
 ###Building & Install
