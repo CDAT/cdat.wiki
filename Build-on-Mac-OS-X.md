@@ -7,7 +7,6 @@ Visit [[System Requirements]] for more information
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
 * Change the YY-MM-DD format to current date.
-* There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 * Follow the instructions below:
 ```
     export GIT_SSL_NO_VERIFY=1
@@ -21,6 +20,9 @@ in the instructions below.
     make -j4
     source /usr/local/uvcdat/YY-MM-DD/bin/setup_runtime.sh
 ```
+
+# Build options
+There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 
 ## Build issues
 Visit [[Build Issues]] for more information
