@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
+> [Wiki](Home) ▸ [[Build]] ▸ **Build on Linux**
 
 ## System Requirements
 Visit [[System Requirements]] for more information
