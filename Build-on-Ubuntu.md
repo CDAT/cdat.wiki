@@ -1,8 +1,9 @@
 > [Wiki](Home) ▸ [[Build]] ▸ **Build on Ubuntu**
 
 ##Building from Source using GIT clone
-* From the command line using bash shell
-* Change YY-MM-DD to current date
+* From the command line using bash shell or if using C shell, then use setup_runtime.csh
+in the instructions below.
+* Change the YY-MM-DD format to current date.
 * There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 * Follow the instructions below:
 ```
@@ -16,7 +17,7 @@
     source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
 ## Build Issues
-* Visit [[Build Issues]] for more information
+Visit [[Build Issues]] for more information
 
 ## Testing
 Running the test suite
