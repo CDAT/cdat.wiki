@@ -1,9 +1,7 @@
-## Building from Source
+> [Wiki](Home) ▸ [[Documentation]] ▸ **Build on Mac OS X**
 
-#### System Requirements (Must Be Root)
-
+## System Requirements (Must Be Root)
 Download and install these files
-
 1. [Xcode] - [download link](http://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
   * once Xcode is installed  --> start Xcode --> click Xcode in the Menu Bar --> choose Preferences --> click Downloads --> Under Components download Command Line Tools
   ![alt text](http://uvcdat.llnl.gov/media/images/wiki/commandline-tools.gif) 
@@ -13,9 +11,7 @@ Download and install these files
 3. [Qt4] - [download link](http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 4. Fortran - [choose binaries for your OS X version](http://coudert.name/)
 
----
-
-###Building & Install
+## Building & Install
 From the command line using bash shell    
 Change YY-MM-DD to todays date    
 There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
@@ -33,31 +29,19 @@ There are [more command options](https://github.com/UV-CDAT/uvcdat/wiki/Install-
 
 * Bash users add `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.sh` to your `~/.bashrc` file
 * Csh users add  `source ~/uvcdat-2.0.0/YY-MM-DD/bin/setup_runtime.csh` to your `~/.cshrc` file
----
 
-### Testing
-
+## Testing
 Running the test suite (Don't forget to source setup_runtime.sh)
-
+```
     cd ~/uvcdat-build
     ctest -j4
-
+```
 To post the results to the UV-CDAT Dashboard
-
+```
     ctest -D Experimental
+```
 
----
-
-### Running UV-CDAT GUI
-
-(Don't forget to source setup_runtime.sh)
-
-    uvcdat
-
-![alt text](http://uvcdat.llnl.gov/media/images/uv-cdat_new_window.png) 
-
-Need help, view our [tutorials](http://uvcdat.llnl.gov/tutorials.html)
-
+# Tools used
 [Xcode]: https://developer.apple.com/xcode/downloads/
 [CMAKE]: http://www.cmake.org
 [Qt4]: http://qt-project.org
