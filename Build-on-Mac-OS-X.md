@@ -41,6 +41,6 @@ To post the results to the UV-CDAT Dashboard
     ctest -D Experimental
 ```
 ## Tools used
-[Xcode](https://developer.apple.com/xcode/downloads) - Xcode
-[CMAKE](http://www.cmake.org) - CMake
-[Qt4](http://qt-project.org) - Qt4
+* [Xcode](https://developer.apple.com/xcode/downloads) - Xcode
+* [CMAKE](http://www.cmake.org) - CMake
+* [Qt4](http://qt-project.org) - Qt4
