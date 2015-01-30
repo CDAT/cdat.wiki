@@ -1,4 +1,4 @@
-## Installing the Binaries (Strongly Suggested)
+## Installing the Binaries (Strongly Recommended)
 
 1 Sudo first
 ```
