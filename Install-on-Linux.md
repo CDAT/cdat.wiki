@@ -1,6 +1,7 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Linux**
 
-## [[System Requirements]]
+## System Requirements
+Visit [[System Requirements]] for more information
 
 ## Installing the Binaries (Strongly Recommended)
 
