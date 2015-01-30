@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [[Install]] ▸ **Install on Linux**
+
 ## Installing the Binaries (Strongly Recommended)
 
 1 Sudo first
