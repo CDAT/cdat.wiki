@@ -1,7 +1,6 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
 ## Supporting Mac OS X 10.8.x and 10.9.x 
----
 
 ## Installing the Binaries (Strongly Suggested)
 
@@ -14,7 +13,7 @@ Download and install these files for your version only
 * [uvcdat 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Darwin-10.8.tar.gz/download)
 * [uvcdat 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Mac-10.9.tar.gz/download)
 
-### Installing uvcdat (Must Be Root)
+## Installing uvcdat (Must Be Root)
 
 From a bash shell
 
