@@ -1,6 +1,6 @@
-### Supporting Mac OS X 10.8.x and 10.9.x 
-Current Stable Release 2.0
+> [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
+## Supporting Mac OS X 10.8.x and 10.9.x 
 ---
 
 ## Installing the Binaries (Strongly Suggested)
