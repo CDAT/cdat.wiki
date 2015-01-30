@@ -1,7 +1,5 @@
 ## Installing the Binaries (Strongly Suggested)
 
-* **You must be Root**
-
 1. Sudo first
 ```
 sudo -s
