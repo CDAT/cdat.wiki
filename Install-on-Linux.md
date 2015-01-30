@@ -5,7 +5,7 @@
 sudo -s
 ```
 
-2. Then change to root directory
+2. Change to root directory
 ```
 cd /
 ```
