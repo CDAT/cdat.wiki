@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
-## Supporting Mac OS X 10.8.x and 10.9.x 
+At this time we only support Mac OS X 10.8.x and 10.9.x only
 
 ## System Requirements
 Visit [[System Requirements]] for more information
@@ -26,6 +26,7 @@ Visit [[System Requirements]] for more information
 5 Untar binary
 ```
     tar xvjf UV-CDAT-2.0.0-Mac-10.X.tar.gz
+```
 
 6 Source runtime script
 ```
