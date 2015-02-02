@@ -4,22 +4,19 @@
 
 ## Installing the Binaries (Strongly Suggested)
 
-### System Requirements (Must Be Root)
-
-Download and install these files for your version only
-* [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/qt-opensource-mac-4.8.6-1.dmg/download)
-* [gfortran 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.8.2-MountainLion.dmg/download)
-* [gfortran 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.9.0-Mavericks.dmg/download)
-* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT)
+## System Requirements
+Visit [[System Requirements]] for more information
 
 ## Installing uvcdat (Must Be Root)
+1 Download [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT)
 
-From a bash shell
-
+2 From a bash shell
+```
     sudo mv ~/Downloads/UV-CDAT-2.0.0-Mac-10.X.tar.gz /
     sudo -s
     cd /
     tar xvjf UV-CDAT-2.0.0-Mac-10.X.tar.gz
     source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
+```
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
