@@ -1,5 +1,8 @@
+##2.2
+###Release Planned: March 2nd, 2015
+
 ##2.1
-###Release Planned: December, 2014
+###Released: January 2015
 
 
 ##2.0
