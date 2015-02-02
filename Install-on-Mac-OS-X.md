@@ -10,8 +10,7 @@ Download and install these files for your version only
 * [Qt](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/qt-opensource-mac-4.8.6-1.dmg/download)
 * [gfortran 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.8.2-MountainLion.dmg/download)
 * [gfortran 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/gfortran-4.9.0-Mavericks.dmg/download)
-* [uvcdat 10.8](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Darwin-10.8.tar.gz/download)
-* [uvcdat 10.9](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Mac-10.9.tar.gz/download)
+* [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT)
 
 ## Installing uvcdat (Must Be Root)
 
