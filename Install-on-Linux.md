@@ -17,8 +17,8 @@ cd /
 
 3 Get the binary specific to your OS (in this instance for Ubuntu)
 ```
-wget hhttp://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.0.0/UV-CDAT-2.0.0-Ubuntu-
-14.04-64bit.tar.gz 
+wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.1.0/UV-CDAT-2.1.0-Ubuntu-
+14.XX-64bit.tar.gz 
 ```
 
 4 Untar it
