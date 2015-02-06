@@ -23,12 +23,12 @@ wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.1.0/UV-CDAT-2
 
 4 Untar it
 ```
-tar xvjf UV-CDAT-2.0.0-Ubuntu-14.04-64bit.tar.gz
+tar xvjf UV-CDAT-2.1.0-Ubuntu-14.XX-64bit.tar.gz
 ```
 
 5 Source the runtime script to setup the path
 ```
-source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
+source /usr/local/uvcdat/2.1.0/bin/setup_runtime.sh
 ```
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
