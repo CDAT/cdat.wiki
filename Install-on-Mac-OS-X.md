@@ -10,7 +10,7 @@ Visit [[System Requirements]] for more information
 
 2 Move download directory to root
 ```
-    sudo mv ~/Downloads/UV-CDAT-2.0.0-Mac-10.X.tar.gz /
+    sudo mv ~/Downloads/UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz /
 ```
 
 3 Sudo 
@@ -25,12 +25,12 @@ Visit [[System Requirements]] for more information
 
 5 Untar binary
 ```
-    tar xvjf UV-CDAT-2.0.0-Mac-10.X.tar.gz
+    tar xvf UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz
 ```
 
 6 Source runtime script
 ```
-    source /usr/local/uvcdat/2.0.0/bin/setup_runtime.sh
+    source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
