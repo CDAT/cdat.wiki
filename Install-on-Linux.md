@@ -17,18 +17,17 @@ cd /
 
 3 Get the binary specific to your OS (in this instance for Ubuntu)
 ```
-wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.1.0/UV-CDAT-2.1.0-Ubuntu-
-14.XX-64bit.tar.gz 
+wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/VERSION/UV-CDAT-VERSION-Ubuntu-OS-VERSION.tar.gz 
 ```
 
 4 Untar it
 ```
-tar xvf UV-CDAT-2.1.0-Ubuntu-14.XX-64bit.tar.gz
+tar xvf UV-CDAT-VERSION-Ubuntu-OS-VERSION.tar.gz
 ```
 
 5 Source the runtime script to setup the path
 ```
-source /usr/local/uvcdat/2.1.0/bin/setup_runtime.sh
+source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
 **Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
