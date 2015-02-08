@@ -16,20 +16,20 @@ cd ~/
 ```
 git clone https://github.com/UV-CDAT/uvcdat.git
 ```
-3. Create build directory
+3 Create build directory
 ```
 mkdir build-uvcdat
 cd build-uvcdat
 ```
-3 Run CMake
+4 Run CMake
 ```
 cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
 ```
-4 Run Make
+5 Run Make
 ```
 make -j4
 ```
-5 Source runtime script
+6 Source runtime script
 ```
 source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
