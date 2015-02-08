@@ -7,7 +7,33 @@ Visit [[System Requirements]] for more information
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
 * Change the YY-MM-DD format to current date.
-* Follow the instructions below:
+1 Change directory where you want to checkout UV-CDAT
+```
+cd ~/
+```
+2 Clone UV-CDAT
+```
+git clone https://github.com/UV-CDAT/uvcdat.git
+```
+3. Create build directory
+```
+mkdir build-uvcdat
+cd build-uvcdat
+```
+3 Run CMake
+```
+cmake ../uvcdat -DCMAKE_INSTALL_PREFIX=~/uvcdat-latest/YY-MM-DD
+```
+4 Run Make
+```
+make -j4
+```
+5 Source runtime script
+```
+source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
+```
+
+* Instructions (all of them together):
 ```
     export GIT_SSL_NO_VERIFY=1
     cd ~/
