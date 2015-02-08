@@ -7,7 +7,6 @@ Visit [[System Requirements]] for more information
 * From the command line using bash shell or if using C shell, then use setup_runtime.csh
 in the instructions below.
 * Change the YY-MM-DD format to current date.
-* Follow the instructions below:
 
 ### Instructions - Step-by-Step:
 1 Change directory where you want to checkout UV-CDAT
