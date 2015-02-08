@@ -8,6 +8,7 @@ Visit [[System Requirements]] for more information
 in the instructions below.
 * Change the YY-MM-DD format to current date.
 
+### Instructions - Step-by-Step:
 1 Change directory where you want to checkout UV-CDAT
 ```
 cd ~/
@@ -34,7 +35,7 @@ make -j4
 source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
 
-* Instructions (all of them together):
+### Instructions - all of the above combined:
 ```
     export GIT_SSL_NO_VERIFY=1
     cd ~/
