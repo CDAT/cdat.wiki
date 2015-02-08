@@ -35,7 +35,7 @@ make -j4
 source ~/uvcdat-latest/YY-MM-DD/bin/setup_runtime.sh
 ```
 
-### Instructions - all of the above combined:
+### Instructions - All of the Above Combined:
 ```
     export GIT_SSL_NO_VERIFY=1
     cd ~/
