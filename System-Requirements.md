@@ -45,6 +45,7 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * git
 * libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available from the binaries website)
 * libpng-dev
+* libjpeg-dev
 * libxml2-dev
 * libxslt-dev
 * xorg-dev
