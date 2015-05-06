@@ -1,5 +1,3 @@
-## Manual Testing of UVCDAT using GUI
-
 ### Description
 The purpose of this page is to document information about different components of UVCDAT GUI for manual testing. This page can also be used by new users as a brief guide of GUI.
 
