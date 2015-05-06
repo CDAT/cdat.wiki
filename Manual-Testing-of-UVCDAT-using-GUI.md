@@ -63,7 +63,8 @@ Check if no of sheets are getting added using button provided
 ![](http://i.imgur.com/UFcFI7g.png)
 
 Check if no of cell rows/columns are getting added/removed correctly using editor provided 
-Result: cell should be created either as new row or new column as shown below:  
+
+Result: cell should be created either as new row or new column as shown below  
 
 ![](http://i.imgur.com/ORssW8V.png)
 
