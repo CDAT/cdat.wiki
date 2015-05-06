@@ -325,7 +325,7 @@ Default GM is non-editable. Color table is disabled for this method so that user
 
 ![](http://i.imgur.com/zTSzOW2.png)
 
-##### Change Graphical Method: 
+##### Change Graphical Method
 Pick any available graphical method from the dropdown and click on Apply button to use this method for plotting.
 
 ![](http://i.imgur.com/ounJIOy.png)
@@ -355,6 +355,12 @@ Click on Open button, select json file and import it into UVCDAT GUI
 Color table after import of used defined graphical method. New GM is present in dropdown for users.
 
 ![](http://i.imgur.com/0RdT4wQ.png)
+
+#### TODO - Diagnostics 
+#### TODO - Climate Tools
+
+
+
 
 
 
