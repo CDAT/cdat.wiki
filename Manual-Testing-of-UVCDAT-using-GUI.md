@@ -17,7 +17,6 @@ New window will appear, where user can select new file or load variables from ex
 Try to load different variables using [Variable(s)] dropdown, check if [Load], [Load and Close], [Load As] and [Close] buttons are working as expected. Try to manipulate Dimensions and check if variables are getting created as per new dimensions.
 
 #### TODO - ESGF Tab
-
 ![](http://i.imgur.com/TB4phim.png)
 
 #### TODO - Open DAP Tab
@@ -42,7 +41,7 @@ Select Info button and check if following window with Variable’s information o
 
 ![](http://i.imgur.com/bAWKOx4.png)
 
-#### Edit Variable Window:
+#### Edit Variable Window
 ![](http://i.imgur.com/ez7FrgG.png)
 
 Select variable and click on above button or double click on variable. It should open Edit Variable window as shown. Manipulate variables and check if new values are updated
@@ -55,12 +54,12 @@ Select variable and click on above button or double click on variable. It should
 Save variable in new netCDF file. To check if variable is saved in new [.nc] file correctly, just load the file and variable using add variables window and use that variable for plotting. It should function same as original variable.
 
 ### Toolbar Testing
-#### Add New Sheet:
+#### Add New Sheet
 ![](http://i.imgur.com/NLUENkY.png)
 
 Check if no of sheets are getting added using button provided
 
-##### Add Cell as Row/Column:
+##### Add Cell as Row/Column
 ![](http://i.imgur.com/UFcFI7g.png)
 
 Check if no of cell rows/columns are getting added/removed correctly using editor provided 
@@ -68,63 +67,62 @@ Result: cell should be created either as new row or new column as shown below:
 
 ![](http://i.imgur.com/ORssW8V.png)
 
-#### Clear Cell: 
-
+#### Clear Cell
 ![](http://i.imgur.com/hlD1a2O.png)
 
 This should clear selected cell as it was before plotting.
 
-#### Export/Save Plot[s] as Image[s]: 
+#### Export/Save Plot[s] as Image[s]
 Try to export plot as single and separate image using below option or using Camera button
 
 ![](http://i.imgur.com/1yDiUG5.png)
 
 Result: Image should be saved as per option selected in compatible format.
 
-#### Export Python Source for Plot: 
+#### Export Python Source for Plot
 Click below button, which generates python source for given plot. Save this source in python file (ex: boxfill_v.py) and execute from command line (python boxfill_v.py). It should generate spreadsheet widget with original plot as it is.
 
 ![](http://i.imgur.com/OrHPQkH.png)
 
-#### TODO - Visualization Properties [Pencil]: 
+#### TODO - Visualization Properties [Pencil]
 ![](http://i.imgur.com/lPt6Dwa.png)
 
-#### TODO - Plot Queue: 
+#### TODO - Plot Queue
 ![](http://i.imgur.com/chAY9QB.png)
 
-#### TODO – View Provenance of Current Plot: 
+#### TODO – View Provenance of Current Plot
 ![](http://i.imgur.com/P5asYGO.png)
 
-### Projects Window: 
+### Projects Window
 ![](http://i.imgur.com/LLSLm89.png)
 
-#### Create New Project: 
+#### Create New Project
 ![](http://i.imgur.com/xblO74p.png)
 
 This button should create new project with empty cells and 1 sheet under it.
 
-#### Open Existing Project: 
+#### Open Existing Project
 ![](http://i.imgur.com/iyfKFev.png)
 
 This button should open file chooser dialog where user can import previously saved project (.vt)
 It should import all the sheets and recreate all the plots from imported project.
 
-#### Save Project: 
+#### Save Project
 ![](http://i.imgur.com/ExZOQ7C.png)
 
 This button should save current selected project into [*.vt] file. It should export all the variables and plot configurations. To verify if project is saved correctly, just import the project into workspace and all the plots and variables should be created as original project.
 
-#### Close Project: 
+#### Close Project
 ![](http://i.imgur.com/DjXfrOI.png)
 
 This button closes the existing project in workspace. While closing if there are any unsaved changes present in a project, then dialog box appears asking to save or discard unsaved changes.
 
-### Calculator Window: 
+### Calculator Window
 ![](http://i.imgur.com/ljGSHRz.png)
 
 Calculator window allows users to perform mathematical operations on loaded variables. User needs to select variable and use various utilities like sin, cos, tan, sqrt etc on that variable. If operation is successful, then new variable should be created in Variables window. This commands are executed on command line of python, so any invalid operation results in exception. If any exception is caught, then it should be notified to the user on console using logger. New variable created can be used for plotting.
 
-### Plots Window: 
+### Plots Window
 ![](http://i.imgur.com/yNXMrWk.png)
 
 This window contains various plotting algorithms supported by UV-CDAT.
@@ -156,6 +154,7 @@ This window contains various plotting algorithms supported by UV-CDAT.
 ![](http://i.imgur.com/NmzdnCl.png)
 
 * **a_lambert_boxfill**
+
 ![](http://i.imgur.com/1sqO9KP.png)
 
 * **a_mollweide_boxfill**
@@ -180,7 +179,7 @@ This window contains various plotting algorithms supported by UV-CDAT.
 
 * **Quick**
 
-![](http://imgur.com/0vjskdG)
+![](http://i.imgur.com/0vjskdG.png)
 
 * **Robinson**
 
@@ -216,6 +215,7 @@ This window contains various plotting algorithms supported by UV-CDAT.
 ![](http://i.imgur.com/aTcYXw6.png)
 
 * **Quick** 
+
 ![](http://i.imgur.com/q13Q5Fk.png)
 
 * **Robinson**
