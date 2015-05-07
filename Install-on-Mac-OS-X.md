@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
-At this time we only support Mac OS X 10.8.x and 10.9.x only
+At this time we only support Mac OS X 10.8.x, 10.9.x, 10.10.x (no release binary for 10.10.* but will be out soon) only
 
 ## System Requirements
 Visit [[System Requirements]] for more information
