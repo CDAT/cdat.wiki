@@ -30,6 +30,6 @@ tar xvf UV-CDAT-VERSION-Ubuntu-OS-VERSION.tar.gz
 source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
-**Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
+6 Skip to [[Using GUI for Analysis and Visualization]]
 
 ---
