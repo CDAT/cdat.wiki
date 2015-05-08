@@ -33,4 +33,4 @@ Visit [[System Requirements]] for more information
     source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
-**Skip to [Running UV-CDAT GUI](#running-uv-cdat-gui)**
+**Skip to [Running UV-CDAT GUI](#Using GUI for Analysis and Visualization)**
