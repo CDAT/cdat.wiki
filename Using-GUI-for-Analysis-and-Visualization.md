@@ -1,13 +1,15 @@
 > [Wiki](Home) ▸ **Using GUI for Analysis and Visualization**
 
 ## Starting the GUI from the command line
-uvcdat
+> uvcdat
 
-## Plotting something
+## Plot data
 
-* Either type the path to a file you would like to open in the File box or click on the "..." button next to it to browse to your data file.
-* Select a variable in the "variable" pull down combobox 
-* Click the "Plot"
+* Open file using "File" menu
+* Select a dataset of interest
+* Select a variable in the "variable" pull down
+* Hit "Load and Close" * 
+* Drag and Drop that variable and a plot type to the canvas for plotting. 
 
 <img src="http://uvcdat.llnl.gov/media/images/wiki/cltplot.png"> 
 ###Tutorials
