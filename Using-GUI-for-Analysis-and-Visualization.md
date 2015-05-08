@@ -1,9 +1,8 @@
 > [Wiki](Home) ▸ **Using GUI for Analysis and Visualization**
 
 ## Follow install instructions if haven't not already installed UV-CDAT
-https://github.com/UV-CDAT/uvcdat/wiki/Install
-
-## Source setup_runtime script (.sh or .csh depending on the shell you are using)
+1. Install: https://github.com/UV-CDAT/uvcdat/wiki/Install
+2. Source: Source setup_runtime script (.sh or .csh depending on the shell you are using)
 
 ## Starting the GUI from the command line
 uvcdat
