@@ -33,4 +33,4 @@ Visit [[System Requirements]] for more information
     source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
-7. Skip to [[Using GUI for Analysis and Visualization]]
+7 Skip to [[Using GUI for Analysis and Visualization]]
