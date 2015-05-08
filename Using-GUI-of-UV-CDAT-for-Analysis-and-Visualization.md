@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Install]] ▸ **Install on Linux**
+> [Wiki](Home) ▸ **Using GUI for Analysis and Visualization**
 
 ## Starting the GUI from the command line
 uvcdat
