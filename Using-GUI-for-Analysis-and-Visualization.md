@@ -12,5 +12,6 @@
 * Drag and Drop that variable and a plot type to the canvas for plotting. 
 
 <img src="http://uvcdat.llnl.gov/media/images/wiki/cltplot.png"> 
-###Tutorials
+
+## Tutorials
 See all the [tutorials](http://uvcdat.llnl.gov/tutorials.html)
