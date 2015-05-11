@@ -63,6 +63,7 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * libgdbm-dev
 * libdb4.8-dev
 * yasm
+* libexpat-dev
 * Probably a few more, let us know if you run into one.
 
 ### Any Linux flavors (optional but highly recommended)
@@ -88,6 +89,7 @@ The NX client may become unresponsive if you run Emacs in its own X window. The 
 * libxi-dev 
 * libglu1-mesa-dev
 * libgl1-mesa-dev
+* libcurl4-openssl-dev
 
 ### Ubuntu 12.04
 
@@ -131,7 +133,7 @@ return to your <BUILD> directory and rerun make
  * gstreamer-plugins-base*devel
  * gstreamer-plugins-bad*devel
  * gstreamer-plugins-good*devel
- * libcurl4
+ * libcurldevel
  * openssl-devel
 
 ### SUSE
