@@ -1,7 +1,7 @@
 ## Closed Issues
 ### ACME
 
- * **Bug**: [No usch text combined](https://github.com/UV-CDAT/uvcdat/issues/1096) ([#1107](https://github.com/UV-CDAT/uvcdat/pull/1107))
+ * **Bug**: [No such text combined](https://github.com/UV-CDAT/uvcdat/issues/1096) ([#1107](https://github.com/UV-CDAT/uvcdat/pull/1107))
  * **Bug**: [invalid framebuffer operation](https://github.com/UV-CDAT/uvcdat/issues/1100)
  * **Bug**: [average() indentation error](https://github.com/UV-CDAT/uvcdat/issues/1048) ([#1050](https://github.com/UV-CDAT/uvcdat/pull/1050))
 
@@ -29,6 +29,7 @@
  * **Bug**: [Slider issues with Hovmuller plot and vector slicer.](https://github.com/UV-CDAT/uvcdat/issues/1146) ([#1147](https://github.com/UV-CDAT/uvcdat/pull/1147))
  * **Bug**: [3D_Scalar Unexpected Error](https://github.com/UV-CDAT/uvcdat/issues/884)
  * **Bug**: [dv3d list broken](https://github.com/UV-CDAT/uvcdat/issues/1285) ([#1287](https://github.com/UV-CDAT/uvcdat/pull/1287))
+* **Bug**: [DV3D: `FileVariable` object has no attribute `name`](https://github.com/UV-CDAT/uvcdat/issues/1256) ([#1269](https://github.com/UV-CDAT/uvcdat/pull/1269))
 
 ### Documentation
 
@@ -165,14 +166,13 @@
  * [#1261: Fix run tests buildbot](https://github.com/UV-CDAT/uvcdat/pull/1261)
  * [#1262: Update master](https://github.com/UV-CDAT/uvcdat/pull/1262)
  * [#1267: Issue 903 turn off paraview](https://github.com/UV-CDAT/uvcdat/pull/1267)
- * [#1269: Vcs3 d fix release issues](https://github.com/UV-CDAT/uvcdat/pull/1269)
  * [#1270: Fixes more typos in raise statements](https://github.com/UV-CDAT/uvcdat/pull/1270)
  * [#1273: Toolbar layout fixes](https://github.com/UV-CDAT/uvcdat/pull/1273)
  * [#1296: Sync master](https://github.com/UV-CDAT/uvcdat/pull/1296)
  * [#1298: Add lapack to libcf deps](https://github.com/UV-CDAT/uvcdat/pull/1298)
  * [#1303: Add pep8 master](https://github.com/UV-CDAT/uvcdat/pull/1303)
  * [#1307: Fixed the ordering of images for regression testing](https://github.com/UV-CDAT/uvcdat/pull/1307)
- * [#1314: changed dap test sample from our own to the one also used by netcdf t&#8230;](https://github.com/UV-CDAT/uvcdat/pull/1314)
+ * [#1314: changed dap test sample from our own to the one also used by netcdf test suite](https://github.com/UV-CDAT/uvcdat/pull/1314)
  * [#1316: Final commits to make buildbot pass](https://github.com/UV-CDAT/uvcdat/pull/1316)
  * [#1318: Issue 1308 isofill unproper](https://github.com/UV-CDAT/uvcdat/pull/1318)
  * [#1320: matches sdk to os or fails. fix #1319](https://github.com/UV-CDAT/uvcdat/pull/1320)
@@ -189,13 +189,13 @@
  * [VTK build error not reported to CDash](https://github.com/UV-CDAT/uvcdat/issues/1317)
  * [Fix vcs3d failing test ](https://github.com/UV-CDAT/uvcdat/issues/1305)
  * [dv3d cannot go back into interact mode](https://github.com/UV-CDAT/uvcdat/issues/1295)
- * [dv3d plotting ad changing attributes breaks dv3d](https://github.com/UV-CDAT/uvcdat/issues/1286)
+ * [dv3d plotting and changing attributes breaks dv3d](https://github.com/UV-CDAT/uvcdat/issues/1286)
  * [setting colormap on object seem to not be picked up](https://github.com/UV-CDAT/uvcdat/issues/1271)
  * [polar plot for sub zones seems to not work](https://github.com/UV-CDAT/uvcdat/issues/1265)
  * [ESMF regrid problem](https://github.com/UV-CDAT/uvcdat/issues/1125)
  * [Continents are off](https://github.com/UV-CDAT/uvcdat/issues/1106)
  * [x/yaxisconvert not respected anymore.](https://github.com/UV-CDAT/uvcdat/issues/1066)
- * [x.close() brokn if more than one plot on](https://github.com/UV-CDAT/uvcdat/issues/961)
+ * [x.close() broken if more than one plot on](https://github.com/UV-CDAT/uvcdat/issues/961)
  * [(q)uit does not work correctly in a DV3D interactive canvas (exits python)](https://github.com/UV-CDAT/uvcdat/issues/953)
  * [cdtime and big hours](https://github.com/UV-CDAT/uvcdat/issues/781)
  * [-DBUILD_PARALLEL=ON fails on mac (at least)](https://github.com/UV-CDAT/uvcdat/issues/667)
