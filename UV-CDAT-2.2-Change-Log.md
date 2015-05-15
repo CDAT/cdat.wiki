@@ -27,7 +27,7 @@
 ### DV3D
 
  * **Bug**: [Slider issues with Hovmuller plot and vector slicer.](https://github.com/UV-CDAT/uvcdat/issues/1146) ([#1147](https://github.com/UV-CDAT/uvcdat/pull/1147))
- * **Bug**: [3D_Scalar Unexpected Error](https://github.com/UV-CDAT/uvcdat/issues/884)
+ * **Bug**: [3D_Scalar Unexpected Error](https://github.com/UV-CDAT/uvcdat/issues/884) ([#886](https://github.com/UV-CDAT/uvcdat/pull/886))
  * **Bug**: [dv3d list broken](https://github.com/UV-CDAT/uvcdat/issues/1285) ([#1287](https://github.com/UV-CDAT/uvcdat/pull/1287))
  * **Bug**: [DV3D: `FileVariable` object has no attribute `name`](https://github.com/UV-CDAT/uvcdat/issues/1256) ([#1269](https://github.com/UV-CDAT/uvcdat/pull/1269))
 
