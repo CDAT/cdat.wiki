@@ -13,9 +13,15 @@ in the instructions below.
 ```
 cd ~/
 ```
-2 Clone UV-CDAT
+2a Clone UV-CDAT
 ```
 git clone https://github.com/UV-CDAT/uvcdat.git
+```
+2b Checkout the release branch
+```
+cd uvcdat
+git checkout release
+cd ..
 ```
 3 Create build directory
 ```
