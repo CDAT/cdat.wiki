@@ -19,7 +19,9 @@ git clone https://github.com/UV-CDAT/uvcdat.git
 ```
 2b Checkout the release branch
 ```
+cd uvcdat
 git checkout release
+cd ..
 ```
 3 Create build directory
 ```
