@@ -25,7 +25,7 @@ Visit [[System Requirements]] for more information
 
 5 Untar binary
 ```
-    tar xvf UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz
+    tar zxvf UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz
 ```
 
 6 Source runtime script
