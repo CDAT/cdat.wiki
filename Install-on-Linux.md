@@ -21,16 +21,16 @@ sudo -s
 cd /
 ```
 
-6 Untar it
+5 Untar it
 ```
 tar xvf UV-CDAT-VERSION-LINUX-OS-VERSION.tar.gz
 ```
 
-7 Source the runtime script to setup the path
+6 Source the runtime script to setup the path
 ```
 source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
 ```
 
-8 Skip to [[Using GUI for Analysis and Visualization]]
+7 Skip to [[Using GUI for Analysis and Visualization]]
 
 ---
