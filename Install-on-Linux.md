@@ -8,7 +8,7 @@ Visit [[System Requirements]] for more information
 
 2 Move download directory to root
 ```
-    sudo mv ~/Downloads/UV-CDAT-VERSION-LINUX-OS-VERSION.tar.gz /
+sudo mv ~/Downloads/UV-CDAT-VERSION-LINUX-OS-VERSION.tar.gz /
 ```
 
 3 Sudo first
@@ -21,14 +21,9 @@ sudo -s
 cd /
 ```
 
-5 Get the binary specific to your OS (in this instance for Ubuntu)
-```
-wget http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/VERSION/UV-CDAT-VERSION-Ubuntu-OS-VERSION.tar.gz 
-```
-
 6 Untar it
 ```
-tar xvf UV-CDAT-VERSION-Ubuntu-OS-VERSION.tar.gz
+tar xvf UV-CDAT-VERSION-LINUX-OS-VERSION.tar.gz
 ```
 
 7 Source the runtime script to setup the path
