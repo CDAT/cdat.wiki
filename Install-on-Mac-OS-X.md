@@ -29,8 +29,13 @@ tar zxvf UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz
 ```
 
 6 Source runtime script
+If you are in (ba)sh
 ```
 source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
+```
+If you are in (t)csh 
+```
+source /usr/local/uvcdat/VERSION/bin/setup_runtime.csh
 ```
 
 7 Skip to [[Using GUI for Analysis and Visualization]]
