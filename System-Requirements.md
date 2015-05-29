@@ -16,24 +16,23 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
    Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
 `sudo mv /sw /sw_back` 
- * Xcode 5.x should work.
+ * Latest Xcode.
    You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
-### 10.9 (Maverick) Specifics (NOT WORKING FULLY YET)
+### 10.9 (Maverick) Specifics
 
 * XCode command line needs to be installed after xcode, run: 
 
     xcode-select --install
 
-* gfortran, recommended to use the one we provide, which we got at: http://hpc.sourceforge.net/
 
 ### 10.8 (Mountain Lion) Specifics
 
 * XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools"). DO NOT install any greater than 4.6
 * Mountain Lion seems to put the SDk in a new location so please run:
 
-`sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
+ ** `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
 
 For version 1.3.x and earlier.
 * Install XQuartz: http://xquartz.macosforge.org/
