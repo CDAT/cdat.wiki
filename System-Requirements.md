@@ -1,25 +1,37 @@
+These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics). Instructions are split in two sub section. What is absolutely required and what is required if you build from source. 
+
 ## All
 
-These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics)
+### MUST HAVE
 
-* CMake 2.8.8 (recommended) or greater
 * Qt 4.8.x (4.7 might work, 5.x will not)
-   * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version from our [binaries page](https://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/1.5)
+   * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version from our [binaries page](https://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0)
 * gfortran 4.6 or greater
+
+### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
+
+* CMake 2.8.12 or greater (recommended). Can be obtained [here] (http://www.cmake.org/download/)
 
 ## Mac
 
 ### All Versions
-** The current release of UV-CDAT for MAC requires gfortran. 
-  If you build from source any version will do. 
- * gfortran If you installed the binaries, please install the gfortran provided along. gfortran MUST match the one used at build time.
- * Fink/MacPort
-   Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
-The safest way to proceed is to actually move /sw before building UVCDAT.
-`sudo mv /sw /sw_back` 
+
+#### MUST HAVE
  * Latest Xcode.
    You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
+ * gfortran. 
+   * For binary installation gfortran **MUST** match the one used when building UV-CDAT. gfortran we used are obtainable from links bellow:
+     * [10.10] (http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0/gfortran-4.9.2-Mac-10.10.tar.gz/download)
+     * [10.9] (http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0/gfortran-4.9.0-Mavericks.dmg/download)
+     * [10.8] (http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0/gfortran-4.8.2-MountainLion.dmg/download)
+
+#### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
+
+ * Fink/MacPort
+   Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
+The safest way to proceed is to actually move /sw before building UVCDAT.
+     `sudo mv /sw /sw_back` 
 
 ### 10.9 (Maverick) Specifics
 
@@ -33,16 +45,17 @@ The safest way to proceed is to actually move /sw before building UVCDAT.
 * XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools"). DO NOT install any greater than 4.6
 * Mountain Lion seems to put the SDk in a new location so please run:
 
- ** `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
+ * `sudo ln -s /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.8.sdk  /Developer/SDKs/MacOSX10.8.sdk`
 
-For version 1.3.x and earlier.
-* Install XQuartz: http://xquartz.macosforge.org/
-* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710 (broken link, we're looking into its new URL)
+_For version 1.3.x and earlier._
+_* Install XQuartz: http://xquartz.macosforge.org/_
+_* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/ticket/1710 (broken link, we're looking into its new URL)_
 
 ## Linux
+
+### MUST HAVE
 The following are listed with their ubuntu names, but apply to all Linux distributions
 
-* git
 * libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available from the binaries website)
 * libpng-dev
 * libjpeg-dev
@@ -64,6 +77,10 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * libdb4.8-dev
 * yasm
 * libexpat-dev
+
+### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
+* git
+* cmake
 * Probably a few more, let us know if you run into one.
 
 ### Any Linux flavors (optional but highly recommended)
