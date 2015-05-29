@@ -11,7 +11,8 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 
 ### All Versions
 ** The current release of UV-CDAT for MAC requires gfortran. 
-  If you build from source any version will do. If you installed the binaries, please install the gfortran provided along. gfortran MUST match the one used at build time.
+  If you build from source any version will do. 
+ * gfortran If you installed the binaries, please install the gfortran provided along. gfortran MUST match the one used at build time.
  * Fink/MacPort
    Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
