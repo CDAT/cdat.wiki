@@ -76,6 +76,7 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * libdb4.8-dev
 * yasm
 * libexpat-dev
+* libffi-dev
 
 ### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
 * git
