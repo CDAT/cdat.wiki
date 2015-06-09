@@ -73,7 +73,6 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * qt4-dev-tools  / qtcreator does the job as well
 * tcl-dev
 * tk-dev
-* libgdbm-dev
 * libdb4.8-dev
 * yasm
 * libexpat-dev
