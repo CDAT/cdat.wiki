@@ -19,7 +19,12 @@
   * OFF
 
 ##### -DCDAT_BUILD_GUI=
-* This Option will include or exclude all the packages required for the GUI
+* This option will include or exclude all the packages required for the GUI
+  * ON
+  * OFF
+
+##### -DCDAT_BUILD_OFFSCREEN=
+* This option will build against MESA driver which will bypass the need for X11 drivers. Beware this disables GUI, and UV-CDAT will not be able to open window onto the user screen.
   * ON
   * OFF
 
