@@ -3,11 +3,10 @@
   * /path/to/directory/to/install
 
 
-##### -DGIT_PROTOCOL=
-* This option set what protocol to use when using git to fetch files
-  * http://
-  * ~~https://~~
-  * git://
+##### -DCDAT_BUILD_PARALLEL=
+* This option let you decide if you want to build with mpi or not
+  * ON
+  * OFF
 
 ##### -DQT_QMAKE_EXECUTABLE=
 * This option tells cmake where Qt is installed 
