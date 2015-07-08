@@ -18,6 +18,11 @@
   * ON
   * OFF
 
+##### -DCDAT_BUILD_GRAPHICS=
+* This option will include or exclude all the packages using graphics
+  * ON (default)
+  * OFF
+
 ##### -DCDAT_BUILD_GUI=
 * This option will include or exclude all the packages required for the GUI
   * ON
