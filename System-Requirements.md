@@ -54,7 +54,8 @@ _* Scipy error can be fixed as mentioned at: http://projects.scipy.org/scipy/tic
 ## Linux
 
 ### MUST HAVE
-The following are listed with their ubuntu names, but apply to all Linux distributions
+
+#### Ubuntu
 
 * libqt4-dev (under RedHAT the system qt isn't working, you will need to get the binaries I built, again available from the binaries website)
 * libpng-dev
@@ -77,6 +78,26 @@ The following are listed with their ubuntu names, but apply to all Linux distrib
 * yasm
 * libexpat-dev
 * libffi-dev
+
+##### RedHat/CentOS
+
+* gcc-gfortran
+* libpng-devel
+* libjpeg-devel
+* libxml2-devel
+* libxslt-devel
+* sqlite
+* sqlite-devel
+* bzip2-devel
+* gdbm-devel
+* openssl-devel
+* tcl-devel
+* tk-devel
+* db4-devel
+* expat-devel
+* libffi-devel
+* gcc-c++
+
 
 ### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
 * git
