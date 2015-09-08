@@ -2,13 +2,13 @@
 ###Due for release: Fall, 2015
 
 ##2.2
-###Released: May 23rd, 2015
+###[Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
 
 ##2.1
-###Released: January 14th, 2015
+###[Released: January 14th, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.1.0)
 
 ##2.0
-###Released: October 13th, 2014
+###[Released: October 13th, 2014](https://github.com/UV-CDAT/uvcdat/releases/tag/2.0.0)
 * ParaView:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
