@@ -53,8 +53,8 @@
 * More preferences in the GUI (e.g., ability to set the font size, producing [YouTube](http://www.youtube.com/channel/UCi08s8xII45WKWrfl96eMWA) movies, etc.)
 
 ##1.3
-###Maintenance Release
 ###Released: April 23rd, 2013
+###Maintenance Release
 * Continue to harden overall system
 * VCS iPython notebook integration
 * Making it easier to build UV-CDAT on supercomputers
