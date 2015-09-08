@@ -1,5 +1,5 @@
 ##2.4
-###Due for release: Fall, 2015
+##Due for release: Fall, 2015
 
 ##2.2
 ###[Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
