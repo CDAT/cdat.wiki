@@ -1,5 +1,5 @@
 ##2.4
-###Due for released: Fall, 2015
+###Due for release: Fall, 2015
 
 ##2.2
 ###Released: May 23rd, 2015
