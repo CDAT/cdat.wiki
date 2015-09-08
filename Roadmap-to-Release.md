@@ -9,7 +9,7 @@
 
 ##2.0
 ###Released: October 13th, 2014
-* [ParaView]:
+* ParaView:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
 * DV3D: 
@@ -31,7 +31,7 @@
 ##1.5.1
 ###Released: April 8th, 2014
 ###This is a bug fix release from 1.5.0 
-### New features
+###New features
 * added a "pack=False/True" to the write function of cdms2 files object. This allows for slightly lossy compression see: [Unidata Explanation]( https://www.unidata.ucar.edu/software/netcdf/docs/BestPractices.html) (#420)
 
 ### Bug fixes
@@ -45,7 +45,6 @@
 
 ##1.4
 ###Released: October 21st, 2013
-
 * Parallel regridding from GUI
 * Add 1D and 2D VCS Animations
 * Better documentation
@@ -56,7 +55,6 @@
 ##1.3
 ###Maintenance Release
 ###Released: April 23rd, 2013
-
 * Continue to harden overall system
 * VCS iPython notebook integration
 * Making it easier to build UV-CDAT on supercomputers
@@ -66,21 +64,19 @@
 * Support of [ParaView]() threshhold plots in GUI
 
 ##1.2
-###Maintenance Release
 ###Released: January 7th, 2013
-
+###Maintenance Release
 * Harden overall system (i.e., fix bugs and cleanup software)
 
 ##1.0.1
-###Maintenance Release
 ###Released: June 29th, 2012
-
+###Maintenance Release
 * Possibly
   * parallel programming from the GUI
 
-##1.0.0 Official Release
+##1.0.0
 ###Released: May 9th, 2012
-
+###Official Release
 * [VisIt]() integration
 * Print button
 * script to setup paths
@@ -89,7 +85,6 @@
 
 ##1.0 Beta
 ###Code freeze scheduled for April 4th, 2012 (pushed back from March 26th)
-
 * ESGF archive connection
 * Fix 1D plots in VCS
 * isolines black colored by default (add check box)
