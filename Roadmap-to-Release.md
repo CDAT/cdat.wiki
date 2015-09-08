@@ -1,3 +1,6 @@
+##2.4
+###Due for released: Fall, 2015
+
 ##2.2
 ###Released: May 23rd, 2015
 
@@ -5,7 +8,7 @@
 ###Released: January 14th, 2015
 
 ##2.0
-###Release Planned: July, 2014
+###Released: October 13th, 2014
 * [ParaView]:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
@@ -25,7 +28,8 @@
 * Include exploratory analysis in production release of UV-CDAT Live
 * Release basic Online Tutorials 
 
-##1.5.1: April 9th, 2014
+##1.5.1
+###Released: April 8th, 2014
 ###This is a bug fix release from 1.5.0 
 ### New features
 * added a "pack=False/True" to the write function of cdms2 files object. This allows for slightly lossy compression see: [Unidata Explanation]( https://www.unidata.ucar.edu/software/netcdf/docs/BestPractices.html) (#420)
@@ -40,7 +44,7 @@
 * fixed bug where only the first vcs canvas could dump gif (#425)
 
 ##1.4
-###Release planned: Fall 2013
+###Released: October 21st, 2013
 
 * Parallel regridding from GUI
 * Add 1D and 2D VCS Animations
@@ -49,9 +53,9 @@
 * Add more system tests 
 * More preferences in the GUI (e.g., ability to set the font size, producing [YouTube](http://www.youtube.com/channel/UCi08s8xII45WKWrfl96eMWA) movies, etc.)
 
-
-##1.3 Maintenance Release
-###Release planned April 29th 2013 (code freeze April 22th 2013)
+##1.3
+###Maintenance Release
+###Released: April 23rd, 2013
 
 * Continue to harden overall system
 * VCS iPython notebook integration
@@ -61,19 +65,21 @@
 * Lite build
 * Support of [ParaView]() threshhold plots in GUI
 
-##1.2 Maintenance Release
-###Released January 7th 2013
+##1.2
+###Maintenance Release
+###Released: January 7th, 2013
 
 * Harden overall system (i.e., fix bugs and cleanup software)
 
-##1.0.1 Maintenance Release
-###Released June 29th 2012
+##1.0.1
+###Maintenance Release
+###Released: June 29th, 2012
 
 * Possibly
   * parallel programming from the GUI
 
 ##1.0.0 Official Release
-###May 9th 2012
+###Released: May 9th, 2012
 
 * [VisIt]() integration
 * Print button
