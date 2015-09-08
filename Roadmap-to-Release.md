@@ -1,4 +1,4 @@
-##2.4
+## 2.4
 ### Due for release: Fall, 2015
 
 ##2.2
