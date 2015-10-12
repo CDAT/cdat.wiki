@@ -18,7 +18,8 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 
 #### MUST HAVE
  * Xcode 6.X (**Xcode 7 not currently supported**) as well as Xcode Command Line Tools
-   You will need to make sure your removed leftovers of previous XCodes, see instructions at:
+
+   * You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
  * gfortran. 
