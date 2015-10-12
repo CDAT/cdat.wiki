@@ -17,9 +17,10 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 ### All Versions
 
 #### MUST HAVE
- * Latest Xcode.
+ * Xcode 6.X (**Xcode 7 not currently supported**) as well as Xcode Command Line Tools
    You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
+
  * gfortran. 
    * For binary installation gfortran **MUST** match the one used when building UV-CDAT. gfortran we used are obtainable from links bellow:
      * [10.10] (http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0/gfortran-4.9.2-Mac-10.10.tar.gz/download)
