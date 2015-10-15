@@ -32,13 +32,6 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 The safest way to proceed is to actually move /sw before building UVCDAT.
      `sudo mv /sw /sw_back` 
 
-### 10.9 (Maverick) Specifics
-
-* XCode command line needs to be installed after xcode, run: 
-
-    xcode-select --install
-
-
 ### 10.8 (Mountain Lion) Specifics
 
 * XCode (from app store, after installing it don't forget to go to Preferences then downloads tab and check "install command line tools"). DO NOT install any greater than 4.6
