@@ -1,4 +1,4 @@
-These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics). Instructions are split in two sub section. What is absolutely required and what is required if you build from source. 
+These requirements are for a FULL build, sub-builds may have less dependencies (especially the one not involving graphics). Instructions are split in two sub section. What is absolutely required and what is required (even for a binaries download) and if you build from source. 
 
 ### MUST HAVE
 
