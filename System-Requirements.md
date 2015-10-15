@@ -5,7 +5,7 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 ### MUST HAVE
 
 * Qt 4.8.x (4.7 might work, 5.x will not)
-   * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version from our [binaries page](https://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.2.0)
+   * On RedHat and CentOS the Qt that comes with packages is not fully functional. You will need to build your own full from source (or you may obtain a precompiled version [here](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.1.0/qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2/download))
 * gfortran 4.6 or greater
 
 ### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
