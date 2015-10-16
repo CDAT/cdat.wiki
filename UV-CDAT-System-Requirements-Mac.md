@@ -25,8 +25,9 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
   * Once installed run `xcode-select --install`
 
 * Fink/MacPort Can Mess Things Up
-   Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
+  * Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
+
      `sudo mv /sw /sw_back` 
 
 ### 10.8 (Mountain Lion) Specifics
