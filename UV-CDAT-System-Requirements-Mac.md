@@ -15,17 +15,16 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
 
 * CMake 2.8.12 or greater (recommended). Can be obtained [here] (http://www.cmake.org/download/)
 * Xcode 6.X (**Xcode 7 not currently supported**)
-   * You will probably need an apple developer account to install this.
-   * Available [here](http://adcdownload.apple.com/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg)
-   * You will need to make sure your removed leftovers of previous XCodes, see instructions at:
+  * You will probably need an apple developer account to install this.
+  * Available [here](http://adcdownload.apple.com/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg)
+  * You will need to make sure your removed leftovers of previous XCodes, see instructions at:
      [Removing Old Versions of XCode](https://github.com/UV-CDAT/uvcdat/wiki/Remove-Old-Versions-of-XCode)
 
- * Xcode Command Line Tools
+* Xcode Command Line Tools
+  * Available [here](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg)
+  * Once installed run `xcode-select --install`
 
-   * Available [here](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg)
-   * Once installed run `xcode-select --install`
-
- * Fink/MacPort
+* Fink/MacPort Can Mess Things Up
    Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
      `sudo mv /sw /sw_back` 
