@@ -25,8 +25,6 @@ These requirements are for a FULL build, sub-builds may have less dependencies (
    * Available [here](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg)
    * Once installed run `xcode-select --install`
 
-#### INSTALL FROM SOURCE ADDITIONAL REQUIREMENTS
-
  * Fink/MacPort
    Fink/MacPort while useful are definitely polluting your system and confusing build systems (other than themselves of course). You should remove ALL reference to /sw and others from your environment.
 The safest way to proceed is to actually move /sw before building UVCDAT.
