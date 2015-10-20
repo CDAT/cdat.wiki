@@ -1,41 +1,57 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
-At this time we only support Mac OS X 10.8.x, 10.9.x, 10.10.x only
+There are two ways to install UV-CDAT on your system; method 1 is to download a binary release of the application (available [here](https://github.com/UV-CDAT/uvcdat/releases)), and method 2 is to do a full build from source. We strongly recommend the binary installation; it's a lot faster and easier to do, especially if you're not comfortable with the command line. It also requires a lot fewer pieces of software to be installed; almost everything gets bundled with the binary installation. This guide will walk you through installation on your system using both methods (binary and source).
 
 ## System Requirements
-Visit [[System Requirements]] for more information
 
-## Installing uvcdat (Must Be Root)
-1 Download [uvcdat](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT)
+First, let's start with the bare minimum you need to actually be able to install UV-CDAT.
 
-2 Move download directory to root
-```
-sudo mv ~/Downloads/UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz /
-```
+### Requirements for All Installations
 
-3 Sudo 
-```
-sudo -s
-```
+* [Qt (4.8.x)](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
+* gfortran (4.6 < version < 5.0)
+    * [OSX 10.10 (Yosemite)](http://coudert.name/software/gfortran-4.9.2-Yosemite.dmg)
+    * [OSX 10.9 (Mavericks)](http://coudert.name/software/gfortran-4.8.2-Mavericks.dmg)
 
-4 Change to root
-```
-cd /
-```
+### Requirements for Source Install
 
-5 Untar binary
-```
-tar zxvf UV-CDAT-VERSION-Mac-OS-VERSION.tar.gz
-```
+* [CMake](https://cmake.org/files/v3.3/cmake-3.3.2-Darwin-x86_64.dmg) (We require version 2.8.12 or greater)
+* [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg) (Requires Apple developer ID)
+* [XQuartz](http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.8.dmg)
 
-6 Source runtime script
-If you are in (ba)sh
-```
-source /usr/local/uvcdat/VERSION/bin/setup_runtime.sh
-```
-If you are in (t)csh 
-```
-source /usr/local/uvcdat/VERSION/bin/setup_runtime.csh
-```
+## Installing from Binary
 
-7 Skip to [[Using GUI for Analysis and Visualization]]
+1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases)
+2. Move the binary to `/`  
+   `sudo mv UV-CDAT-2.2.0-PLATFORM-VERSION-64bit.tar.gz /`
+3. Change directory to `/`  
+   `cd /`
+4. Extract the binary from the archive  
+   `sudo tar xzf UV-CDAT-2.2.0-PLATFORM-VERSION-64bit.tar.gz`
+5. That's it! You're all done installing. Skip on down to [Run UV-CDAT](#run-uvcdat).
+
+## Installing from Source
+
+1. Go to the directory you want to download UV-CDAT's source code to  
+   `cd ~`
+2. Clone UV-CDAT  
+   `git clone git://github.com/UV-CDAT/uvcdat`
+3. Create a build directory  
+   `mkdir build-uvcdat`
+4. Change directory to the build directory  
+   `cd build-uvcdat`
+5. Initialize the build scripts using CMake  
+   `cmake ../uvcdat`
+   * To install to a specific location, you can use:   
+     `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
+   * Other build options are documented [here]()
+6. Run `make`  
+   `make -j4`
+7. Once it finishes building, you're all done! UV-CDAT will be installed either in the `build-uvcdat/install` folder or at whatever path you provided in the -DCMAKE_INSTALL_PREFIX argument to `cmake`.
+
+## Run UVCDAT
+
+1. Set up the UV-CDAT environment for your current shell session  
+   `source /usr/local/uvcdat/2.2.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
+2. Start UV-CDAT  
+   `uvcdat`
