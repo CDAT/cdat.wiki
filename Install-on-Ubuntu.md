@@ -63,7 +63,7 @@ sudo apt-get install -y libqt4-dev gfortran cmake git m4 zlib1g-dev libpng-dev l
 5. Initialize the build scripts using CMake  
    `cmake ../uvcdat`
    * To install to a specific location, you can use `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
-   * Other build options are documented [here]()
+   * Other build options are documented [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 6. Run `make`  
    `make -j4`
 7. Once it finishes building, you're all done! UV-CDAT will be installed either in the `build-uvcdat/install` folder or at whatever path you provided in the -DCMAKE_INSTALL_PREFIX argument to `cmake`.
