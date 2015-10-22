@@ -44,7 +44,7 @@ First, let's start with the bare minimum you need to actually be able to install
    `cmake ../uvcdat`
    * To install to a specific location, you can use:   
      `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
-   * Other build options are documented [here]()
+   * Other build options are documented [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 6. Run `make`  
    `make -j4`
 7. Once it finishes building, you're all done! UV-CDAT will be installed either in the `build-uvcdat/install` folder or at whatever path you provided in the -DCMAKE_INSTALL_PREFIX argument to `cmake`.
