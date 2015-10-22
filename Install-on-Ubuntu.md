@@ -10,14 +10,14 @@ First, let's start with the bare minimum you need to actually be able to install
     * `sudo apt-get install libqt4-dev`
 
 * gfortran (4.6 <= version < 5.0)
-    * `sudo apt-get install gfortran-4.9`
+    * `sudo apt-get install gfortran`
 
 ### Requirements for Source Install
 
 If you want to just install everything in one go, the apt-get command is here:
 
 ```
-sudo apt-get install -y libqt4-dev gfortran-4.9 cmake git m4 zlib1g-dev libpng-dev libjepg-dev libxt-dev libssl-dev libexpat-dev
+sudo apt-get install -y libqt4-dev gfortran cmake git m4 zlib1g-dev libpng-dev libjepg-dev libxt-dev libssl-dev libexpat-dev
 ```
 
 * CMake (2.8.12 or greater)
