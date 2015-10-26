@@ -13,8 +13,7 @@ Loosely coupled integration to provide the flexibility of using tools quickly in
 Within both paradigms, UV-CDAT will provide data-provenance capture and mechanisms to support data analysis via the VisTrails infrastructure.
 
 ## Specific Components
-* [[Install]] - Install from binaries instructions for Mac and Linux
-* [[Build]] - Build from source instructions for Mac and Linux
+* [[Install]] - How to get UV-CDAT up and running on your system
 * [[System Requirements]] - Runtime dependencies of UV-CDAT
 * [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
