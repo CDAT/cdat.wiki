@@ -1,1 +1,1 @@
-Moved to [[Install on Ubuntu]] and [[Install on RedHat/CentOS]]
+Moved to [[Install on Ubuntu]] and [[Install on RedHat or CentOS]]
