@@ -6,8 +6,7 @@
 
 ## Documentation and Tutorials
 [UV-CDAT Documentation](wiki/Documentation)
-* [[Install]] - Install instructions from binaries for Mac and Linux
-* [[Build]] - Build instructions from source for Mac and Linux
+* [[Install]] - Installation instructions for each platform.
 * [[System Requirements]] - Runtime dependencies of UV-CDAT
 * [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
