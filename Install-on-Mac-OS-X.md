@@ -17,6 +17,7 @@ First, let's start with the bare minimum you need to actually be able to install
 
 * [CMake](https://cmake.org/files/v3.3/cmake-3.3.2-Darwin-x86_64.dmg) (We require version 2.8.12 or greater)
 * [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg) (Requires Apple developer ID)
+* [XCode Command Line Tools](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg) (Do **not** use `xcode-select --install`)
 * [XQuartz](http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.8.dmg)
 
 ## Installing from Binary
