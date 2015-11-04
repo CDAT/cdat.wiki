@@ -38,7 +38,7 @@ SLURM has 2 basic interfaces: srun and sbatch. Run srun with
 
 Running this way will wait until the necessary resources are available.  This could take a long time.  The better way is using sbatch described below.  First, let's pick apart what is happening.  
 
--N1 is asking for a single node; for example -N4 asks for 4 nodes. Next mpirun -n 2 is asking for mpirun to run using 2 processes; increase to 4 to use 4 processes, etc. The application that will actually execute is simple.py which is located in the specified directory.  Note it is a fully qualified directory specification. Anything shorter would probably fail.
+`-N1` is asking for a single node; for example -N4 asks for 4 nodes. Next `mpirun -n 2` is asking for mpirun to run using 2 processes; increase to 4 to use 4 processes, etc. The application that will actually execute is `simple.py` which is located in the specified directory.  Note it is a fully qualified directory specification. Anything shorter would probably fail.
 
 The better way of interacting with SLURM is with sbatch. It seems to require a shell script. In this case the script named simple.sh with the following content
 
