@@ -22,12 +22,15 @@ Three features are available: parallel processing, creating png files offline an
 
 gthumb filename
 
+Also in your .login put
+
+setenv UVCDAT_ANONYMOUS_LOG no
+
 ## Setup uvcmetrics
-The version of uvcmetrics in uvcdat is whatever version that was included at the time of the release. To get a later version in /opt/nfs/username create uvcmetrics and go into this directory.  Clone a branch from github and run to make sure it's in the version of uvcdat just created
+The version of uvcmetrics in uvcdat is whatever version that was included at the time of the release. To get a later version in /opt/nfs/username create uvcmetrics and go into this directory.  Clone a branch, devel for the latest,  from github and run to make sure it's in the version of uvcdat just created
 
 python setup install
 
-setenv UVCDAT_ANONYMOUS_LOG no
 ## Interacting with SLURM
 SLURM has 2 basic interfaces: srun and sbatch. Run srun with
 
@@ -42,3 +45,11 @@ The better way of interacting with SLURM is with sbatch. It seems to require a s
 #!/bin/bash
 source /opt/nfs/username/nfs_uvcdat/bin/setup_runtime.sh
 mpirun -n 2 python /opt/nfs/username/uvcmetrics/src/python/mpi_examples/simple.py
+
+Then run
+
+sbatch -N1 simple.sh
+
+This will put the job in a queue that SLURM manages. T see if your job is running or waiting run
+
+squeue
