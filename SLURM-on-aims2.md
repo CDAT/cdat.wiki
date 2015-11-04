@@ -1,6 +1,6 @@
 # Running with SLURM on aims2
 ## Configuration and Accounts
-SLURM is a resource manager that provides cooperative parallel computing among several users. SLURM is available on aims2 which has 8 nodes named greyworm1, ..., greyworm8; these are the resources. These nodes are only available through aims2. Once your account is setup, you can login into them, even though you rarely need to do so. There is also has an nfs mounted drive on /opt/nfs. You'll need a directory setup for your own use. See Tony for an account. 
+SLURM is a resource manager that provides cooperative parallel computing among several users. SLURM is available on aims2 which has 8 nodes named greyworm1, ..., greyworm8; these are the resources. These nodes are only available through aims1, aims2, or other aims/pcmdi managed nodes that have access to the private network.  Tony can check this for you. Once your account is setup, you can login into them, even though you rarely need to do so. There is also has an nfs mounted drive on /opt/nfs. You'll need a directory setup for your own use. See Tony for an account. 
 
 * _Note: the slurm client software modules, e.g. sinfo, squeue, srun, etc. can be installed on other nodes, and in fact done so on aims1.  The examples here assume aims2_
 
