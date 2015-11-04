@@ -52,6 +52,6 @@ Then run
 
 `sbatch -N1 simple.sh`
 
-This will put the job in a queue that SLURM manages. T see if your job is running or waiting run
+This will put the job in a queue that SLURM manages. To see if your job is running or waiting run
 
 `squeue`
