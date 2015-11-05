@@ -37,7 +37,7 @@ The version of uvcmetrics in uvcdat is whatever version that was included at the
 ## Interacting with SLURM
 SLURM has 2 basic interfaces: srun and sbatch. Run srun with
 
-`srun -N1 mpirun -n 2 /opt/nfs/username/uvcmetrics/src/python/mpi_examples/simple.py`
+`srun -N1 mpirun -n 2 python /opt/nfs/username/uvcmetrics/src/python/mpi_examples/simple.py`
 
 Running this way will wait until the necessary resources are available.  This could take a long time.  The better way is using sbatch described below.  First, let's pick apart what is happening.  
 
