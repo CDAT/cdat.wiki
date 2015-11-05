@@ -9,7 +9,10 @@ First, let's start with the bare minimum you need to actually be able to install
 * Qt (4.8.x)
     * The version of Qt bundled with RedHat has a couple of bugs that make it not work with UV-CDAT
     * You can obtain an installer for Qt [here](http://sourceforge.net/projects/cdat/files/Releases/UV-CDAT/2.1.0/qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2/download).
-
+        * Once you've downloaded it, move it to /
+            * `sudo mv qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2 /`
+        * Now you can untar it
+            * `sudo tar -xf qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2` 
 * gfortran (4.6 <= version < 5.0)
     * `sudo yum install gcc-gfortran`
 
