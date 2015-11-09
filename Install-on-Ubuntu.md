@@ -38,6 +38,8 @@ sudo apt-get install -y libqt4-dev gfortran cmake git m4 zlib1g-dev libpng-dev l
     * `sudo apt-get install libssl-dev`
 * libexpat
     * `sudo apt-get install libexpat-dev`
+* sqlite
+    * `sudo apt-get install sqlite`
 
 ## Installing from Binary
 
