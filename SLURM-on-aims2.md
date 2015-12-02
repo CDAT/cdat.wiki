@@ -58,3 +58,6 @@ Then run
 This will put the job in a queue that SLURM manages. To see if your job is running or waiting run
 
 `squeue`
+
+##Useful links
+http://www.nccs.nasa.gov/primer/slurm/slurm.html
