@@ -34,9 +34,9 @@
 
 ##### -DCDAT_BUILD_MODE=
 * This option defines what packages will be built by cmake
-  * LEAN
-  * DEFAULT
-  * ALL
+  * LEAN (equivalent to `cdat_lite`, i.e python+cdms2)
+  * DEFAULT (most comon features for daily scientific use, FULL CDAT+matplotlib+numpy+scipy)
+  * ALL (LOTS of additional features such as Sphynx, Spyder, etc..)
 
 Packages | LEAN | DEFAULT | ALL
 ---      | ---  | ---     | ---
