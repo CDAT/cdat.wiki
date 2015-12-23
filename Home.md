@@ -7,7 +7,6 @@
 ## Documentation and Tutorials
 [UV-CDAT Documentation](wiki/Documentation)
 * [[Install]] - Installation instructions for each platform.
-* [[System Requirements]] - Runtime dependencies of UV-CDAT
 * [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
 * [[Manual Testing of UVCDAT using GUI]] - Brief Guide for testing UVCDAT using GUI
