@@ -16,7 +16,7 @@
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
 
-* climatologies speed boost
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
   * add test for climo
   * edit cdms2 to include speed boost fix
 
