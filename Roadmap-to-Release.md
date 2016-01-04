@@ -1,7 +1,7 @@
 ## 3.0 ##
 ### Due for release: Fourth quarter, 2016 ###
 
-* External packages update
+* External package updates
 * GUI improved
  * New Qt
 * CDAT Web
