@@ -1,8 +1,17 @@
 ## 3.0 ##
 ### Due for release: Fourth quarter, 2016 ###
 
+* External packages update
+* GUI improved
+ * New Qt
+* CDAT Web
+* Windows version ???
+
+
 ## 2.6 ##
 ### Due for release: Second quarter, 2016 ###
+
+* External packages update if no new dependencies
 
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
