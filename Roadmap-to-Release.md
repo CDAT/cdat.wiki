@@ -17,6 +17,7 @@
 * Newer NetCDF
 * OpenDAP and ESGF authentification
 * log10 axes scaling in VCS
+* suggestions when user try to set invalid attribute name
 
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
