@@ -11,6 +11,7 @@
 ## 2.6 ##
 ### Due for release: Second quarter, 2016 ###
 
+* GUI beta version on the side ???
 * External packages update if no new dependencies
 
 ## 2.4.1 ##
