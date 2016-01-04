@@ -17,6 +17,7 @@
 * External package updates (If additional dependencies are required a complete PR must be provided)
 * Python 2.7.11
 * NetCDF 4.4.0
+* iPython 4.x
 * OpenDAP and ESGF authentication
 * log10 axes scaling in VCS
 * suggestions when user try to set invalid attribute name
