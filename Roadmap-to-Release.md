@@ -1,3 +1,6 @@
+## 3.0 #
+### Due for release: Fourth quarter, 2016
+
 ## 2.6 #
 ### Due for release: Second quarter, 2016
 
