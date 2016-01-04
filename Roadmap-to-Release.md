@@ -1,5 +1,16 @@
+## 2.6 #
+### Due for release: Second quarter, 2016
+
+## 2.4.1 #
+### Due for release: February, 2016
+
+* climatologies speed boost
+  * add test for climo
+  * edit cdms2 to include speed boost fix
+
+
 ## 2.4 #
-### Due for release: Fall, 2015 #
+### Due for release: January, 2016
 
 ##2.2
 ###[Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
