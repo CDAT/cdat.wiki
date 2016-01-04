@@ -1,11 +1,11 @@
-## 3.0 #
-### Due for release: Fourth quarter, 2016
+## 3.0 ##
+### Due for release: Fourth quarter, 2016 ###
 
-## 2.6 #
-### Due for release: Second quarter, 2016
+## 2.6 ##
+### Due for release: Second quarter, 2016 ###
 
-## 2.4.1 #
-### Due for release: February, 2016
+## 2.4.1 ##
+### Due for release: February, 2016 ###
 
 * climatologies speed boost
   * add test for climo
