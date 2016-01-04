@@ -7,15 +7,17 @@
 * CDAT Web
 * Windows version ???
 * Mac DMG
+* Linux RPMs
 
 
 ## 2.6 ##
 ### Due for release: Second quarter, 2016 ###
 
-* GUI beta version on the side ???
-* External packages update if no new dependencies
-* Newer NetCDF
-* OpenDAP and ESGF authentification
+* GUI beta version (prototype, not uvcdat gui)
+* External package updates (If additional dependencies are required a complete PR must be provided)
+* Python 2.7.11
+* NetCDF 4.4.0
+* OpenDAP and ESGF authentication
 * log10 axes scaling in VCS
 * suggestions when user try to set invalid attribute name
 
