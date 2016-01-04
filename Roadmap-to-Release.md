@@ -6,6 +6,7 @@
  * New Qt
 * CDAT Web
 * Windows version ???
+* Mac DMG
 
 
 ## 2.6 ##
