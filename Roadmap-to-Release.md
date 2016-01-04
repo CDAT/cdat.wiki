@@ -14,6 +14,8 @@
 
 * GUI beta version on the side ???
 * External packages update if no new dependencies
+* Newer NetCDF
+* OpenDAP and ESGF authentification
 
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
