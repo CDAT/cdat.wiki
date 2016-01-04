@@ -26,7 +26,7 @@
   * edit cdms2 to include speed boost fix
 
 
-## 2.4 #
+## [2.4](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4) #
 ### Due for release: January, 2016
 
 ##2.2
