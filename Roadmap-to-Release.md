@@ -10,6 +10,7 @@
 * Linux RPMs
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) APIs for user-defined diagnostics defined, documented, and implemented (but not full-featured yet).  There will be both "tightly coupled" and "loosely coupled" APIs.
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) all land diagnostics implemented
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) use the :climatology attribute of a time axis, rather than :bounds, when appropriate
 
 
 ## 2.6 ##
