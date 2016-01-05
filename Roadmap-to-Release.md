@@ -8,6 +8,8 @@
 * Windows version ???
 * Mac DMG
 * Linux RPMs
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) APIs for user-defined diagnostics defined, documented, and implemented (but not full-featured yet).  There will be both "tightly coupled" and "loosely coupled" APIs.
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) all land diagnostics implemented
 
 
 ## 2.6 ##
@@ -21,6 +23,10 @@
 * OpenDAP and ESGF authentication
 * log10 axes scaling in VCS
 * suggestions when user try to set invalid attribute name
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) improved internal ID system
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) improved titles, captions, etc.
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) diagnostics testing entirely in diagnostics repository
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) multiprocessing (probably MPI) used for some diagnostics
 
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
@@ -28,10 +34,11 @@
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
   * add test for climo
   * edit cdms2 to include speed boost fix
-
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) mass weighting in averages where needed
 
 ## [2.4](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4) #
 ### Due for release: January, 2016
+
 
 ##2.2
 ###[Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
