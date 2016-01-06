@@ -1,34 +1,44 @@
 ## 3.0 ##
 ### Due for release: Fourth quarter, 2016 ###
 
-* External package updates
-* GUI improved
+* Build System
+ * Mac DMG
+ * Linux RPMs
+ * Windows version ???
+ * External package updates
  * New Qt
+* GUI improved
 * CDAT Web
-* Windows version ???
-* Mac DMG
-* Linux RPMs
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) APIs for user-defined diagnostics defined, documented, and implemented (but not full-featured yet).  There will be both "tightly coupled" and "loosely coupled" APIs.
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) all land diagnostics implemented
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) use the :climatology attribute of a time axis, rather than :bounds, when appropriate
+* [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
+ * APIs for user-defined diagnostics defined, documented, and implemented (but not full-featured yet).  There will be both "tightly coupled" and "loosely coupled" APIs.
+ * all land diagnostics implemented
+ * use the :climatology attribute of a time axis, rather than :bounds, when appropriate
 
 
 ## 2.6 ##
 ### Due for release: Second quarter, 2016 ###
 
-* GUI beta version (prototype, not uvcdat gui)
-* External package updates (If additional dependencies are required a complete PR must be provided)
-* Python 2.7.11
-* NetCDF 4.4.0
-* iPython 4.x
-* OpenDAP and ESGF authentication
-* log10 axes scaling in VCS
-* suggestions when user try to set invalid attribute name
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) improved internal ID system
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) improved titles, captions, etc.
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) diagnostics testing entirely in diagnostics repository
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) multiprocessing (probably MPI) used for some diagnostics
-
+* Build System
+ * External package updates (If additional dependencies are required a complete PR must be provided by external user)
+ * Python 2.7.11
+ * iPython 4.x
+* CDMS
+ * Numpy
+ * NetCDF 4.4.0
+ * // (???)
+ * OpenDAP and ESGF authentication
+* VCS
+ * log10 axes scaling in VCS
+ * suggestions when user try to set invalid attribute name
+* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
+ * improved internal ID system
+ * improved titles, captions, etc.
+ * diagnostics testing entirely in diagnostics repository
+ * multiprocessing (probably MPI) used for some diagnostics
+* Early Releases, experimental work
+ * GUI beta version (prototype, not uvcdat gui)
+ * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 ## 2.4.1 ##
 ### Due for release: February, 2016 ###
 
