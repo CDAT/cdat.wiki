@@ -24,7 +24,7 @@
  * Python 2.7.11
  * iPython 4.x
 * CDMS
- * Numpy 1.10.2
+ * Numpy 1.10.4
  * NetCDF 4.4.0
  * // (???)
  * OpenDAP and ESGF authentication
