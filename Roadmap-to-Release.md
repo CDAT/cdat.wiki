@@ -27,7 +27,6 @@
  * Numpy 1.10.4
  * NetCDF 4.4.0
  * // (???)
- * OpenDAP and ESGF authentication
 * VCS
  * log10 axes scaling in VCS
  * suggestions when user try to set invalid attribute name
