@@ -17,7 +17,7 @@ First, let's start with the bare minimum you need to actually be able to install
 If you want to just install everything in one go, the apt-get command is here:
 
 ```
-sudo apt-get install -y libqt4-dev gfortran cmake g++ git m4 zlib1g-dev libpng-dev libjpeg-dev libxt-dev libssl-dev libexpat-dev sqlite automake
+sudo apt-get install -y libqt4-dev gfortran cmake g++ git m4 zlib1g-dev libpng-dev libjpeg-dev libxt-dev libssl-dev libexpat-dev libsqlite3-dev automake
 ```
 
 * CMake (2.8.12 or greater)
