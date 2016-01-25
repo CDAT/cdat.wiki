@@ -20,7 +20,7 @@
 ### Due for release: Second quarter, 2016 ###
 
 * Build System
- * External package updates (If additional dependencies are required a complete PR must be provided by external user)
+ * External package updates (If additional dependencies are required a complete PR must be provided to the dev team)
  * Python 2.7.11
  * iPython 4.x (if full PR with dependencies is provided by someone)
 * CDMS
