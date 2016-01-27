@@ -83,8 +83,8 @@ sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel lib
 4. Change directory to the build directory  
    `cd build-uvcdat`
 5. Initialize the build scripts using CMake  
-   `cmake ../uvcdat`
-   * To install to a specific location, you can use `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
+   `cmake ../uvcdat -DQT_QMAKE_EXECUTABLE="/usr/local/uvcdat/Qt/4.8.4/bin/qmake"`
+   * To install to a specific location, you can use `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat" -DQT_QMAKE_EXECUTABLE="/usr/local/uvcdat/Qt/4.8.4/bin/qmake"`
    * Other build options are documented [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 6. Run `make`  
    `make -j4`
