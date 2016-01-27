@@ -53,7 +53,7 @@ sudo apt-get install -y libqt4-dev gfortran cmake g++ git m4 zlib1g-dev libpng-d
 3. Change directory to `/`  
    `cd /`
 4. Extract the binary from the archive  
-   `sudo tar xzf UV-CDAT-2.2.0-Ubuntu-15.04-64bit.tar.gz`
+   `sudo tar xzf UV-CDAT-2.4.0-Ubuntu-15.04-64bit.tar.gz`
 5. That's it! You're all done installing. Skip on down to [Run UV-CDAT](#run-uvcdat).
 
 ## Installing from Source
@@ -77,6 +77,6 @@ sudo apt-get install -y libqt4-dev gfortran cmake g++ git m4 zlib1g-dev libpng-d
 ## Run UVCDAT
 
 1. Set up the UV-CDAT environment for your current shell session  
-   `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
+   `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for [t]cshell users)
 2. Start UV-CDAT  
    `uvcdat`
