@@ -24,7 +24,7 @@ First, let's start with the bare minimum you need to actually be able to install
 
 ## Installing from Binary
 
-1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases)
+1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.4.0)
 2. Move the binary to `/`  
    `sudo mv UV-CDAT-2.4.0-Mac.tar.gz /`
 3. Change directory to `/`  
@@ -45,7 +45,7 @@ First, let's start with the bare minimum you need to actually be able to install
    `cd build-uvcdat`
 5. Initialize the build scripts using CMake  
    `cmake ../uvcdat`
-   * To install to a specific location, you can use:   
+   * To install to a specific location, you can use (e.g. /usr/local/uvcdat/2.4.0):   
      `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
    * Other build options are documented [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 6. Run `make`  
@@ -55,6 +55,6 @@ First, let's start with the bare minimum you need to actually be able to install
 ## Run UVCDAT
 
 1. Set up the UV-CDAT environment for your current shell session  
-   `source /usr/local/uvcdat/2.2.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
+   `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
 2. Start UV-CDAT  
    `uvcdat`
