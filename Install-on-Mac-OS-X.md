@@ -10,15 +10,14 @@ First, let's start with the bare minimum you need to actually be able to install
 
 * [Qt (4.8.x)](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
 * gfortran (4.6 < version < 5.0)
-    * [OSX 10.10 (Yosemite)](http://coudert.name/software/gfortran-4.9.2-Yosemite.dmg)
-    * [OSX 10.9 (Mavericks)](http://coudert.name/software/gfortran-4.8.2-Mavericks.dmg)
+    * [Mac gfortran](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/gfortran-4.9.2-Mac.tar.gz)
 
 ### Requirements for Source Install
 
 * [CMake](https://cmake.org/files/v3.3/cmake-3.3.2-Darwin-x86_64.dmg) (We require version 2.8.12 or greater)
-* [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg)
+* [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg) or [XCode 7.2](http://adcdownload.apple.com/Developer_Tools/Xcode_7.2/Xcode_7.2.dmg)
   * The above link does not work if you are not [logged in](https://idmsa.apple.com/IDMSWebAuth/login?&appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2F%2Fmembercenter%2Findex.action) as an Apple developer, Apple developer ID required
-* [XCode Command Line Tools](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg) 
+* XCode Command Line Tools for [Xcode 6.4](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg) or [XCode 7.2 on 10.10](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2.dmg) or [XCode 7.2 on 10.11](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2.dmg)
   * The above link does not work if you are not [logged in](https://idmsa.apple.com/IDMSWebAuth/login?&appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2F%2Fmembercenter%2Findex.action) as an Apple developer, Apple developer ID required
   * Do **not** use `xcode-select --install`
 * [XQuartz](http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.8.dmg)
@@ -27,11 +26,11 @@ First, let's start with the bare minimum you need to actually be able to install
 
 1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases)
 2. Move the binary to `/`  
-   `sudo mv UV-CDAT-2.2.0-PLATFORM-VERSION-64bit.tar.gz /`
+   `sudo mv UV-CDAT-2.4.0-Mac.tar.gz /`
 3. Change directory to `/`  
    `cd /`
 4. Extract the binary from the archive  
-   `sudo tar xzf UV-CDAT-2.2.0-PLATFORM-VERSION-64bit.tar.gz`
+   `sudo tar xzf UV-CDAT-2.4.0-Mac.tar.gz`
 5. That's it! You're all done installing. Skip on down to [Run UV-CDAT](#run-uvcdat).
 
 ## Installing from Source
