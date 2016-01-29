@@ -9,8 +9,7 @@ First, let's start with the bare minimum you need to actually be able to install
 ### Requirements for All Installations
 
 * OSX 10.9 or greater for Binary, OSX10.8.5 or greater for Source
-* xquartz (2.7.8)
-    * [Download Here](https://dl.bintray.com/xquartz/legacy-downloads/SL/XQuartz-2.7.8.dmg)
+* [Xquartz](https://dl.bintray.com/xquartz/legacy-downloads/SL/XQuartz-2.7.8.dmg) (2.7.8)
 * gfortran (4.6 < version < 5.0)
     * [Mac gfortran](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/gfortran-4.9.2-Mac.tar.gz)
 
@@ -23,7 +22,6 @@ First, let's start with the bare minimum you need to actually be able to install
 * XCode Command Line Tools for [Xcode 6.4](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg) or [XCode 7.2 on 10.10](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2.dmg) or [XCode 7.2 on 10.11](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2.dmg)
   * The above link does not work if you are not [logged in](https://idmsa.apple.com/IDMSWebAuth/login?&appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2F%2Fmembercenter%2Findex.action) as an Apple developer, Apple developer ID required
   * Do **not** use `xcode-select --install`
-* [XQuartz](http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.8.dmg)
 
 ## Installing from Binary
 
