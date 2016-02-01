@@ -31,6 +31,10 @@
  * log10 axes scaling in VCS
  * suggestions when user try to set invalid attribute name
  * fix for newer compilers proj4 issue
+ * Update to newer VTK (2.7)
+ * Update to use OpenGL2 for bug fixes, performance
+ * Fix all projection issues on Mac and Linux
+ * Updated documentation
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
  * improved internal ID system
  * improved titles, captions, etc.
