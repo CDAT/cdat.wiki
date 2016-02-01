@@ -8,6 +8,7 @@
  * External package updates
  * New Qt
 * GUI improved
+* Use newer VTK 2D backend for interactive plots
 * CDAT Web
 * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
@@ -31,7 +32,7 @@
  * log10 axes scaling in VCS
  * suggestions when user try to set invalid attribute name
  * fix for newer compilers proj4 issue
- * Update to newer VTK (2.7)
+ * Update to newer VTK (7)
  * Update to use OpenGL2 for bug fixes, performance
  * Fix all projection issues on Mac and Linux
  * Updated documentation
