@@ -8,7 +8,9 @@
  * External package updates
  * New Qt
 * GUI improved
-* Use newer VTK 2D backend for interactive plots
+* VCS
+  * Revamp of default setting for prettier plots
+  * Use newer VTK 2D backend for interactive plots
 * CDAT Web
 * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
