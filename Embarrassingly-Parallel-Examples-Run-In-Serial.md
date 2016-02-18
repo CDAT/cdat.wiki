@@ -1,17 +1,14 @@
 All files are globally readable at NERSC
 
 ###Example 1: Annual Mean from Monthly Data
-
-    cd /project/projectdirs/m1517/ACE/cam5.1/control/0.25_degree/monthly
-    python
-    /global/homes/m/mwehner/pyfiles/make_annual_average_from_monthly.py
-    TREFHT_cam5_1_amip_run2.cam2.h0.1979-2005.xml TREFHT
-    
+```
+cd /project/projectdirs/m1517/ACE/cam5.1/control/0.25_degree/monthly
+python /global/homes/m/mwehner/pyfiles/make_annual_average_from_monthly.py TREFHT_cam5_1_amip_run2.cam2.h0.1979-2005.xml TREFHT
+``` 
 This takes about 6 minutes on hopper
-    
-    python
-    /global/homes/m/mwehner/pyfiles/make_annual_average_from_monthly.py
-    T_cam5_1_amip_run2.cam2.h0.1979-2005.xml T
+```
+python /global/homes/m/mwehner/pyfiles/make_annual_average_from_monthly.py T_cam5_1_amip_run2.cam2.h0.1979-2005.xml T
+```
 
 This takes about 45 minutes on hopper because it lev/lat/lon
 
@@ -38,12 +35,16 @@ Example 2: Spatial Average (lat/lon)
 
 This is a case that is embarrassingly parallel in time.
 
-    cd /project/projectdirs/m1517/ACE/cam5.1/control/0.25_degree/monthly
-    python /global/homes/m/mwehner/pyfiles/make_global_avg.py TREFHT_cam5_1_amip_run2.cam2.h0.1979-2005.xml TREFHT
+```
+cd /project/projectdirs/m1517/ACE/cam5.1/control/0.25_degree/monthly
+python /global/homes/m/mwehner/pyfiles/make_global_avg.py TREFHT_cam5_1_amip_run2.cam2.h0.1979-2005.xml TREFHT
+```
 
 This example takes about 1.5 minutes.
 
-    python /global/homes/m/mwehner/pyfiles/make_global_avg.py T_cam5_1_amip_run2.cam2.h0.1979-2005.xml T
+```
+python /global/homes/m/mwehner/pyfiles/make_global_avg.py T_cam5_1_amip_run2.cam2.h0.1979-2005.xml T
+```
 
 This example takes about 30 times longer because it is lev/lat/lon  
 
