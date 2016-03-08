@@ -6,6 +6,8 @@ There are two ways to install UV-CDAT on your system; method 1 is to download a 
 
 First, let's start with the bare minimum you need to actually be able to install UV-CDAT.
 
+> **Note:** Fink/MacPort Fink/MacPort, while useful, confuse our build system. You should remove ALL reference to `/sw` and `/opt/local` from your environment. The safest way to proceed is to actually move `/sw` or `/opt/local` before building UVCDAT (`sudo mv /sw /sw_back` or `sudo mv /opt/local /opt/local_back`). Once you've finished installing, you can safely move the directories back.
+
 ### Requirements for All Installations
 
 * OSX 10.9 or greater for Binary, OSX10.8.5 or greater for Source
