@@ -20,7 +20,7 @@ First, let's start with the bare minimum you need to actually be able to install
 ### Requirements for Source Install
 
 * [CMake](https://cmake.org/files/v3.3/cmake-3.3.2-Darwin-x86_64.dmg) (We require version 2.8.12 or greater)
-* [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg) or [XCode 7.2](http://adcdownload.apple.com/Developer_Tools/Xcode_7.2/Xcode_7.2.dmg)
+* [XCode 6.4](http://developer.apple.com/devcenter/download.action?path=/Developer_Tools/Xcode_6.4/Xcode_6.4.dmg) or [XCode 7.2.1](http://adcdownload.apple.com/Developer_Tools/Xcode_7.2.1/Xcode_7.2.1.dmg)
   * The above link does not work if you are not [logged in](https://idmsa.apple.com/IDMSWebAuth/login?&appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2F%2Fmembercenter%2Findex.action) as an Apple developer, Apple developer ID required
 * XCode Command Line Tools for [Xcode 6.4](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4/Command_Line_Tools_OS_X_10.10_for_Xcode_6.4.dmg) or [XCode 7.2 on 10.10](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2/Command_Line_Tools_OS_X_10.10_for_Xcode_7.2.dmg) or [XCode 7.2 on 10.11](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2/Command_Line_Tools_OS_X_10.11_for_Xcode_7.2.dmg)
   * The above link does not work if you are not [logged in](https://idmsa.apple.com/IDMSWebAuth/login?&appIdKey=891bd3417a7776362562d2197f89480a8547b108fd934911bcbea0110d07f757&path=%2F%2Fmembercenter%2Findex.action) as an Apple developer, Apple developer ID required
