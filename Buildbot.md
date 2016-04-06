@@ -148,13 +148,13 @@ Next, run the following:
 ### Windows
 
 ```sh
-$ path/to/buildslave.bat create-slave path/to/buildslave-root kwrobot02:19989 $machine $password
+$ path/to/buildslave.bat create-slave path/to/buildslave-root kwrobot02:9982 $machine $password
 ```
 
 ### OS X or Linux
 
 ```sh
-$ path/to/buildslave-venv/bin/buildslave create-slave path/to/buildslave-root kwrobot02:19989 $machine $password
+$ path/to/buildslave-venv/bin/buildslave create-slave path/to/buildslave-root kwrobot02:9982 $machine $password
 ```
 
 where,
