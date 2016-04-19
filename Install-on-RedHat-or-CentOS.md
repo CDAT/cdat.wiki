@@ -96,3 +96,7 @@ sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel lib
    `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for [t]cshell users)
 2. Start UV-CDAT  
    `uvcdat`
+
+## Restore your environment to its pre-uvcdat state
+
+`source /usr/local/uvcdat/2.4.1/bin/reset_runtime.sh` (or `reset_runtime.csh`, for cshell users)
