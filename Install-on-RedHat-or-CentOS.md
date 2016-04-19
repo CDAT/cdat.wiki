@@ -1,4 +1,4 @@
-There are two ways to install UV-CDAT on your system; method 1 is to download a binary release of the application (available [here](https://github.com/UV-CDAT/uvcdat/releases)), and method 2 is to do a full build from source. We strongly recommend the binary installation; it's a lot faster and easier to do if you're not comfortable with the command line. It also requires a lot fewer pieces of software to be installed; almost everything gets bundled with the binary installation. This guide will walk you through installation on your system using both methods (binary and source).
+There are two ways to install UV-CDAT on your system; method 1 is to download a binary release of the application (available [here](https://github.com/UV-CDAT/uvcdat/releases/v2.4.1)), and method 2 is to do a full build from source. We strongly recommend the binary installation; it's a lot faster and easier to do if you're not comfortable with the command line. It also requires a lot fewer pieces of software to be installed; almost everything gets bundled with the binary installation. This guide will walk you through installation on your system using both methods (binary and source).
 
 ## System Requirements
 
@@ -8,7 +8,7 @@ First, let's start with the bare minimum you need to actually be able to install
 
 * Qt (4.8.x)
     * The version of Qt bundled with RedHat has a couple of bugs that make it not work with UV-CDAT
-    * You can obtain a correctly build version of Qt [here](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2).
+    * You can obtain a correctly build version of Qt [here](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.1/qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2).
         * Once you've downloaded it, move it to /
             * `sudo mv qt-CentOS-6.5-RedHat6-64bit-4.8.4.tar.bz2 /`
         * Now you can untar it
@@ -65,11 +65,11 @@ sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel lib
 
 1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases)
 2. Move the binary to `/`  
-   `sudo mv UV-CDAT-2.4.0-CentOS-6.5-RedHat6-64bit.tar.gz /`
+   `sudo mv UV-CDAT-2.4.1-CentOS-6.5-RedHat6-64bit.tar.gz /`
 3. Change directory to `/`  
    `cd /`
 4. Extract the binary from the archive  
-   `sudo tar xzf UV-CDAT-4.2.0-CentOS-6.5-RedHat6-64bit.tar.gz`
+   `sudo tar xzf UV-CDAT-4.2.1-CentOS-6.5-RedHat6-64bit.tar.gz`
 5. That's it! You're all done installing. Skip on down to [Run UV-CDAT](#run-uvcdat).
 
 ## Installing from Source
@@ -93,7 +93,7 @@ sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel lib
 ## Run UVCDAT
 
 1. Set up the UV-CDAT environment for your current shell session  
-   `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for [t]cshell users)
+   `source /usr/local/uvcdat/2.4.1/bin/setup_runtime.sh` (or `setup_runtime.csh`, for [t]cshell users)
 2. Start UV-CDAT  
    `uvcdat`
 
