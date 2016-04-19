@@ -13,7 +13,7 @@ First, let's start with the bare minimum you need to actually be able to install
 * OSX 10.9 or greater for Binary, OSX10.8.5 or greater for Source
 * [Xquartz](https://dl.bintray.com/xquartz/legacy-downloads/SL/XQuartz-2.7.8.dmg) (2.7.8)
 * gfortran (4.6 < version < 5.0)
-    * [Mac gfortran](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/gfortran-4.9.2-Mac.tar.gz)
+    * [Mac gfortran](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.1/gfortran-4.9.2-Mac.tar.gz)
 * [Qt (4.8.x)](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
    * Note that there is no official Qt 4.8.x for Mac 10.11,but fortunately we are providing a [Qt 4.8.6 tarball compiled for 10.11](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/qt-4.8.6-Mac-10.11.tar.gz)
 
@@ -28,13 +28,13 @@ First, let's start with the bare minimum you need to actually be able to install
 
 ## Installing from Binary
 
-1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.4.0)
+1. Download the [most recent release of UV-CDAT](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.4.1)
 2. Move the binary to `/`  
-   `sudo mv UV-CDAT-2.4.0-Mac.tar.gz /`
+   `sudo mv UV-CDAT-2.4.1-Mac.tar.gz /`
 3. Change directory to `/`  
    `cd /`
 4. Extract the binary from the archive  
-   `sudo tar xzf UV-CDAT-2.4.0-Mac.tar.gz`
+   `sudo tar xzf UV-CDAT-2.4.1-Mac.tar.gz`
 5. That's it! You're all done installing. Skip on down to [Run UV-CDAT](#run-uvcdat).
 
 ## Installing from Source
@@ -49,7 +49,7 @@ First, let's start with the bare minimum you need to actually be able to install
    `cd build-uvcdat`
 5. Initialize the build scripts using CMake  
    `cmake ../uvcdat`
-   * To install to a specific location, you can use (e.g. /usr/local/uvcdat/2.4.0):   
+   * To install to a specific location, you can use (e.g. /usr/local/uvcdat/2.4.1):   
      `cmake ../uvcdat -DCMAKE_INSTALL_PREFIX="/path/to/install/uvcdat"`
    * Other build options are documented [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-from-source-command-line-options)
 6. Run `make`  
@@ -59,6 +59,11 @@ First, let's start with the bare minimum you need to actually be able to install
 ## Run UVCDAT
 
 1. Set up the UV-CDAT environment for your current shell session  
-   `source /usr/local/uvcdat/2.4.0/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
+   `source /usr/local/uvcdat/2.4.1/bin/setup_runtime.sh` (or `setup_runtime.csh`, for cshell users)
 2. Start UV-CDAT  
    `uvcdat`
+
+## Restore your environment to its pre-uvcdat state
+
+`source /usr/local/uvcdat/2.4.1/bin/reset_runtime.sh` (or `reset_runtime.csh`, for cshell users)
+
