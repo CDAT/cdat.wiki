@@ -7,6 +7,12 @@ Support for Windows is not available yet.
 
   * [Anaconda](https://www.continuum.io/)
 
+## Bypassing firewalls
+
+  * If your institution has tight ssl certificate/security issues try:
+      * `conda config --set ssl_verify False`
+      * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
+
 ## Installing
 
   * `conda install uvcdat -c uvcdat`
