@@ -20,3 +20,10 @@ Support for Windows is not available yet.
 ## Installing
 
   * `conda install uvcdat -c uvcdat`
+
+## Partial Installation
+
+If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
+
+  * `conda install vcs -c uvcdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda install cdms2 -c uvcdat` will install just the `cdms2` module
