@@ -27,3 +27,4 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
   * `conda install vcs -c uvcdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
   * `conda install cdms2 -c uvcdat` will install just the `cdms2` module
+  * `conda install cdms2 cdutil -c uvcdat` will get you both cdms2 and cdutil.
