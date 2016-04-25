@@ -14,6 +14,8 @@ First, let's start with the bare minimum you need to actually be able to install
 * [Xquartz](https://dl.bintray.com/xquartz/legacy-downloads/SL/XQuartz-2.7.8.dmg) (2.7.8)
 * gfortran (4.6 < version < 5.0)
     * [Mac gfortran](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.1/gfortran-4.9.2-Mac.tar.gz)
+        * Change directory `cd /`
+        * Run `sudo tar xvf ~/Downloads/gfortran-4.9.2-Mac.tar.gz`
 * [Qt (4.8.x)](http://download.qt.io/archive/qt/4.8/4.8.6/qt-opensource-mac-4.8.6-1.dmg)
    * Note that there is no official Qt 4.8.x for Mac 10.11,but fortunately we are providing a [Qt 4.8.6 tarball compiled for 10.11](https://github.com/UV-CDAT/uvcdat/releases/download/v2.4.0/qt-4.8.6-Mac-10.11.tar.gz)
 
