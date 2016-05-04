@@ -8,6 +8,10 @@
  * External package updates
  * New Qt
 * GUI improved
+* CDMS
+ * Numpy 1.10.4
+ * NetCDF 4.4.0
+ * // (???)
 * VCS
   * Revamp of default setting for prettier plots
   * Use newer VTK 2D backend for interactive plots
@@ -23,13 +27,7 @@
 ### Due for release: Second quarter, 2016 ###
 
 * Build System
- * External package updates (If additional dependencies are required a complete PR must be provided to the dev team)
- * Python 2.7.11
- * iPython 4.x (if full PR with dependencies is provided by someone)
-* CDMS
- * Numpy 1.10.4
- * NetCDF 4.4.0
- * // (???)
+ * Switch to Anaconda
 * VCS
  * log10 axes scaling in VCS
  * suggestions when user try to set invalid attribute name
