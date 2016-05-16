@@ -37,7 +37,8 @@
  * Fix all projection issues on Mac and Linux
  * Updated documentation
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
- * specification of plot levels, difference levels, and color maps
+ * implement the RMSE and correlation for plot set 5
+ * provide specification of plot levels, difference levels, and color maps
  * improved titles, captions, etc.
  * diagnostics testing entirely in diagnostics repository
  * integration of the classic viewer
