@@ -1,4 +1,4 @@
-## 3.0 ##
+## 3.0 (https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0) ##
 ### Due for release: Fourth quarter, 2016 ###
 
 * Build System
@@ -23,7 +23,7 @@
  * use the :climatology attribute of a time axis, rather than :bounds, when appropriate
 
 
-## 2.6 ##
+## 2.6 (https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.6) ##
 ### Due for release: Second quarter, 2016 ###
 
 * Build System
@@ -46,15 +46,17 @@
  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 
 ## 2.4.1 ##
-### Due for released April 30th, 2016 ###
+###[Released: April 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.1)
+
 
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
   * add test for climo
   * edit cdms2 to include speed boost fix
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) mass weighting in averages where needed
 
-## [2.4](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.4) #
-### Due for release: January, 2016
+## [2.4] ##
+###[Released: January 25th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.0)
+
 
 
 ##2.2
