@@ -38,6 +38,7 @@
  * Updated documentation
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
  * implement the RMSE and correlation for plot set 5
+ * integrate ACME regridder andplot label corrections 
  * provide specification of plot levels, difference levels, and color maps
  * improved titles, captions, etc.
  * diagnostics testing entirely in diagnostics repository
