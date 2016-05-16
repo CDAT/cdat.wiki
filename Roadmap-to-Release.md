@@ -37,10 +37,11 @@
  * Fix all projection issues on Mac and Linux
  * Updated documentation
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
- * improved internal ID system
+ * specification of plot levels, difference levels, and color maps
  * improved titles, captions, etc.
  * diagnostics testing entirely in diagnostics repository
- * multiprocessing (probably MPI) used for some diagnostics
+ * integration of the classic viewer
+ * improve maintainability of metrics software
 * Early Releases, experimental work
  * GUI beta version (prototype, not uvcdat gui)
  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
