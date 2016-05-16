@@ -46,7 +46,7 @@
  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 
 ## 2.4.1 ##
-### Due for release: February, 2016 ###
+### Due for released April 30th, 2016 ###
 
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
   * add test for climo
