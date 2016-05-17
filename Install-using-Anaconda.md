@@ -38,4 +38,6 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
   * `conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat uvcdat`
   * `source activate [YOUR_ENV_NAME_HERE]`
+  * `conda env list` list your available conda envs
+  * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
   * To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
