@@ -21,7 +21,7 @@ First, let's start with the bare minimum you need to actually be able to install
 If you want to just install everything in one go, the yum command is here:
 
 ```
-sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel libxslt-devel sqlite sqlite-devel bzip2-devel gdbm-devel openssl-devel tcl-devel tk-devel db4-devel expat-devel libffi-devel gcc-c++ mesa-libGL-devel libXt-devel automake
+sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel libxslt-devel sqlite sqlite-devel bzip2-devel gdbm-devel openssl-devel tcl-devel tk-devel db4-devel expat-devel libffi-devel gcc-c++ mesa-libGL-devel mesa-libGLU-devel libXt-devel automake
 ```
 
 * CMake (2.8.12 or greater)
@@ -56,6 +56,7 @@ sudo yum install cmake gcc-gfortran libpng-devel libjpeg-devel libxml2-devel lib
     * `sudo yum install gcc-c++`
 * mesa
     * `sudo yum install mesa-libGL-devel`
+    * `sudo yum install mesa-libGLU-devel`
 * libxt
     * `sudo yum install libXt-devel`
 * automake
