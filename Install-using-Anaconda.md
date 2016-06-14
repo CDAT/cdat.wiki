@@ -3,11 +3,10 @@
 Starting with 2.4.1 we offer an installation for anaconda users under linux-64 or osx-64.
 Support for Windows is not available yet.
 
-## OS Specific Requirements
-  * Mac
-    * see: https://github.com/UV-CDAT/uvcdat/wiki/Install-on-Mac-OS-X
+## MAC Specific Requirements
+  * **gfortran only** see: https://github.com/UV-CDAT/uvcdat/wiki/Install-on-Mac-OS-X
 
-## All Platforms System Requirements
+## **All** Platforms System Requirements
 
   * [Anaconda](https://www.continuum.io/)
   * Make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
