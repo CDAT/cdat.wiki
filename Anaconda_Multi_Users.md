@@ -14,7 +14,7 @@ or tcsh
 setenv PATH /usr/local/anaconda2/bin:${PATH}
 ```
 
-Second of all, conda uses the concept of "environment" which allows you to switch back and forth between various Python versions and Python configurations
+Second of all, conda uses the concept of `environment` which allows you to switch back and forth between various Python versions and Python configurations
 
 To know the environments available to you do:
 ```
@@ -34,8 +34,7 @@ in [t]csh you will need to do:
 setenv PATH /usr/local/anaconda2/envs/bin:${PATH}
 ```
 
-But this will not deactivate environment(s) previously loaded and might lead
-to confusion (starting a new window is recommended)
+But this will not deactivate environment(s) previously loaded and might lead to confusion (starting a new window is recommended)
 
 We **STRONGLY** encourage you to switch to bash.
 
@@ -59,9 +58,7 @@ setpy() {
 }
 ```
 
-The beauty of anaconda is that it let you create and add enviroments at
-will, you can create you own environment with whatever python package you
-fancy using the following command
+The beauty of anaconda is that it let you create and add enviroments at will, you can create your own environment with whatever python package you fancy using the following command
 ```
 conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c uvcdat
 uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
