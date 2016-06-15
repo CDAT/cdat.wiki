@@ -41,6 +41,16 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
   * To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
 
+## Creating your own environment with additional packages
+
+The beauty of anaconda is that it let you create and add enviroments at
+will, you can create you own environment with whatever python package you
+fancy using the following command
+```
+conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c uvcdat
+uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+```
+
 ## Multi users environments
 
   * see [this page](Anaconda_Multi_Users)
