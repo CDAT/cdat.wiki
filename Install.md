@@ -1,11 +1,18 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Install**
 
-## Installation instructions
-* [[Install on Ubuntu]] - Installation instructions for Ubuntu
-* [[Install on RedHat or CentOS]] - Installation instructions for RedHat and CentOS
-* [[Install on Mac OS X]] - Installation instructions for Mac
+ UV-CDAT is installed via Anaconda
 
-## New (and still experimental) way: Anaconda
+`conda install -c uvcdat uvcdat`
+
+or
+
+`conda create -n uvcdat -c uvcdat uvcdat`
+
+For more details see:
 
 * [[Install using Anaconda]] - Installation instructions for Anaconda users.
+
+For older releases installation instructions see:
+
+* [Older releases installation instructions](https://github.com/UV-CDAT/uvcdat/wiki/Installation-Instruction-pre-2.6)
 
