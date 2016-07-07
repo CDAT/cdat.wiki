@@ -1,4 +1,4 @@
-## 3.0 (https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0) ##
+##  [3.0](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0) ##
 ### Due for release: Fourth quarter, 2016 ###
 
 * Build System
@@ -25,8 +25,8 @@
  * use the :climatology attribute of a time axis, rather than :bounds, when appropriate
 
 
-## 2.6 (https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.6) ##
-### [Released: June 30th, 2016]((https://github.com/UV-CDAT/uvcdat/releases/tag/2.6) ###
+## 2.6 ##
+### [Released: June 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.6) ###
 
 * Build System
  * Switch to Anaconda
