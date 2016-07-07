@@ -14,7 +14,9 @@
  * // (???)
 * VCS
   * Revamp of default setting for prettier plots
+  * log10 axes scaling in VCS
   * Use newer VTK 2D backend for interactive plots
+  * suggestions when user try to set invalid attribute name
 * CDAT Web
 * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
@@ -24,13 +26,11 @@
 
 
 ## 2.6 (https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.6) ##
-### Due for release: Second quarter, 2016 ###
+### [Released: June 30th, 2016]((https://github.com/UV-CDAT/uvcdat/releases/tag/2.6) ###
 
 * Build System
  * Switch to Anaconda
 * VCS
- * log10 axes scaling in VCS
- * suggestions when user try to set invalid attribute name
  * fix for newer compilers proj4 issue
  * Update to newer VTK (7)
  * Update to use OpenGL2 for bug fixes, performance
