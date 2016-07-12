@@ -4,7 +4,7 @@ Starting with 2.4.1 we offer an installation for anaconda users under linux-64 o
 Support for Windows is not available yet.
 
 ## MAC Specific Requirements
-  * No Mac specific requirement
+  * No Mac specific requirement since 2.6.1
 
 ## **All** Platforms System Requirements
 
