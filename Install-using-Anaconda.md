@@ -4,7 +4,7 @@ Starting with 2.4.1 we offer an installation for anaconda users under linux-64 o
 Support for Windows is not available yet.
 
 ## MAC Specific Requirements
-  * **gfortran only** see: https://github.com/UV-CDAT/uvcdat/wiki/Install-on-Mac-OS-X
+  * No Mac specific requirement
 
 ## **All** Platforms System Requirements
 
