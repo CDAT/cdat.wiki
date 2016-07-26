@@ -17,7 +17,7 @@ Support for Windows is not available yet.
 ## Bypassing firewalls
 
   * If your institution has tight ssl certificate/security issues try:
-      * `conda config --set ssl_verify False`
+      * `conda config --set ssl_verify false`
       * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
 
 ## Installing
