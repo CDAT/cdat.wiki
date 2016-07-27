@@ -22,7 +22,7 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.6.1 uvcdat -c uvcdat hdf5=1.8.16`
+  * `conda create -n uvcdat-2.6.1 -c uvcdat uvcdat hdf5=1.8.16`
   * `source activate uvcdat-2.6.1`
 
 ## Partial Installation
