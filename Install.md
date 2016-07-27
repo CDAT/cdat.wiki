@@ -3,7 +3,7 @@
  UV-CDAT is installed via Anaconda
 
 
-`conda create -n uvcdat -c uvcdat uvcdat`
+`conda create -n uvcdat -c uvcdat uvcdat hdf5=1.8.16`
 
 For more details see:
 
