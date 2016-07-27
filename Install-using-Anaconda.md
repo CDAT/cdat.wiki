@@ -22,16 +22,16 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.6.1 uvcdat -c uvcdat`
+  * `conda create -n uvcdat-2.6.1 uvcdat -c uvcdat hdf5=1.8.16`
   * `source activate uvcdat-2.6.1`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs -c uvcdat vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n cdms2 -c uvcdat cdms2` will install just the `cdms2` module
-  * `conda create -n cdat_lite -c uvcdat cdms2 cdutil` will get you both `cdms2` and `cdutil`.
+  * `conda create -n vcs -c uvcdat vcs hdf5=1.8.16` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n cdms2 -c uvcdat cdms2 hdf5=1.8.16` will install just the `cdms2` module
+  * `conda create -n cdat_lite -c uvcdat cdms2 cdutil hdf5=1.8.16` will get you both `cdms2` and `cdutil`.
 
 
 ## Conda environment
