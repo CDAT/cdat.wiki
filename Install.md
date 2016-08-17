@@ -4,6 +4,7 @@
 
 
 `conda create -n uvcdat -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3`
+`source activate uvcdat`
 
 For more details see:
 
