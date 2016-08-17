@@ -22,21 +22,21 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.6.1 -c uvcdat uvcdat hdf5=1.8.16`
+  * `conda create -n uvcdat-2.6.1 -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3`
   * `source activate uvcdat-2.6.1`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs -c uvcdat vcs hdf5=1.8.16` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n cdms2 -c uvcdat cdms2 hdf5=1.8.16` will install just the `cdms2` module
+  * `conda create -n vcs -c uvcdat vcs hdf5=1.8.16 pyqt=4.11.3` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n cdms2 -c uvcdat cdms2 hdf5=1.8.16 pyqt=4.11.3` will install just the `cdms2` module
   * `conda create -n cdat_lite -c uvcdat cdms2 cdutil hdf5=1.8.16 pyqt=4.11.3` will get you both `cdms2` and `cdutil`.
 
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat uvcdat`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3`
   * `source activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
