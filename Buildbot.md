@@ -83,9 +83,10 @@ Do: check
 ```
 
 Checks the branch for inconsistencies in coding conventions, whitespace errors,
-etc. The "LLNL Robot" (@llnlbot) automatically checks the branch and adds a
-comment status based on the check results. These checks will be repeated
-automatically whenever the HEAD branch is changed.
+etc. The "LLNL Robot" ([@llnlbot](https://github.com/llnlbot)) automatically
+checks the branch and adds a comment status based on the check results.
+These checks will be repeated automatically whenever the HEAD branch
+is changed.
 
 ```
 Do: test
