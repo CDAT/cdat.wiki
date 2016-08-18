@@ -5,7 +5,7 @@ layout: default
 
 # Welcome to UV-CDAT!
 
-After you've [installed](/installing.html), the next thing to do is try out some examples from the [gallery](http://uvcdat.llnl.gov/gallery.html)!
+After you've [installed](https://github.com/UV-CDAT/uvcdat/wiki/install), the next thing to do is try out some examples from the [gallery](http://uvcdat.llnl.gov/gallery.html)!
 
 To run the examples, you first have to use the unix `source` command to load the UV-CDAT environment.
 
