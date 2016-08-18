@@ -5,7 +5,7 @@ layout: default
 
 # Welcome to UV-CDAT!
 
-After you've [installed](/installing.html), the next thing to do is try out some examples from the [gallery](/gallery.html)!
+After you've [installed](/installing.html), the next thing to do is try out some examples from the [gallery](http://uvcdat.llnl.gov/gallery.html)!
 
 To run the examples, you first have to use the unix `source` command to load the UV-CDAT environment.
 
@@ -45,7 +45,7 @@ In [1]:
 To learn more about `ipython`, you can read [this tutorial](http://ipython.org/ipython-doc/2/interactive/tutorial.html).
 
 
-You can just type `import vcs, cdms2` to load the main two modules of UV-CDAT (to learn more about them, you can check out the [VCS Manual](/documentation/vcs/vcs.html) and the [CDMS Manual](/documentation/cdms/cdms.html)), then hit enter.
+You can just type `import vcs, cdms2` to load the main two modules of UV-CDAT (to learn more about them, you can check out the [VCS Manual](/documentation/vcs/vcs.html) and the [CDMS Manual](http://uvcdat.llnl.gov/documentation/cdms/cdms.html)), then hit enter.
 
 Here's a very simple example that walks you through the most basic steps:
 
@@ -78,4 +78,4 @@ vcs_canvas.png("clt.png")
 # And that's it!
 ~~~
 
-Hopefully that helps some! If you have any other questions, [let us know](/contact.html)!
+Hopefully that helps some! If you have any other questions, [let us know](http://uvcdat.llnl.gov/contact.html)!
