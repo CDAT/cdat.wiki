@@ -12,7 +12,7 @@ For more details see:
 
 * [[Install using Anaconda]] - Installation instructions for Anaconda users.
 
-* [[Obtain UV-CDAT nightly]] - Install UV-CDAT nighlties. 
+* [[Obtain UV-CDAT nightly]] - Install UV-CDAT nightlies. 
 
 For older releases installation instructions see:
 
