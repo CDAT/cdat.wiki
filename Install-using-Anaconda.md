@@ -55,3 +55,6 @@ uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ## Multi users environments
 
   * see [this page](Anaconda_Multi_Users)
+
+## Offline installation
+  * see [this page](Anaconda_Offline_Installation)
