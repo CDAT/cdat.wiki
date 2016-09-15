@@ -1,8 +1,7 @@
 # UV-CDAT "offline" installation:
 <aside class="warning">
 
-    Install a brand new Anaconda.
-    If you only want the packages needed for 
+    Install a brand new Anaconda if you only want the packages needed for 
     uvcdat and Anaconda on the "offline" machine 
 
 </aside>
