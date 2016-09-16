@@ -62,7 +62,7 @@
 
 ```bash
         sed -i 's/matplotlib 1.4.0/matplotlib/' $HOME/my_channel/linux-64/repodata.json
-        sed -i 's/libgfortran 3.0/libgfortran 3.0*/' $HOME/my_channel/linux-64/repodata.json
+        sed -i 's/"libgfortran 3.0"/"libgfortran 3.0*"/' $HOME/my_channel/linux-64/repodata.json
         bzip2  -f  my_channel/linux-64/repodata.json
 
         conda create -n uvcdat -c file://home/travis/my_channel uvcdat hdf5=1.8.16 pyqt=4.11.3 --offline 
