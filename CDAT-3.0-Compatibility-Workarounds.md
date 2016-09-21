@@ -7,7 +7,8 @@ If you find that you are having trouble with colors not displaying properly, thi
 
 To fix this issue, you can manually reset your default colors range:
 ```python
-if gm.colormap in ['AMIP',
+colormap = "rainbow"
+if colormap in ['AMIP',
              'NCAR',
              'bl_to_darkred',
              'bl_to_drkorang',
