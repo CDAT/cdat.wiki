@@ -4,7 +4,8 @@ With the upcoming release of CDAT 3.0, a number of changes are being made that m
 ### Default range compatibility issue
 Recently, we changed the default range for colors from 16-240 to 0-256.
 If you find that you are having trouble with colors not displaying properly, this may be the cause.
-To fix this issue
+
+To fix this issue, you can manually reset your default colors range:
 ```python
 if gm.colormap in ['AMIP',
              'NCAR',
@@ -46,3 +47,5 @@ if gm.colormap in ['AMIP',
              'white_to_yellow']:
          # Restore old behaviour of default colors for old colormaps
          vcs.utils.defaultColorsRange = range(16,240)
+```
+Note that if you want to use any of the new colormaps (veridis, inferno, magma, plasma), you should use the new defaults.
