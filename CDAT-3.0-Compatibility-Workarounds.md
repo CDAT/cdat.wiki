@@ -48,5 +48,8 @@ if colormap in ['AMIP',
              'white_to_yellow']:
          # Restore old behaviour of default colors for old colormaps
          vcs.utils.defaultColorsRange = range(16,240)
+...
+boxfill.colormap = colormap
+canvas.plot(variable, boxfill)
 ```
 Note that if you want to use any of the new colormaps (veridis, inferno, magma, plasma), you should use the new defaults.
