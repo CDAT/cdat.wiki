@@ -1,11 +1,13 @@
 With the upcoming release of CDAT 3.0, a number of changes are being made that may require changes in your code to achieve the same behavior as in 2.X and earlier. Documented here are the suggested workarounds to these problems, and the motivation for making the change.
 
 ## Colormap
-### Default range compatibility issue
-Recently, we changed the default range for colors from 16-240 to 0-256.
-If you find that you are having trouble with colors not displaying properly, this may be the cause.
 
-To fix this issue, you can manually reset your default colors range:
+### Default range compatibility issue
+
+Recently, we changed the default range for colors from 16-240 to 0-255. This was part of the changeover of the default colormap to [Viridis](http://bids.github.io/colormap/) (option D), and made possible by the color changes made in 2.4 (more on that [here](2.4-Features-Documentation)). Previously, the colors between 0-16 and 241-255 were reserved for "system" colors (black, white, etc.) so that templates and split colormaps could take advantage of them. Now we have color literals (as documented in the previous link), so we don't need to take up that space in the colormap any more. The upshot of this is that you get more room to work with in your colormaps; the downside is that any use of the old colormaps that relied on automatic color selection may run into some issues out-of-the-box. Any colors manually specified will remain exactly the same.
+
+If you find that you are having trouble with colors not displaying properly, this may be the cause. If your colorbar has odd colors at the beginning or end, you can use this to make the plots show up normally again.
+
 ```python
 colormap = "rainbow"
 if colormap in ['AMIP',
