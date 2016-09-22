@@ -54,4 +54,4 @@ if colormap in ['AMIP',
 boxfill.colormap = colormap
 canvas.plot(variable, boxfill)
 ```
-Note that if you want to use any of the new colormaps (veridis, inferno, magma, plasma), you should use the new defaults.
+Note that if you want to use any of the new colormaps (viridis, inferno, magma, plasma), you should use the new defaults.
