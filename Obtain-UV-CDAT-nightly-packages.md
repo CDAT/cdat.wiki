@@ -9,3 +9,14 @@ This command creates a version named nightly which is used in the next command t
 source activate nightly
 ```
 This commands sets up the environment for execution of python with the uvcdat packages.
+
+We also recommend installing jupyter into your environment, this can be done either at creation time:
+```
+conda create -n nightly -c uvcdat/label/nightly -c uvcdat uvcdat pyqt=4.11.3 hdf5=1.8.16 jupyter
+```
+
+or after the fact
+```
+source activate nightly
+conda install jupyter
+```
