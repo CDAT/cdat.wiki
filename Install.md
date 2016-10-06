@@ -4,7 +4,7 @@
 
 
 ```
-conda create -n uvcdat -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
+conda create -n uvcdat -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3 jpeg=8
 source activate uvcdat
 ```
 
