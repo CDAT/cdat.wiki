@@ -22,21 +22,21 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.x.y -c uvcdat -c conda-forge uvcdat`
+  * `conda create -n uvcdat-2.x.y -c conda-forge -c uvcdat uvcdat`
   * `source activate uvcdat-2..x.y`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs -c uvcdat -c conda-forge vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n cdms2 -c uvcdat -c conda-forge cdms2 ` will install just the `cdms2` module
-  * `conda create -n cdat_lite -c uvcdat -c conda-forge cdms2 cdutil ` will get you both `cdms2` and `cdutil`.
+  * `conda create -n vcs -c conda-forge -c uvcdat vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n cdms2 -c conda-forge -c uvcdat cdms2 ` will install just the `cdms2` module
+  * `conda create -n cdat_lite -c conda-forge -c uvcdat cdms2 cdutil ` will get you both `cdms2` and `cdutil`.
 
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat -c conda-forge uvcdat `
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c uvcdat uvcdat `
   * `source activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
@@ -48,7 +48,7 @@ The beauty of anaconda is that it let you create and add enviroments at
 will, you can create you own environment with whatever python package you
 fancy using the following command
 ```
-conda create -n [YOUR_ENV_NAME_HERE] -c uvcdat/label/nightly -c uvcdat -c conda-forge uvcdat  [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c uvcdat/label/nightly -c uvcdat uvcdat  [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
 
 ## Multi users environments
