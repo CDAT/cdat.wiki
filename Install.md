@@ -4,7 +4,7 @@
 
 
 ```
-conda create -n uvcdat -c uvcdat -c conda-forge uvcdat
+conda create -n uvcdat -c conda-forge -c uvcdat uvcdat
 source activate uvcdat
 ```
 
