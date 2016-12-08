@@ -23,11 +23,11 @@ wget --no-check -i urls.txt  #To get all the anaconda original tarballs from con
 
 ```bash
 
-conda create -n uvcdat -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
+conda create -n uvcdat -c conda-forge -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
 
 or for nightly build
 
-conda create -n uvcdat -c uvcdat/label/nightly -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
+conda create -n uvcdat -c conda-forge -c uvcdat/label/nightly -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
 source activate uvcdat
 ```
 
