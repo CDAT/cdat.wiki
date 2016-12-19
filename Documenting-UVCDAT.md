@@ -54,33 +54,26 @@ Putting _any text_ between two colons (i.e. ```:Words Words:```) indicates that 
 In vcs, this is commonly used to denote a code example:
 
 __docstring example:__
-```python
-    """
-    :Example:
-    
-        .. doctest:: canvas_boxfill
-        
-            >>> a=vcs.init()
-            >>> a.show('boxfill') # Show all the existing boxfill graphics methods
-            *******************Boxfill Names List**********************
-            ...
-            *******************End Boxfill Names List**********************
-            >>> box=a.getboxfill('quick') # Create instance of 'quick'
-    """
-```
+
+[[http://uvcdat.llnl.gov/images/wiki/_Example_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_Example_out.png]]
 
 #### Note ####
 The note directive is for any kind for side notes that you wish to make about the thing you are documenting.
 In VCS it is commonly used to note important tips on using the functions provided in the module:
 
 __docstring example:__
-```python
-    """
-    .. note::
-    
-        ffmpeg ALWAYS overwrites the output file
-    """
-```
+
+[[http://uvcdat.llnl.gov/images/wiki/_note_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_note_out.png]]
+
+
 For the note to display properly, there must be a blank line between the ```.. note::``` declaration and its contents,
 and its contents must be contained within an indented block, as pictured above.
 
@@ -89,13 +82,12 @@ Admonitions allow you to make a note-like directive with any text you want as th
 In VCS, this directive is used for a number of reasons. One of them is to indicate that a function has not been implemented:
 
 __docstring example:__
- ```python
-    """
-     .. admonition:: Audio configuration
-    
-        via the options arg you can add audio file to your movie (see ffmpeg help)
-    """
- ```
+
+[[http://uvcdat.llnl.gov/images/wiki/_admonition_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_admonition_out.png]]
  
 Admonitions require a block of indented text for the body, just like the note directive. The header text will be rendered
 as whatever text you have following the '::', i.e. ```.. admonition:: Hello``` will have __Hello__ as the header text.
@@ -105,13 +97,12 @@ To refer to a Python object/class/function inside of the package you are documen
 ```:py:(class|obj|func):`module.file.name` ``` wherever you wish to link to the relevant source.
 
 __docstring example:__
-```python
-    """
-    :py:class:`vcs.line.Tl`
-    """
-```
-This would create a link to the Tl class in VCS's line module.
 
+[[http://uvcdat.llnl.gov/images/wiki/_func_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_func_out.png]]
 
 If you use the [intersphinx](http://www.sphinx-doc.org/en/stable/ext/intersphinx.html) extenstion, you can link to the
 documentation of external modules (i.e. ```:py:class:`numpy.ma.MaskedArray` ``` would provide a link to NumPy's 
@@ -165,19 +156,12 @@ functions/classes, and those examples can be run through the doctest module to t
 #### doctest format ####
 
 __docstring example:__
-```python
-    """
-    .. doctest:: canvas_getdrawlogo
 
-        >>> a=vcs.init()
-        >>> a.getdrawlogo()
-        True
-        >>> a.drawlogooff()
-        >>> a.getdrawlogo()
-        False
-    """
-```
-This would create a highlighted block of python code in the html output.
+[[http://uvcdat.llnl.gov/images/wiki/_doctest_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_doctest_out.png]]
 
 As seen above, the doctest directive can be given a namespace on the first line (e.g. ```.. doctest:: doctest_name```). 
 This puts the doctest into the named group of tests, so that when Sphinx runs the tests, 
