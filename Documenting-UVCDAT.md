@@ -35,19 +35,15 @@ used frequently in VCS, and what their final (webpage) output looks like.
 These directives are used to document a function's parameters, returns, and their types:
 
 __docstring example:__
-```python
-"""   
-    :param projection: Specify a geographic projection used to convert x/y
-        from spherical coordinates into 2D coordinates.
-    :type projection: :py:class:`str` or :py:class:`vcs.projection.Proj`
-    
-    :returns: A VCS line object
-    :rtype: vcs.line.Tl
-"""
-```
+
+[[http://uvcdat.llnl.gov/images/wiki/_param_.png]]
+
+__html output:__
+
+[[http://uvcdat.llnl.gov/images/wiki/_param_out.png]]
 
 If you include a reference to a class or type particular to your package in the return type or parameter type directives,
-when the output is built there should be a link to that documentation in the output.
+when the output is built there should be a link to that documentation in the output (as with ```vcs.line.Tl``` above).
 
 #### Example ####
 Putting _any text_ between two colons (i.e. ```:Words Words:```) indicates that the text should be output in bold, with a colon.
