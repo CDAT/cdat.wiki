@@ -1,6 +1,6 @@
 For VCS *Users*
 ---------------
-## NOTE: current version of VCS documentation is in "beta" stage! ## 
+## NOTE: current version of VCS documentation is in "beta" stage!
 This means that there are possibly code examples that don't work, and functions that are documented which are either deprecated or currently not implemented.
 
 
@@ -22,7 +22,7 @@ to be in a "beta" state. This is because we are in the process of fully updating
 
 To start, clone the master branch into a location of your choosing:
      
-    $ git clone git@github.com:UV-CDAT/vcs.git $PATH_TO_DIR
+    $ git clone https://github.com:UV-CDAT/vcs.git $PATH_TO_DIR
 
 Then navigate to the docs folder, and use the Makefile there to build the documentation webpage:
 
@@ -42,7 +42,7 @@ This documentation is currently under development. There are many more examples,
 
 To start, clone [this repo](https://github.com/embrown/vcs) into a location of your choosing:
      
-    $ git clone git@github.com:embrown/vcs.git $PATH_TO_DIR
+    $ git clone https://github.com/embrown/vcs.git $PATH_TO_DIR
 
 Then, checkout the branch that has the most recent documentation updates:
 
