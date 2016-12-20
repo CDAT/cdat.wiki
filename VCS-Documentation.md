@@ -1,5 +1,8 @@
 For VCS *Users*
 ---------------
+## NOTE: current version of VCS documentation is in "beta" stage! ## 
+This means that there are possibly code examples that don't work, and functions that are documented which are either deprecated or currently not implemented.
+
 
 ## System setup ##
 If you don't have conda, [get conda](https://docs.continuum.io/anaconda/install).
