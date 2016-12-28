@@ -72,10 +72,13 @@ I'll assume that you already have your conda environment set up, and that you kn
 If not, read [this](#system-setup).
 
 ## What to document? ##
-VCS's documentation is in RST format so we can use Sphinx and host our docs on [readthedocs]. If you add a new feature
-(class, function, etc.) please add an RST-formatted docstring describing its parameters and what it does, along with an
-example section with a doctest. If you need more information on how to do any of these, please refer to the
-[Documenting UVCDAT] wiki, and/or the official [Sphinx documentation].
+VCS's documentation is in RST format so we can use Sphinx and host our docs on [readthedocs]. 
+
+If you add a new feature (class, function, etc.) please add an RST-formatted docstring describing its parameters and what it does, along with an example section with a doctest. 
+
+Likewise, if you change an existing feature so much that the API changes (parameters change data type, return value changes, etc.), please update the docstring(s) of the affected function(s)/class(es). 
+
+If you need more information on how to do any of these, please refer to the [Documenting UVCDAT] wiki, and/or the official [Sphinx documentation].
 
 ## Using doctests ##
 For information on writing doctests and doctest formatting, refer to Documenting UVCDAT's [doctests] section. In VCS,
