@@ -69,7 +69,7 @@ For VCS *Developers*
 ## NOTE: The following section discusses changes not yet merged into VCS master as of 12/28/2016. It is intended as a guide for future VCS developers, after those changes have been merged. Please remove this notification once the changes have been merged.
 
 I'll assume that you already have your conda environment set up, and that you know the general process for installing your local changes.
-If not, read
+If not, read [this](#system-setup).
 
 ## What to document? ##
 VCS's documentation is in RST format so we can use Sphinx and host our docs on [readthedocs]. If you add a new feature
