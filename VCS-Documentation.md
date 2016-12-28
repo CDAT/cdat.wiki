@@ -83,7 +83,7 @@ since we can't reliably use Sphinx to run doctests, we wrote [doctest_vcs] to al
 
 To run [doctest_vcs] on all modules, you can simply navigate to [docs/doctest_info/scripts] and type:
 
-    ```$ ./run_all_doctests.sh```
+    $ ./run_all_doctests.sh
 
 __NOTE: Check to make sure the file has executable permissions on your system if this does not work.__
 
@@ -93,14 +93,14 @@ The list of functions/classes missing doctests acts as a pretty good measuring s
 
 To run doctests on an individual module, navigate to [docs/doctest_info/scripts] and type:
     
-    ```$ python doctest_vcs $MODULE_NAME```
+    $ python doctest_vcs $MODULE_NAME
 
 This will output the most basic form of doctest feedback to the terminal.
 
 To run doctests and generate reporting as is done in [run_all_doctests]:
 
-    ```$ python doctest_vcs -v -r $MODULE_NAME > ../reports/$MODULE_NAME.report```
-    ```$ python doctest_vcs -v --LO $MODULE_NAME```
+    $ python doctest_vcs -v -r $MODULE_NAME > ../reports/$MODULE_NAME.report
+    $ python doctest_vcs -v --LO $MODULE_NAME```
 
 This is done in two steps because the doctest module creates its own version of python stdout internally, so it is hard
 to change where the output is going.
@@ -110,18 +110,17 @@ There is a README.md that has a link to each module's markdown-formatted log.
 You can also just open up the [markdown] file in a text editor, if you don't want to push to the repo yet.
 
 #### doctest_vcs.py options ####
--v, --verbose : Acts as a verbose flag when running a module through [doctest.testmod]. This gives more detailed output
-    that includes every doctest that is run, any errors encountered, and a report of missing doctests at the end.
+```-v, --verbose : Acts as a verbose flag when running a module through [doctest.testmod]. This gives more detailed output that includes every doctest that is run, any errors encountered, and a report of missing doctests at the end.```
 
--r, --report : Flag to report a summary when the tests finish.
+```-r, --report : Flag to report a summary when the tests finish.```
 
--p, --package : Use this to provide a package name. The default is vcs.
+```-p, --package : Use this to provide a package name. The default is vcs.```
 
--a, --all : If set, doctest will report all failures for an individual test. Otherwise, doctest will only report the first failure.
+```-a, --all : If set, doctest will report all failures for an individual test. Otherwise, doctest will only report the first failure.```
 
--l, --log : Log the doctest errors and missing doctests in a .md file. 
+```-l, --log : Log the doctest errors and missing doctests in a .md file. ```
 
---LO : ONLY run the logging function. Assumes that a .report exists for the module name provided.
+```--LO : ONLY run the logging function. Assumes that a .report exists for the module name provided.```
 
 <!--
      DEV NOTE
