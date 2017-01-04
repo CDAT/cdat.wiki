@@ -108,7 +108,7 @@ To run doctests and generate reporting as is done in [run_all_doctests]:
 This is done in two steps because the doctest module creates its own version of python stdout internally, so it is hard
 to change where the output is going.
 
-The easiest way to view the doctest results is in [/docs/doctest_info] after you push the changed reports to the repo.
+The easiest way to view the doctest results is in [docs/doctest_info] after you push the changed reports to the repo.
 There is a README.md that has a link to each module's markdown-formatted log. 
 You can also just open up the [markdown] file in a text editor, if you don't want to push to the repo yet.
 
