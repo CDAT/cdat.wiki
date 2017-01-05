@@ -76,6 +76,7 @@ If TeX installed correctly, sphinx should start building the pdf for you.
 
 It's going to scream at you about a bunch of formatting errors. Ignore those, and when it gets to the line: 
 
+```
    ! LaTeX Error: Too deeply nested.
 
    See the LaTeX manual or LaTeX Companion for explanation.
@@ -84,7 +85,8 @@ It's going to scream at you about a bunch of formatting errors. Ignore those, an
                                                   
    l.5784 \item {} \begin{description}
                                    
-   ? 
+   ?
+``` 
 Type ```R``` at the console and hit ```Enter```
 
 Because LaTeX is insane, repeat that process one more time. If you don't the PDF output tends to be screwy (missing chapters, broken links, and other badness).
@@ -156,6 +158,21 @@ You can also just open up the [markdown] file in a text editor, if you don't wan
    report output for missing doctests.
 
 ```--ifile``` : Same as ignore, but parses a file containing newline-delimited regular expressions
+
+#### Other useful things ####
+If you're maintaining/updating VCS's documentation on a regular basis, there are some things that I have in 
+```~/.bash_aliases``` that may be of use to you:
+
+```alias vcsdocs='cd $PATH_TO_YOUR_VCS/docs/'``` : just gets you there quicker
+
+```alias vcs='cd $PATH_TO_YOUR_VCS'``` : same
+
+```alias reinstall='vcs;python setup.py clean; rm -rf build; python setup.py install --old-and-unmanageable'```:
+    use this with your conda environment activated to update your virtual environment with the latest changes you have made to the documentation
+
+```alias rehtml='vcsdocs; rm -rf _build/html _build/doctrees; make html; open _build/html/index.html;'``` : build and view the documentation webpage
+
+```alias repdf='vcsdocs; rm -rf _build/latex _build/doctrees; make latexpdf; make latexpdf; open _build/latex/vcs.pdf;'``` : [build and view the documentation pdf](#building-the-pdf-manual) (complete with the extra call to make latexpdf because LaTeX makes no sense)
 
 <!--
      DEV NOTE
