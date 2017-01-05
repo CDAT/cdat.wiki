@@ -64,9 +64,36 @@ After it is done building:
 
     $ open _build/html/index.html
 
+## Building the PDF manual ##
+Setup remains the same as above, but you also have to [install TeX] on your machine so that sphinx can use it to build
+the PDF. 
+
+After that's done, in the docs directory, type:
+
+    $ make latexpdf
+
+If TeX installed correctly, sphinx should start building the pdf for you. 
+
+It's going to scream at you about a bunch of formatting errors. Ignore those, and when it gets to the line: 
+
+   ! LaTeX Error: Too deeply nested.
+
+   See the LaTeX manual or LaTeX Companion for explanation.
+   Type  H <return>  for immediate help.
+   ...                                              
+                                                  
+   l.5784 \item {} \begin{description}
+                                   
+   ? 
+Type ```R``` at the console and hit ```Enter```
+
+Because LaTeX is insane, repeat that process one more time. If you don't the PDF output tends to be screwy (missing chapters, broken links, and other badness).
+
+Viola! You have a PDF.
+
 For VCS *Developers*
 --------------------
-## NOTE: The following section discusses changes not yet merged into VCS master as of 12/28/2016. It is intended as a guide for future VCS developers, after those changes have been merged. Please remove this notification once the changes have been merged.
+## NOTE: The following section discusses changes not yet merged into VCS master as of 1/5/2017. It is intended as a guide for future VCS developers, after those changes have been merged. Please remove this notification once the changes have been merged.
 
 I'll assume that you already have your conda environment set up, and that you know the general process for installing your local changes.
 If not, read [this](#system-setup).
@@ -113,22 +140,22 @@ There is a README.md that has a link to each module's markdown-formatted log.
 You can also just open up the [markdown] file in a text editor, if you don't want to push to the repo yet.
 
 #### doctest_vcs.py options ####
-```-v, --verbose : Acts as a verbose flag when running a module through [doctest.testmod]. This gives more detailed output that includes every doctest that is run, any errors encountered, and a report of missing doctests at the end.```
+```-v, --verbose``` : Acts as a verbose flag when running a module through [doctest.testmod]. This gives more detailed output that includes every doctest that is run, any errors encountered, and a report of missing doctests at the end.
 
-```-r, --report : Flag to report a summary when the tests finish.```
+```-r, --report``` : Flag to report a summary when the tests finish.
 
-```-p, --package : Use this to provide a package name. The default is vcs.```
+```-p, --package``` : Use this to provide a package name. The default is vcs.
 
-```-a, --all : If set, doctest will report all failures for an individual test. Otherwise, doctest will only report the first failure.```
+```-a, --all``` : If set, doctest will report all failures for an individual test. Otherwise, doctest will only report the first failure.
 
 ```-l, --log : Log the doctest errors and missing doctests in a .md file. ```
 
-```--LO : ONLY run the logging function. Assumes that a .report exists for the module name provided.```
+```--LO``` : ONLY run the logging function. Assumes that a .report exists for the module name provided.
 
-```-i, --ignore : Takes a list of regular expressions that will be used to ignore certain function signatures when parsing
-   report output for missing doctests.```
+```-i, --ignore``` : Takes a list of regular expressions that will be used to ignore certain function signatures when parsing
+   report output for missing doctests.
 
-```--ifile : Same as ignore, but parses a file containing newline-delimited regular expressions```
+```--ifile``` : Same as ignore, but parses a file containing newline-delimited regular expressions
 
 <!--
      DEV NOTE
@@ -151,3 +178,4 @@ You can also just open up the [markdown] file in a text editor, if you don't wan
 [doctest.testmod]: https://docs.python.org/2.7/library/doctest.html#doctest.testmod
 [readthedocs]: https://readthedocs.org/
 [Sphinx documentation]: http://www.sphinx-doc.org/en/1.5.1/
+[install TeX]: https://www.tug.org/begin.html#install
