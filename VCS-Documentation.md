@@ -124,8 +124,10 @@ You can also just open up the [markdown] file in a text editor, if you don't wan
 ```-l, --log : Log the doctest errors and missing doctests in a .md file. ```
 
 ```--LO : ONLY run the logging function. Assumes that a .report exists for the module name provided.```
+
 ```-i, --ignore : Takes a list of regular expressions that will be used to ignore certain function signatures when parsing
    report output for missing doctests.```
+
 ```--ifile : Same as ignore, but parses a file containing newline-delimited regular expressions```
 
 <!--
