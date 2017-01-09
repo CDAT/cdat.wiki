@@ -159,7 +159,22 @@ You can also just open up the [markdown] file in a text editor, if you don't wan
 
 ```--ifile``` : Same as ignore, but parses a file containing newline-delimited regular expressions
 
-#### Other useful things ####
+## Troubleshooting ##
+Sometimes the build process fails for one reason or another, or changes that have been made to the documentation don't get
+reflected in the output. When this happens, here are a few steps to take before assuming the world is on fire and nothing makes sense:
+
+* Make sure you're using the right virtual environment.
+
+* Make sure your virtual environment has sphinx and sphinx_rtd_theme installed (```conda list``` with your virtual environment active)
+
+* Install VCS in your virtual environment. Every time you make changes to your local version of VCS, you have to:
+```$ cd $PATH_TO_VCS; python setup.py install --old-and-unmanageable```
+within your virtual environment to apply the changes.
+
+* Try removing the _build directory and running sphinx again. When sphinx builds output for the first time, it creates _build/doctrees, which tells it how to construct the output. If this directory exists when you run ```make html``` or ```make latexpdf```, sphinx will use it to construct the output, even if something in VCS has changed. Removing _build/ before you run ```make``` will ensure that sphinx builds the doctree for the most up-to-date version in your environment.
+
+
+## Other useful things ##
 If you're maintaining/updating VCS's documentation on a regular basis, there are some things that I have in 
 ```~/.bash_aliases``` that may be of use to you:
 
