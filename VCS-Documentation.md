@@ -110,6 +110,8 @@ Likewise, if you change an existing feature so much that the API changes (parame
 If you need more information on how to do any of these, please refer to the [Documenting UVCDAT] wiki, and/or the official [Sphinx documentation].
 
 ## Using doctests ##
+### Note: This section contains out-dated information. VCS will soon switch to running doctests as part of its tests suite
+### doctest_vcs.py is no longer being used in vcs.
 For information on writing doctests and doctest formatting, refer to Documenting UVCDAT's [doctests] section. In VCS,
 since we can't reliably use Sphinx to run doctests, we wrote [doctest_vcs] to allow us to do so.
 
@@ -198,11 +200,11 @@ If you're maintaining/updating VCS's documentation on a regular basis, there are
 
 <!-- vcs fork refs -->
 [doctest_vcs]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/scripts/doctest_vcs.py
-[docs/doctest_info]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/
-[docs/doctest_info/scripts]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/scripts/
-[docs/doctest_info/reports]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/reports/
-[markdown]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/markdown/
-[run_all_doctests]: https://github.com/embrown/vcs/blob/more_more_documentation/docs/doctest_info/scripts/run_all_doctests.sh
+[docs/doctest_info]: https://github.com/embrown/vcs/tree/8bbbeef679f94072c6a712f33c6a49b65c5e6fa9/docs/doctest_info
+[docs/doctest_info/scripts]: https://github.com/embrown/vcs/tree/8bbbeef679f94072c6a712f33c6a49b65c5e6fa9/docs/doctest_info/scripts
+[docs/doctest_info/reports]: https://github.com/embrown/vcs/tree/8bbbeef679f94072c6a712f33c6a49b65c5e6fa9/docs/doctest_info/reports
+[markdown]: https://github.com/embrown/vcs/tree/8bbbeef679f94072c6a712f33c6a49b65c5e6fa9/docs/doctest_info/markdown
+[run_all_doctests]: https://github.com/embrown/vcs/tree/8bbbeef679f94072c6a712f33c6a49b65c5e6fa9/docs/doctest_info/scripts/run_all_doctests.sh
 
 <!-- other refs -->
 [Documenting UVCDAT]: https://github.com/UV-CDAT/uvcdat/wiki/Documenting-UVCDAT
