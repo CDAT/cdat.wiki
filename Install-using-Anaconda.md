@@ -50,6 +50,14 @@ fancy using the following command
 ```
 conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c uvcdat/label/nightly -c uvcdat uvcdat  [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
+## Adding additional packages after the fact
+
+Let's say you would like to add `jupyter` package *after* you installed uvcdat
+Simply run (while in your environment)
+```
+source activate [YOUR_ENV_NAME_HERE]
+conda install -c conda-forge jupyter
+```
 
 ## Multi users environments
 
