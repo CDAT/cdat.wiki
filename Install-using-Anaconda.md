@@ -22,14 +22,14 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.x.y -c conda-forge -c uvcdat uvcdat`
+  * `conda create -n uvcdat-2.x.y -c uvcdat/label/2.8 -c conda-forge -c uvcdat uvcdat`
   * `source activate uvcdat-2..x.y`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs -c conda-forge -c uvcdat vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n vcs -c uvcdat/label/2.8 -c conda-forge -c uvcdat vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
   * `conda create -n cdms2 -c conda-forge -c uvcdat cdms2 ` will install just the `cdms2` module
   * `conda create -n cdat_lite -c conda-forge -c uvcdat cdms2 cdutil ` will get you both `cdms2` and `cdutil`.
 
