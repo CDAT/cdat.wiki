@@ -22,21 +22,21 @@ Support for Windows is not available yet.
 
 ## Installing
 
-  * `conda create -n uvcdat-2.x.y -c uvcdat/label/2.8 -c conda-forge -c uvcdat uvcdat`
+  * `conda create -n uvcdat-2.x.y uvcdat -c uvcdat -c conda-forge -c uvcdat`
   * `source activate uvcdat-2..x.y`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs -c uvcdat/label/2.8 -c conda-forge -c uvcdat vcs` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n cdms2 -c conda-forge -c uvcdat cdms2 ` will install just the `cdms2` module
-  * `conda create -n cdat_lite -c conda-forge -c uvcdat cdms2 cdutil ` will get you both `cdms2` and `cdutil`.
+  * `conda create -n vcs vcs -c uvcdat -c conda-forge -c uvcdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n cdms2 cdms2 -c conda-forge -c uvcdat` will install just the `cdms2` module
+  * `conda create -n cdat_lite cdms2 cdutil -c conda-forge -c uvcdat` will get you both `cdms2` and `cdutil`.
 
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c uvcdat uvcdat `
+  * `conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c conda-forge -c uvcdat `
   * `source activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
@@ -48,7 +48,7 @@ The beauty of anaconda is that it let you create and add enviroments at
 will, you can create you own environment with whatever python package you
 fancy using the following command
 ```
-conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c uvcdat/label/nightly -c uvcdat uvcdat  [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c conda-forge -c uvcdat/label/nightly -c uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
 ## Adding additional packages after the fact
 
@@ -56,7 +56,7 @@ Let's say you would like to add `jupyter` package *after* you installed uvcdat
 Simply run (while in your environment)
 ```
 source activate [YOUR_ENV_NAME_HERE]
-conda install -c conda-forge jupyter
+conda install jupyter -c conda-forge
 ```
 
 ## Multi users environments
