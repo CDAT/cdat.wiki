@@ -23,11 +23,11 @@ wget --no-check -i urls.txt  #To get all the anaconda original tarballs from con
 
 ```bash
 
-conda create -n uvcdat -c conda-forge -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
+conda create -n uvcdat uvcdat -c conda-forge -c uvcdat
 
 or for nightly build
 
-conda create -n uvcdat -c conda-forge -c uvcdat/label/nightly -c uvcdat uvcdat hdf5=1.8.16 pyqt=4.11.3
+conda create -n uvcdat uvcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat
 source activate uvcdat
 ```
 
@@ -65,7 +65,7 @@ sed -i 's/matplotlib 1.4.0/matplotlib/' $HOME/my_channel/linux-64/repodata.json
 sed -i 's/"libgfortran 3.0"/"libgfortran 3.0*"/' $HOME/my_channel/linux-64/repodata.json
 bzip2  -f  my_channel/linux-64/repodata.json
 
-conda create -n uvcdat -c file://home/travis/my_channel uvcdat hdf5=1.8.16 pyqt=4.11.3 --offline 
+conda create -n uvcdat uvcdat -c file://home/travis/my_channel --offline 
 
 source activate uvcdat
 ```
