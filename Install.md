@@ -8,7 +8,7 @@ Hence please make sure your version of conda is not one of the above-metioned
 To be safe run:
 
 ```
-conda install -n root "conda<4.3.14"
+conda install -n root "conda<4.3.13"
 ```
 
 ```
