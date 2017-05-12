@@ -2,6 +2,14 @@
 
  UV-CDAT is installed via Anaconda
 
+Due to a bug in conda, the following version of conda will not install properly
+`4.3.13` `4.3.14` `4.3.15` `4.3.16` .`4.3.17`
+Hence please make sure your version of conda is not one of the above-metioned
+To be safe run:
+
+```
+conda install -n root "conda<4.3.14"
+```
 
 ```
 conda create -n uvcdat uvcdat -c uvcdat -c conda-forge -c uvcdat
