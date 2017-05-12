@@ -34,15 +34,15 @@ conda install -n root "conda<4.3.13"
 
 ### Actual instal
 
-  * `conda create -n uvcdat-2.x.y uvcdat -c uvcdat -c conda-forge -c uvcdat`
+  * `conda create -n uvcdat-2.x.y uvcdat -c conda-forge -c uvcdat`
   * `source activate uvcdat-2..x.y`
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n vcs vcs -c uvcdat -c conda-forge -c uvcdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n cdms2 cdms2 -c conda-forge -c uvcdat` will install just the `cdms2` module
+  * `conda create -n myvcs vcs -c conda-forge -c uvcdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n mycdms2 cdms2 -c conda-forge -c uvcdat` will install just the `cdms2` module
   * `conda create -n cdat_lite cdms2 cdutil -c conda-forge -c uvcdat` will get you both `cdms2` and `cdutil`.
 
 
@@ -60,7 +60,7 @@ The beauty of anaconda is that it let you create and add enviroments at
 will, you can create you own environment with whatever python package you
 fancy using the following command
 ```
-conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c conda-forge -c uvcdat/label/nightly -c uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
 ## Adding additional packages after the fact
 
