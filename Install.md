@@ -12,7 +12,7 @@ conda install -n root "conda<4.3.13"
 ```
 
 ```
-conda create -n uvcdat uvcdat -c uvcdat -c conda-forge -c uvcdat
+conda create -n uvcdat uvcdat -c conda-forge -c uvcdat
 source activate uvcdat
 ```
 
