@@ -7,6 +7,12 @@ It is possible to use Linux applications under Windows 10, you need
 
 Then you simply use the "bash" command and start your regular conda environment
 
+## Step 0: Why would I use WSL rather than Linux in a VM?
+
+WSL requires fewer resources (CPU, memory, and storage) than a full virtualized machine. WSL also allows you to run Linux command-line tools and apps alongside your Windows command-line, desktop and store apps, and to access your Windows files from within Linux. This enables you to use Windows apps and Linux command-line tools on the same set of files if you wish. 
+
+[source](https://msdn.microsoft.com/en-us/commandline/wsl/faq)
+
 ## Step 1: Correct Windows
 
 Make sure you have Windows 10 and that is is up to date.
