@@ -21,7 +21,16 @@ The *Windows Subsystem for Linux* does not support X11 so we will need to instal
 
 Follow instructions for ***Step one*** [here](https://www.howtogeek.com/261575/how-to-run-graphical-linux-desktop-applications-from-windows-10s-bash-shell/)
 
-## Step 3: Update your *bash/ubuntu* 
+## Step 3b: make sure you export your DISPLAY environment variable
+
+every time you start bash!
+
+```
+export DISPLAY=:0.0
+```
+
+
+## Step 4: Update your *bash/ubuntu* 
 
 Start the bash command line and type:
 
@@ -37,7 +46,7 @@ I did install but I don't think it is necessary:
 sudo apt-get install vim-gtk x11-apps
 ```
 
-## Step 4: Install Anaconda
+## Step 5: Install Anaconda
 
 You need to download and install the Linux conda
 
@@ -48,7 +57,7 @@ wget https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh -O mi
 bash miniconda.sh -b -p $HOME/miniconda2
 ```
 
-## Step 5: Install CDAT
+## Step 6: Install CDAT
 
 Follow Instructions [here](https://github.com/UV-CDAT/uvcdat/wiki/Install-using-Anaconda/)
 
