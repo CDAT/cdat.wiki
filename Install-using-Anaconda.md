@@ -9,7 +9,7 @@ Support for Windows is not available yet.
 
 ## **All** Platforms System Requirements
 
-  * [Anaconda](https://www.continuum.io/)
+  * [Anaconda](https://www.continuum.io/) or Miniconda
   * Make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
