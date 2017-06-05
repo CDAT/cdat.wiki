@@ -3,8 +3,9 @@
 Starting with 2.4.1 we offer an installation for anaconda users under linux-64 or osx-64.
 Support for Windows is not available yet.
 
-## MAC Specific Requirements
-  * No Mac specific requirement since 2.6.1
+## Windows Specific Requirements
+  * Windows is supported via the **Windows Subsystem for Linux** which comes with Windows 10. 
+  * You will need to set things up as instructed [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows) and then follow the regular instructions for Linux
 
 ## **All** Platforms System Requirements
 
