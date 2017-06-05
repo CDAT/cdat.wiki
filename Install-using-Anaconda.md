@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install using Anaconda**
 
 Starting with 2.4.1 we offer an installation for anaconda users under linux-64 or osx-64.
-Support for Windows is not available yet.
+Support for Windows is currently experimental.
 
 ## Windows Specific Requirements
   * Windows is supported via the **Windows Subsystem for Linux** which comes with Windows 10. 
@@ -33,7 +33,7 @@ To be safe run:
 conda install -n root "conda<4.3.13"
 ```
 
-### Actual instal
+### Actual install
 
   * `conda create -n uvcdat-2.x.y uvcdat -c conda-forge -c uvcdat`
   * `source activate uvcdat-2..x.y`
