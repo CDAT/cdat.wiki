@@ -1,15 +1,42 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Install**
 
- UV-CDAT is installed via Anaconda
+# UV-CDAT is installed via Anaconda
+
+**For windows 10 and up see [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows)**
+
+## Installing from environment file
+
+The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
+
+* [2.6](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.6.yml) **Linux**
+* [2.8](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.8.yml) **Linux and OSX**
+* [2.8-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.6.yml) **Linux**
+* [2.10](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10.yml) **Linux and OSX**
+* [2.10-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10-nox.yml) **Linux and OSX**
+
+Once downlowded simply run:
+
+```
+conda env create -f 2.10.yml
+```
+
+## Installing from conda channels
+
+Alternatively you can regular conda commands to generate the environment
+
+### Bug in conda
 
 Due to a bug in conda, the following version of conda will not install properly
-`4.3.13` `4.3.14` `4.3.15` `4.3.16` .`4.3.17`
-Hence please make sure your version of conda is not one of the above-metioned
+`4.3.13` through `4.3.21` (latest at the time this is written)
+Hence please make sure your version of conda is not one of the above-mentioned.
+
 To be safe run:
 
 ```
 conda install -n root "conda<4.3.13"
 ```
+
+### Creating the environment
 
 ```
 conda create -n myuvcdat uvcdat -c conda-forge -c uvcdat
