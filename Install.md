@@ -26,7 +26,7 @@ Alternatively you can regular conda commands to generate the environment
 
 ### Bug in conda
 
-Due to a bug in conda, the following version of conda will not install properly
+Due to a bug in conda, the following versions of conda will not install properly
 `4.3.13` through `4.3.21` (latest at the time this is written)
 
 Hence please make sure your version of conda is not one of the above-mentioned.
