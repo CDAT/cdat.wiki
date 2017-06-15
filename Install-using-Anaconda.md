@@ -22,11 +22,32 @@ Support for Windows is currently experimental.
       * `binstar config --set verify_ssl False` # it's not a typo ssl and verify are reversed
 
 ## Installing
+## Installing from environment file
+
+The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
+
+* [2.6](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.6.yml) **Linux**
+* [2.8](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.8.yml) **Linux and OSX**
+* [2.8-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.6.yml) **Linux**
+* [2.10](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10.yml) **Linux and OSX**
+* [2.10-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10-nox.yml) **Linux and OSX**
+
+Once downlowded simply run:
+
+```
+conda env create -f 2.10.yml
+```
+
+## Installing from conda channels
+
+Alternatively you can regular conda commands to generate the environment
 
 ### Conda issue
 Due to a bug in conda, the following version of conda will not install properly
-`4.3.13` `4.3.14` `4.3.15` `4.3.16` .`4.3.17`
-Hence please make sure your version of conda is not one of the above-metioned
+`4.3.13` through `4.3.21` (latest at the time this is written)
+
+Hence please make sure your version of conda is not one of the above-mentioned
+
 To be safe run:
 
 ```
