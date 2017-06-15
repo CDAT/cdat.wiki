@@ -10,7 +10,7 @@ conda install -n root "conda<4.3.13"
 ```
 
 ```
-conda create -n nightly -c uvcdat/label/nightly -c conda-forge -c uvcdat uvcdat
+conda create -n nightly uvcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat
 ```
 This command creates a version named nightly which is used in the next command to activate it. It takes some of the packages from the nightly indicated in  ```-c uvcdat/label/nightly``` and some of them from the most recent release of uvcdat indicated in ```-c uvcdat uvcdat```
 
@@ -18,14 +18,3 @@ This command creates a version named nightly which is used in the next command t
 source activate nightly
 ```
 This commands sets up the environment for execution of python with the uvcdat packages.
-
-We also recommend installing jupyter into your environment, this can be done either at creation time:
-```
-conda create -n nightly -c uvcdat/label/nightly -c conda-forge -c uvcdat uvcdat jupyter
-```
-
-or after the fact
-```
-source activate nightly
-conda install jupyter
-```
