@@ -45,12 +45,12 @@ Download the appropriate VirtualGL binary package(s) for your system from the
 [Files area](http://sourceforge.net/projects/virtualgl/files) of the VirtualGL
 SourceForge project page.
 
-For Debian systems
+- For Debian systems
 ```sh
 wget https://sourceforge.net/projects/virtualgl/files/2.5.2/virtualgl_2.5.2_amd64.deb/download -O virtualgl_2.5.2_amd64.deb
 ```
 
-For RPM based systems
+- For RPM based systems
 ```sh
 wget https://sourceforge.net/projects/virtualgl/files/2.5.2/VirtualGL-debuginfo-2.5.2.x86_64.rpm/download -O VirtualGL-debuginfo-2.5.2.x86_64.rpm
 ```
@@ -176,6 +176,15 @@ pages](http://www.turbovnc.org/Documentation/Documentation).
   area](http://sourceforge.net/projects/turbovnc/files/) of the TurboVNC
 SourceForge project page.
 
+  + For Debian systems
+  ```sh
+  wget https://sourceforge.net/projects/turbovnc/files/2.1.1/turbovnc_2.1.1_amd64.deb/download -O turbovnc_2.1.1_amd64.deb
+  ```
+  + For RPM based systems
+  ```sh
+  wget https://sourceforge.net/projects/turbovnc/files/2.1.1/turbovnc-2.1.1.x86_64.rpm/download -O turbovnc-2.1.1.x86_64.rpm
+  ```
+
 - Install TurboVNC
   - For Debian systems
 
@@ -183,7 +192,7 @@ SourceForge project page.
   dpkg -i turbovnc*.deb
   ```
 
-  - For RPM systems
+  - For RPM based systems
 
   ```sh
   rpm -U turbovnc*.rpm
