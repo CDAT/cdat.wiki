@@ -37,6 +37,7 @@ documentation
 pages](https://cdn.rawgit.com/VirtualGL/virtualgl/2.5.2/doc/index.html).
 
 **NOTE 1** The following steps need root access to the remote server.
+
 **NOTE 2** It is recommended to install 64 bit binaries.
 
 #### Download VirtualGL
@@ -60,13 +61,13 @@ Install the package using the system package manager as root.
 
 For Debian systems
 ```sh
-dpkg -i virtualgl*.deb
+sudo dpkg -i virtualgl*.deb
 ```
 
 For RM based systems
 ```sh
-rpm -e VirtualGL --allmatches
-yum install VirtualGL*.rpm
+sudo rpm -e VirtualGL --allmatches
+sudo yum install VirtualGL*.rpm
 ```
 
 VirtualGL requires access to a GPU on the remote server so that it can create
