@@ -43,13 +43,7 @@ Start the bash command line and type:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install gcc libglu1-mesa mesa-utils
-```
-
-I did install but I don't think it is necessary:
-
-```bash
-sudo apt-get install vim-gtk x11-apps
+sudo apt-get install gcc libglu1-mesa mesa-utils libsm6 x11-apps
 ```
 
 ## Step 5: Install Anaconda
