@@ -4,7 +4,7 @@
 
 **For windows 10 and up see [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows)**
 
-## Installing from environment file
+## Installing from an environment file
 
 The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
 
@@ -14,7 +14,7 @@ The easiest way to install an official stable release of uvcdat is to download t
 * [2.10](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10.yml) **Linux and OSX**
 * [2.10-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.10-nox.yml) **Linux and OSX**
 
-Once downlowded simply run:
+Once downloaded simply run:
 
 ```
 conda env create -f 2.10.yml
@@ -22,14 +22,14 @@ conda env create -f 2.10.yml
 
 ## Installing from conda channels
 
-Alternatively you can regular conda commands to generate the environment
+Alternatively, you can use regular conda commands to generate the environment
 
 ### Bug in conda
 
 Due to a bug in conda, the following versions of conda will not install properly
 `4.3.13` through `4.3.21` (latest at the time this is written)
 
-Hence please make sure your version of conda is not one of the above-mentioned.
+Hence please make sure your version of conda is not one of the above-mentioned. We have filed a report with Continuum and hope this issue is resolved in a coming conda release.
 
 To be safe run:
 
