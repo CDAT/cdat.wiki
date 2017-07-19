@@ -49,7 +49,7 @@
  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
 
 ## 2.4.1 ##
-###[Released: April 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.1)
+### [Released: April 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.1)
 
 
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
