@@ -51,25 +51,22 @@
 ## 2.4.1 ##
 ### [Released: April 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.1)
 
-
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) climatologies speed boost
   * add test for climo
   * edit cdms2 to include speed boost fix
 * [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics) mass weighting in averages where needed
 
 ## [2.4] ##
-###[Released: January 25th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.0)
+### [Released: January 25th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.4.0)
 
+## 2.2
+### [Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
 
+## 2.1
+### [Released: January 14th, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.1.0)
 
-##2.2
-###[Released: May 23rd, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.2.0)
-
-##2.1
-###[Released: January 14th, 2015](https://github.com/UV-CDAT/uvcdat/releases/tag/2.1.0)
-
-##2.0
-###[Released: October 13th, 2014](https://github.com/UV-CDAT/uvcdat/releases/tag/2.0.0)
+## 2.0
+### [Released: October 13th, 2014](https://github.com/UV-CDAT/uvcdat/releases/tag/2.0.0)
 * ParaView:
   * Produce more plot types
   * Improve integration with CDMS variable in parallel
@@ -89,10 +86,10 @@
 * Include exploratory analysis in production release of UV-CDAT Live
 * Release basic Online Tutorials 
 
-##1.5.1
-###Released: April 8th, 2014
-###This is a bug fix release from 1.5.0 
-###New features
+## 1.5.1
+### Released: April 8th, 2014
+### This is a bug fix release from 1.5.0 
+### New features
 * added a "pack=False/True" to the write function of cdms2 files object. This allows for slightly lossy compression see: [Unidata Explanation]( https://www.unidata.ucar.edu/software/netcdf/docs/BestPractices.html) (#420)
 
 ### Bug fixes
@@ -104,8 +101,8 @@
 * fixed bug on Linux system where Python would'nt build with readline support (#424)
 * fixed bug where only the first vcs canvas could dump gif (#425)
 
-##1.4
-###Released: October 21st, 2013
+## 1.4
+### Released: October 21st, 2013
 * Parallel regridding from GUI
 * Add 1D and 2D VCS Animations
 * Better documentation
@@ -113,9 +110,9 @@
 * Add more system tests 
 * More preferences in the GUI (e.g., ability to set the font size, producing [YouTube](http://www.youtube.com/channel/UCi08s8xII45WKWrfl96eMWA) movies, etc.)
 
-##1.3
-###Released: April 23rd, 2013
-###Maintenance Release
+## 1.3
+### Released: April 23rd, 2013
+### Maintenance Release
 * Continue to harden overall system
 * VCS iPython notebook integration
 * Making it easier to build UV-CDAT on supercomputers
@@ -124,28 +121,28 @@
 * Lite build
 * Support of [ParaView]() threshhold plots in GUI
 
-##1.2
-###Released: January 7th, 2013
-###Maintenance Release
+## 1.2
+### Released: January 7th, 2013
+### Maintenance Release
 * Harden overall system (i.e., fix bugs and cleanup software)
 
-##1.0.1
-###Released: June 29th, 2012
-###Maintenance Release
+## 1.0.1
+### Released: June 29th, 2012
+### Maintenance Release
 * Possibly
   * parallel programming from the GUI
 
-##1.0.0
-###Released: May 9th, 2012
-###Official Release
+## 1.0.0
+### Released: May 9th, 2012
+### Official Release
 * [VisIt]() integration
 * Print button
 * script to setup paths
 * Reduce size of Binaries
 * New overlaying system
 
-##1.0 Beta
-###Code freeze scheduled for April 4th, 2012 (pushed back from March 26th)
+## 1.0 Beta
+### Code freeze scheduled for April 4th, 2012 (pushed back from March 26th)
 * ESGF archive connection
 * Fix 1D plots in VCS
 * isolines black colored by default (add check box)
@@ -156,8 +153,8 @@
 * ordering variables in pull down by most to least number of dimensions
 * add options to load file/var from startup command
 
-##1.0 alpha
-###Code Freeze scheduled 2012-02-20 (COBD)
+## 1.0 alpha
+### Code Freeze scheduled 2012-02-20 (COBD)
 
 * Colors not generated correctly in isofill
 * Increment dimension only works for first variable plotted
