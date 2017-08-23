@@ -42,18 +42,6 @@ conda env create -f 2.10.yml
 
 Alternatively you can regular conda commands to generate the environment
 
-### Conda issue
-Due to a bug in conda, the following version of conda will not install properly
-`4.3.13` through `4.3.21` (latest at the time this is written)
-
-Hence please make sure your version of conda is not one of the above-mentioned
-
-To be safe run:
-
-```
-conda install -n root "conda<4.3.13"
-```
-
 ### Actual install
 
   * `conda create -n uvcdat-2.x.y uvcdat -c conda-forge -c uvcdat`
