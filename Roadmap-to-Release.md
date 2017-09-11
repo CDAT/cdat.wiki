@@ -9,6 +9,7 @@
   * Revamp of default setting for prettier plots
   * log10 axes scaling in VCS
   * Use newer VTK 2D backend for interactive plots
+  * `images` primary vcs object
 * Potential
   * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
   * PyVisus integration with cdms
