@@ -1,30 +1,25 @@
 ##  [3.0](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0) ##
-### Due for release: Fourth quarter, 2016 ###
+### Due for release: First quarter, 2017 ###
 
 * Build System
- * Mac DMG
- * Linux RPMs
- * Windows version ???
- * External package updates
- * New Qt
-* GUI improved
-* CDMS
- * Numpy 1.10.4
- * NetCDF 4.4.0
- * // (???)
+  * Windows version (not Linux sub-layer?)
+* Python 3.0
+* vCDAT
 * VCS
   * Revamp of default setting for prettier plots
   * log10 axes scaling in VCS
   * Use newer VTK 2D backend for interactive plots
-  * suggestions when user try to set invalid attribute name
-* CDAT Web
-* [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
-* [uvcmetrics](https://github.com/UV-CDAT/uvcmetrics)
- * APIs for user-defined diagnostics defined, documented, and implemented (but not full-featured yet).  There will be both "tightly coupled" and "loosely coupled" APIs.
- * all land diagnostics implemented
- * use the :climatology attribute of a time axis, rather than :bounds, when appropriate
+* Potential
+  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
+  * PyVisus integration with cdms
 
 
+## 2.12 ##
+### [Released: September 6th, 2017](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.12) ###
+## 2.10 ##
+### [Released: May 11th, 2017](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.10) ###
+## 2.8 ##
+### [Released: November 2nd, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.8) ###
 ## 2.6 ##
 ### [Released: June 30th, 2016](https://github.com/UV-CDAT/uvcdat/releases/tag/2.6) ###
 
