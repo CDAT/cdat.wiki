@@ -1,5 +1,14 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install on Mac OS X**
 
+# DEPRECATED
+# DEPRECATED
+# DEPRECATED
+# THIS PAGE IS FOR OLDER AND DEPRECATED VERSION DO NOT USE
+# PLEASE USE [THIS LINK](https://github.com/UV-CDAT/uvcdat/wiki/install)
+# DEPRECATED
+# DEPRECATED
+# DEPRECATED
+
 There are two ways to install UV-CDAT on your system; method 1 is to download a binary release of the application (available [here](https://github.com/UV-CDAT/uvcdat/releases)), and method 2 is to do a full build from source. We strongly recommend the binary installation; it's a lot faster and easier to do, especially if you're not comfortable with the command line. It also requires a lot fewer pieces of software to be installed; almost everything gets bundled with the binary installation. This guide will walk you through installation on your system using both methods (binary and source).
 
 ## System Requirements
