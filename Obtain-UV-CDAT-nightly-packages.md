@@ -9,3 +9,17 @@ This command creates a version named nightly which is used in the next command t
 source activate nightly
 ```
 This commands sets up the environment for execution of python with the uvcdat packages.
+
+python3 nigthly version can be obtain via:
+
+Mac
+
+```
+conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs wk thermo vcsaddons "python>3" mesalib
+```
+
+Linux
+
+```
+conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs wk thermo vcsaddons "python>3" mesalib
+```
