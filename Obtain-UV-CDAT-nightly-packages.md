@@ -10,16 +10,18 @@ source activate nightly
 ```
 This commands sets up the environment for execution of python with the uvcdat packages.
 
-python3 nigthly version can be obtain via:
+Nightlies also come with Python3 as a possibility
 
-Mac
-
-```
-conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs wk thermo vcsaddons "python>3" mesalib
-```
+esmpy for python3 is not in conda-forge yet, so you will need a special channel added for with Lniux or Mac OSX
 
 Linux
 
 ```
-conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs wk thermo vcsaddons "python>3" mesalib
+conda create -n nightly -c nesii/channel/dev-esmf  -c uvcdat/label/nightly -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb-conda mesalib "python>3"
+```
+
+Mac OSX
+
+```
+conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb-conda mesalib "python>3"
 ```
