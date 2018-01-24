@@ -14,14 +14,8 @@ Nightlies also come with Python3 as a possibility
 
 esmpy for python3 is not in conda-forge yet, so you will need a special channel added for with Linux or Mac OSX
 
-Linux
 
 ```
-conda create -n nightly -c nesii/channel/dev-esmf  -c uvcdat/label/nightly -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb_conda mesalib "python>3"
+conda create -n nightly -c uvcdat/label/nightly -c nesii/channel/dev-esmf -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb_conda mesalib "python>3"
 ```
 
-Mac OSX
-
-```
-conda create -n nightly  -c uvcdat/label/nightly -c nadeau1  -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb_conda mesalib "python>3"
-```
