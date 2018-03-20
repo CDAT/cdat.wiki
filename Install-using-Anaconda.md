@@ -19,7 +19,7 @@ Support for Windows is currently experimental.
 
   * If your institution has tight ssl certificate/security issues try:
       * `conda config --set ssl_verify false`
-      * `binstar config --set ssl_verify False` # it's not a typo ssl and verify are reversed
+      * `binstar config --set ssl_verify False`
 
 ## Installing
 ## Installing from environment file
