@@ -61,6 +61,12 @@ Alternatively, you can use regular conda commands to generate the environment
 
 ```
 conda create -n cdat8 -c conda-forge -c cdat/label/v80 -c cdat cdat
+conda activate cdat8
+```
+
+On older version of anconda you might need:
+
+```
 source activate cdat8
 ```
 
