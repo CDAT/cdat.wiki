@@ -6,7 +6,7 @@
 
 ## Installing from an environment file
 
-The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
+The easiest way to install an official stable release of CDAT is to download the corresponding conda environment
 
 ### Python 2
 
