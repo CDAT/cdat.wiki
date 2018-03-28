@@ -6,7 +6,11 @@
 
 ## Installing from an environment file
 
-The easiest way to install an official stable release of CDAT is to download the corresponding conda environment
+The easiest way to install an official stable release of CDAT is to download the corresponding conda environment.
+
+We provide env file for Both Mac and Linux and for each both Python2 and Python3
+
+For each of these we also provide the **mesalib-enabled** version. This means plot will **NOT** require a X11 connection and will be rendered in memory rather than onscreen. This is a desirable solution for batch jobs our user working remotely.
 
 ### Python 2
 
