@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Install**
 
-# UV-CDAT is installed via Anaconda
+# CDAT is installed via Anaconda
 
 **For windows 10 and up see [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows)**
 
@@ -8,6 +8,27 @@
 
 The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
 
+### Python 2
+
+#### Linux (and Windows)
+* [8.0 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Linux.yaml)
+* [8.0 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Linux.yaml) **Mesalib**
+
+#### Mac OSX
+* [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
+* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml) **Mesalib**
+
+### Python 3
+
+#### Linux (and Windows)
+* [8.0 Linux Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
+* [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml) **Mesalib**
+
+#### Mac OSX
+* [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
+* [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml) **Mesalib**
+
+### Earlier Releases (UV-CDAT)
 * [2.12](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.12.yml) **Linux**
 * [2.12](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.12-osx.yml) **OSX**
 * [2.12-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.12-nox.yml) **Linux**
@@ -32,8 +53,8 @@ Alternatively, you can use regular conda commands to generate the environment
 ### Creating the environment
 
 ```
-conda create -n myuvcdat uvcdat -c conda-forge -c uvcdat
-source activate myuvcdat
+conda create -n cdat8 -c conda-forge -c cdat/label/v80 -c cdat cdat
+source activate cdat8
 ```
 
 For more details see:
