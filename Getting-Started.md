@@ -1,15 +1,19 @@
 ---
-title: Getting Started with UV-CDAT
+title: Getting Started with CDAT
 layout: default
 ---
 
-# Welcome to UV-CDAT!
+# Welcome to CDAT!
 
-After you've [installed](https://github.com/UV-CDAT/uvcdat/wiki/install), the next thing to do is try out some examples from the [gallery](http://uvcdat.llnl.gov/gallery.html)!
+After you've [installed](https://github.com/CDAT/cdat/wiki/install), the next thing to do is try out some examples from the [gallery](http://cdat.llnl.gov/gallery.html)!
 
-To run the examples, you first have to use the unix `source` command to load the UV-CDAT environment.
+To run the examples, you first have to use the unix `source` command to load the CDAT environment.
 
-If you installed using a binary:
+~~~bash
+conda activate [YOUR_CDAT_CONDA_ENV]
+~~~
+
+On older anaconda version it might be
 
 ~~~bash
 source activate [YOUR_CDAT_CONDA_ENV]
@@ -17,21 +21,28 @@ source activate [YOUR_CDAT_CONDA_ENV]
 
 Once you've loaded the environment, you should be able to run the examples. They should output a .png file that has the same image as the example.
 
-We strongly recommend using the interactive python console for figuring out how to use UV-CDAT's scripting capabilities.
+We strongly recommend using Jupyter notebook for the tutotrials
+
+~~~
+jupyter-notebook
+~~~
+
+
+We also recommend using the interactive python console for figuring out how to use CDAT's scripting capabilities.
 
 To run the interactive console, use the `ipython` command, which should give you something like this:
 
 ~~~
-Python 2.7.10 (default, Sep 11 2015, 11:53:27)
+Python 2.7.14 | packaged by conda-forge | (default, Dec 25 2017, 01:18:54) 
 Type "copyright", "credits" or "license" for more information.
 
-IPython 3.0.0 -- An enhanced Interactive Python.
+IPython 5.5.0 -- An enhanced Interactive Python.
 ?         -> Introduction and overview of IPython's features.
 %quickref -> Quick reference.
 help      -> Python's own help system.
 object?   -> Details about 'object', use 'object??' for extra details.
 
-In [1]:
+In [1]: 
 ~~~
 
 To learn more about `ipython`, you can read [this tutorial](http://ipython.org/ipython-doc/2/interactive/tutorial.html).
@@ -43,21 +54,15 @@ Here's a very simple example that walks you through the most basic steps:
 
 ~~~python
 import vcs, cdms2, cdat_info
+
+# Download sample data files
+
+vcs.download_sample_data_files()
+
 # The vcs_canvas is the root object of VCS
 vcs_canvas = vcs.init()
 
-uvcdat_version = cdat_info.version()
-
-# Now we'll load a netCDF file using CDMS2
-if uvcdat_version[0] <= 2 and uvcdat_version[1] <= 2 and uvcdat_version[2] == 0:
-    # This is the way to find the sample data if you installed 2.2.0 (from the binary)
-    cdms_file = cdms2.open(vcs.prefix + "/sample_data/clt.nc")
-else:
-    # Versions newer than 2.2 use vcs.sample_data instead of vcs.prefix
-    # This would only happen if you installed from source; the examples
-    # in the gallery don't cover newer versions than 2.2,
-    # since that's still the most recent version.
-    cdms_file = cdms2.open(vcs.sample_data + "/clt.nc")
+cdms_file = cdms2.open(vcs.prefix + "/sample_data/clt.nc")
 
 # We'll pull a variable out of the netCDF file
 clt_variable = cdms_file("clt")
