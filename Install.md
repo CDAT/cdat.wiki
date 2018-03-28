@@ -32,6 +32,12 @@ Once downloaded simply run:
 
 ```
 conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
+conda activate cdat8
+```
+
+On older conda version you might need:
+
+```
 source activate cdat8
 ```
 
