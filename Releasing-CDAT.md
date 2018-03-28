@@ -13,6 +13,8 @@ Tagging Repos as pre-release
   * [ ] vcsaddons
   * [ ] thermo
   * [ ] wk
+  * [ ] vcs-js
+  * [ ] vcdat
 
 Push to conda-forge
   * [ ] libcdms
@@ -69,6 +71,15 @@ Build and upload to cdat channel under release label
     * [ ] OSX
       * [ ] Py2
       * [ ] Py3
+  * [ ] vcs-js
+    * [ ] Linux
+    * [ ] OSX
+  * [ ] vcdat
+    * [ ] Linux
+    * [ ] OSX
+  * [ ] CDAT (metapackage)
+    * [ ] Linux
+    * [ ] OSX
 
 Create environment files and run test suites using them
 
@@ -95,6 +106,37 @@ Set release on github as official
   * [ ] vcsaddons
   * [ ] thermo
   * [ ] wk
+
+Add "main" label to packages
+
+  * [ ] dv3d
+  * [ ] vcs
+  * [ ] vcsaddons
+  * [ ] thermo
+  * [ ] wk
+  * [ ] vcs-js
+  * [ ] vcdat
+  * [ ] cdat
+
+Remove nightly builds
+
+  * [ ] libcdms
+  * [ ] libcf
+  * [ ] libdrs
+  * [ ] libdrs_f
+  * [ ] cdtime
+  * [ ] distarray
+  * [ ] cdms2
+  * [ ] genutil
+  * [ ] cdutil
+  * [ ] dv3d
+  * [ ] vcs
+  * [ ] vcsaddons
+  * [ ] thermo
+  * [ ] wk
+  * [ ] vcs-js
+  * [ ] vcdat
+
 
 Documentation
 
