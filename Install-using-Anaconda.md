@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ [[Install]] ▸ **Install using Anaconda**
 
-Starting with 2.4.1 we offer an installation for anaconda users under linux-64 or osx-64.
-Support for Windows is currently experimental.
+We offer an installation for anaconda users under linux-64 or osx-64.
+Support for Windows is also available via the Windows Subsystem for Linux.
 
 ## Windows Specific Requirements
   * Windows is supported via the [**Windows Subsystem for Linux**](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) which comes with Windows 10. 
@@ -10,7 +10,7 @@ Support for Windows is currently experimental.
 ## **All** Platforms System Requirements
 
   * [Anaconda](https://www.continuum.io/) or Miniconda
-  * Make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
+  * If you didn't let anaconda set your .profile, make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
   * Make sure you have no left over from an old CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
