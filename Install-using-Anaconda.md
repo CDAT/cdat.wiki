@@ -5,7 +5,7 @@ Support for Windows is currently experimental.
 
 ## Windows Specific Requirements
   * Windows is supported via the [**Windows Subsystem for Linux**](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) which comes with Windows 10. 
-  * You will need to set things up as instructed [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows) and then follow the regular instructions for Linux
+  * You will need to set things up as instructed [here](https://github.com/CDAT/cdat/wiki/CDAT-under-windows) and then follow the regular instructions for Linux
 
 ## **All** Platforms System Requirements
 
@@ -13,7 +13,7 @@ Support for Windows is currently experimental.
   * Make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
-  * Make sure you have no left over from an old UV-CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
+  * Make sure you have no left over from an old CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
 
 ## Bypassing firewalls
 
@@ -22,27 +22,27 @@ Support for Windows is currently experimental.
       * `binstar config --set ssl_verify False`
 
 ## Installing
-## Installing from environment file
+### Installing from environment file
 
 The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
 
-### Python 2
+#### Python 2
 
-#### Linux (and Windows)
+##### Linux (and Windows)
 * [8.0 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Linux.yaml)
 * [8.0 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Linux.yaml)
 
-#### Mac OSX
+##### Mac OSX
 * [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
 * [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml)
 
-### Python 3
+#### Python 3
 
-#### Linux (and Windows)
+##### Linux (and Windows)
 * [8.0 Linux Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
 * [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml)
 
-#### Mac OSX
+##### Mac OSX
 * [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
 * [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml)
 
@@ -50,6 +50,12 @@ Once downloaded simply run:
 
 ```
 conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
+conda activate cdat8
+```
+
+on older conda installation you might need:
+
+```
 source activate cdat8
 ```
 
@@ -61,8 +67,10 @@ Alternatively you can regular conda commands to generate the environment
 
 ```
 conda create -n cdat8 -c conda-forge -c cdat/label/v80 -c cdat cdat
-source activate cdat8
+conda activate cdat8
 ```
+
+older version of anaconda might need: `source activate cdat8`
 
 ## Partial Installation
 
@@ -76,7 +84,7 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 ## Conda environment
 
   * `conda create -n [YOUR_ENV_NAME_HERE] cdat -c conda-forge -c cdat `
-  * `source activate [YOUR_ENV_NAME_HERE]`
+  * `conda activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
   * To learn more about conda environments see: http://conda.pydata.org/docs/using/envs.html
@@ -94,7 +102,7 @@ conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c cdat/label/nightly -c conda-forge
 Let's say you would like to add `jupyter` package *after* you installed uvcdat
 Simply run (while in your environment)
 ```
-source activate [YOUR_ENV_NAME_HERE]
+conda activate [YOUR_ENV_NAME_HERE]
 conda install jupyter -c conda-forge
 ```
 
