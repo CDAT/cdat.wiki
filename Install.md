@@ -16,17 +16,24 @@ The easiest way to install an official stable release of uvcdat is to download t
 
 #### Mac OSX
 * [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
-* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml) **Mesalib**
+* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml)
 
 ### Python 3
 
 #### Linux (and Windows)
 * [8.0 Linux Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
-* [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml) **Mesalib**
+* [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml)
 
 #### Mac OSX
 * [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
 * [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml) **Mesalib**
+
+Once downloaded simply run:
+
+```
+conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
+source activate cdat8
+```
 
 ### Earlier Releases (UV-CDAT)
 * [2.12](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.12.yml) **Linux**
@@ -38,12 +45,6 @@ The easiest way to install an official stable release of uvcdat is to download t
 * [2.8](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.8.yml) **Linux and OSX**
 * [2.8-nox](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.8-nox.yml) **Linux**
 * [2.6](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.6.yml) **Linux**
-
-Once downloaded simply run:
-
-```
-conda env create -f 2.12.yml
-```
 
 ## Installing from conda channels
 
