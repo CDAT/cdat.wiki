@@ -26,7 +26,7 @@ The easiest way to install an official stable release of uvcdat is to download t
 
 #### Mac OSX
 * [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
-* [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml) **Mesalib**
+* [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml)
 
 Once downloaded simply run:
 
