@@ -60,5 +60,5 @@ setpy() {
 
 The beauty of anaconda is that it let you create and add environments at will, you can create your own environment with whatever python package you fancy using the following command
 ```
-conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+conda create -n [YOUR_ENV_NAME_HERE] cdat -c cdat/label/nightly -c conda-forge -c cdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
