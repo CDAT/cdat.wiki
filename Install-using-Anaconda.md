@@ -26,6 +26,8 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 
 The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
 
+For each of these we also provide the **mesalib-enabled** version. This means plot will **NOT** require a X11 connection and will be rendered in memory rather than onscreen. This is a desirable solution for batch jobs our user working remotely.
+
 #### Python 2
 
 ##### Linux (and Windows)
@@ -66,11 +68,24 @@ Alternatively you can regular conda commands to generate the environment
 ### Actual install
 
 ```
-conda create -n cdat8 -c conda-forge -c cdat/label/v80 -c cdat cdat
+conda create -n cdat8 -c conda-forge -c cdat cdat
 conda activate cdat8
 ```
-
 older version of anaconda might need: `source activate cdat8`
+
+If you wish to obtain the **mesalib-enabled** version simply add `mesalib` at the end of the install line:
+```
+conda create -n cdat8 -c conda-forge -c cdat cdat mesalib
+```
+
+or simply install it after the fact
+
+```
+conda install -c conda-forge -c cdat mesalib
+```
+
+
+
 
 ## Partial Installation
 
