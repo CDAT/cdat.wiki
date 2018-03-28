@@ -75,4 +75,4 @@ vcs_canvas.png("clt.png")
 # And that's it!
 ~~~
 
-Hopefully that helps some! If you have any other questions, [let us know](http://uvcdat.llnl.gov/contact.html)!
+Hopefully that helps some! If you have any other questions, [let us know](http://cdat.llnl.gov/contact.html)!
