@@ -64,9 +64,10 @@ Alternatively, you can use regular conda commands to generate the environment
 ### Creating the environment
 
 ```
-conda create -n cdat8 -c conda-forge -c cdat cdat
+conda create -n cdat8 -c conda-forge -c cdat --python=27 cdat
 conda activate cdat8
 ```
+For Python3 use `--python=36`
 
 On older version of anconda you might need:
 
@@ -76,8 +77,9 @@ source activate cdat8
 
 If you wish to obtain the **mesalib-enabled** version simply add `mesalib` at the end of the install line:
 ```
-conda create -n cdat8 -c conda-forge -c cdat cdat mesalib
+conda create -n cdat8 -c conda-forge -c cdat --python=27 cdat mesalib
 ```
+For Python3 use `--python=36`
 
 or simply install it after the fact
 
