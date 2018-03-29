@@ -183,3 +183,5 @@ Create next milestone on repos and move still open issues to it
   * [ ] wk
   * [ ] vcs-js
   * [ ] vcdat
+
+EDit prep_for_build.py in conda-recipes repo to reflect new base version
