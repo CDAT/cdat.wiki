@@ -68,20 +68,20 @@ Alternatively you can regular conda commands to generate the environment
 ### Actual install
 
 ```
-conda create -n cdat8 -c conda-forge -c cdat --python=27 cdat
+conda create -n cdat8 -c conda-forge -c cdat python=2.7 cdat
 conda activate cdat8
 ```
 
-For python 3 use `--python=36`
+For python 3 use `python=3.6`
 
 older version of anaconda might need: `source activate cdat8`
 
 If you wish to obtain the **mesalib-enabled** version simply add `mesalib` at the end of the install line:
 ```
-conda create -n cdat8 -c conda-forge -c cdat --python=27 cdat mesalib
+conda create -n cdat8 -c conda-forge -c cdat python=2.7 cdat mesalib
 ```
 
-For Python3 use: `--python=36`
+For Python3 use: `python=3.6`
 
 or simply install it after the fact
 
@@ -103,7 +103,7 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c cdat --python=27 cdat` For Python3 use: `--python=36`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c cdat python=2.7 cdat` For Python3 use: `python=3.6`
   * `conda activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
