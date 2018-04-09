@@ -93,9 +93,9 @@ For more details see:
 
 * [[Install using Anaconda]] - Installation instructions for Anaconda users.
 
-* [Obtain UV-CDAT nightly](https://github.com/UV-CDAT/uvcdat/wiki/Obtain-UV-CDAT-nightly-packages) - Install UV-CDAT nightlies. 
+* [Obtain CDAT nightly](https://github.com/CDAT/cdat/wiki/Obtain-CDAT-nightly-packages) - Install CDAT nightlies. 
 
 For older releases installation instructions see:
 
-* [Older releases installation instructions](https://github.com/UV-CDAT/uvcdat/wiki/Installation-Instruction-pre-2.6)
+* [Older releases installation instructions](https://github.com/CDAT/cdat/wiki/Installation-Instruction-pre-2.6)
 
