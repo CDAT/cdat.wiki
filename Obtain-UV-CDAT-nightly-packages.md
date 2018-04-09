@@ -1,9 +1,9 @@
-Nightly (or near nightly) versions of UV-CDAT can be obtained as follow:
+Nightly (or near nightly) versions of CDAT can be obtained as follow:
 
 ```
-conda create -n nightly uvcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat
+conda create -n nightly cdat python=2 -c cdat/label/nightly -c conda-forge -c cdat
 ```
-This command creates a version named nightly which is used in the next command to activate it. It takes some of the packages from the nightly indicated in  ```-c uvcdat/label/nightly``` and some of them from the most recent release of uvcdat indicated in ```-c uvcdat uvcdat```
+This command creates a version named nightly which is used in the next command to activate it. It takes some of the packages from the nightly indicated in  ```-c cdat/label/nightly``` and some of them from the most recent release of uvcdat indicated in ```-c cdat cdat```
 
 ```
 source activate nightly
@@ -12,10 +12,8 @@ This commands sets up the environment for execution of python with the uvcdat pa
 
 Nightlies also come with Python3 as a possibility
 
-esmpy for python3 is not in conda-forge yet, so you will need a special channel added for with Linux or Mac OSX
-
 
 ```
-conda create -n nightly -c uvcdat/label/nightly -c nesii/channel/dev-esmf -c conda-forge -c uvcdat vcs vcsaddons matplotlib ipython jupyter nb_conda mesalib "python>3"
+conda create -n nightly -c cdat/label/nightly -c conda-forge -c cdat cdat python=3
 ```
 
