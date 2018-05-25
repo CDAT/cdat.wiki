@@ -20,7 +20,7 @@ wget --no-check -i urls.txt  #To get all the anaconda original tarballs from con
 
 * Install CDAT on your "online" machine using the standard procedure.
        
-  * [https://github.com/UV-CDAT/uvcdat/wiki/Install](https://github.com/CDAT/cdat/wiki/Install)
+  * [https://github.com/cdat/cdat/wiki/Install](https://github.com/CDAT/cdat/wiki/Install)
 
 ```bash
 conda install -n base conda-build
