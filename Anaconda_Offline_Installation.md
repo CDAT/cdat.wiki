@@ -9,18 +9,18 @@
 * Download the latest Anaconda on your online machine.
 ```bash
 # This can be ran from any directory, we recommend $HOME or an empty directory
-if [ `uname` = "Linux" ]; then wget -q https://repo.continuum.io/miniconda/Miniconda2-latest-Linux-x86_64.sh -O miniconda.sh; fi
-if [ `uname` = "Darwin" ]; then wget -q https://repo.continuum.io/miniconda/Miniconda2-latest-MacOSX-x86_64.sh -O miniconda.sh; fi
-bash miniconda.sh -b -p `pwd`/miniconda
-export PATH=`pwd`/miniconda/bin:${PATH}
+if [ `uname` = "Linux" ]; then wget -q https://repo.continuum.io/archive/Anaconda2-5.1.0-Linux-x86_64.sh -O anaconda.sh; fi
+if [ `uname` = "Darwin" ]; then wget -q https://repo.continuum.io/archive/Anaconda2-5.1.0-MacOSX-x86_64.sh -O anaconda.sh; fi
+bash anaconda.sh -b -p `pwd`/anaconda2
+export PATH=`pwd`/anaconda2/bin:${PATH}
 conda install -n base conda-build
-cd miniconda/pkgs
+cd anaconda2/pkgs
 wget --no-check -i urls.txt  #To get all the anaconda original tarballs from continuum.io repository.
 ```
 
 * Install CDAT on your "online" machine using the standard procedure.
        
-  * [https://github.com/UV-CDAT/uvcdat/wiki/Install](https://github.com/UV-CDAT/uvcdat/wiki/Install)
+  * [https://github.com/UV-CDAT/uvcdat/wiki/Install](https://github.com/CDAT/cdat/wiki/Install)
 
 ```bash
 conda install -n base conda-build
@@ -33,16 +33,16 @@ source activate cdat
 
 ```bash
 scp miniconda.sh offline.machine:$SOMEPATH/miniconda.sh
-if [ `uname` = "Linux" ]; then scp miniconda/pkgs/*.tar.bz2 offline.machine:$SOMEPATH/my_channel/linux-64 ; fi
-if [ `uname` = "Darwin" ]; then scp miniconda/pkgs/*.tar.bz2 offline.machine:$SOMEPATH/my_channel/osx-64 ; fi
+if [ `uname` = "Linux" ]; then scp anaconda2/pkgs/*.tar.bz2 offline.machine:$SOMEPATH/my_channel/linux-64 ; fi
+if [ `uname` = "Darwin" ]; then scp anaconda2/pkgs/*.tar.bz2 offline.machine:$SOMEPATH/my_channel/osx-64 ; fi
 
 # or any other means you have to transfer to the offline machine
 # Now on the `offline` machine
 
 ```bash
 cd $SOMEPATH
-bash ./miniconda.sh -b -p `pwd`/miniconda  # where -b stand for batch mode
-export PATH=`pwd`/miniconda/bin/:$PATH
+bash ./anaconda.sh -b -p `pwd`/anaconda2  # where -b stand for batch mode
+export PATH=`pwd`/anaconda2/bin/:$PATH
 ```
 
 * Create a index of your new channel using the "conda index" command.
