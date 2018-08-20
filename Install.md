@@ -4,6 +4,12 @@
 
 **For windows 10 and up see [here](https://github.com/UV-CDAT/uvcdat/wiki/CDAT-under-windows)**
 
+## Bypassing firewalls
+
+  * If your institution has tight ssl certificate/security issues try:
+      * `conda config --set ssl_verify false`
+      * `binstar config --set ssl_verify False`
+
 ## Installing from an environment file
 
 The easiest way to install an official stable release of CDAT is to download the corresponding conda environment.
