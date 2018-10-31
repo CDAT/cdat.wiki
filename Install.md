@@ -14,9 +14,9 @@
 
 The easiest way to install an official stable release of CDAT is to download the corresponding conda environment.
 
-We provide env file for Both Mac and Linux and for each both Python2 and Python3
+We provide env files for both Mac and Linux and for Python2 and Python3.
 
-For each of these we also provide the **mesalib-enabled** version. This means plot will **NOT** require a X11 connection and will be rendered in memory rather than onscreen. This is a desirable solution for batch jobs our user working remotely.
+For each of these we also provide the **mesalib-enabled** version which is especially useful for users running batch jobs remotely on "headless" machines that do not have a graphics card or display attached.  In the mesalib-enabled version plot will **NOT** require a X11 connection and images will be rendered in memory rather than onscreen. A user will not see any results until he or she saves the output to a .png file.
 
 ### Python 2
 
