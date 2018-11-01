@@ -45,7 +45,7 @@ conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
 conda activate cdat8
 ```
 
-On older conda version you might need:
+On older conda versions you might need:
 
 ```
 source activate cdat8
@@ -75,7 +75,7 @@ conda activate cdat8
 ```
 For Python3 use `python=3.6`
 
-On an older version of anaconda you might need:
+On older versions of anaconda you might need:
 
 ```
 source activate cdat8
@@ -101,7 +101,7 @@ For more details see:
 
 * [Obtain CDAT nightly](https://github.com/CDAT/cdat/wiki/Obtain-CDAT-nightly-packages) - Install CDAT nightlies. 
 
-For older releases installation instructions see:
+For installation instructions for older releases see:
 
 * [Older releases installation instructions](https://github.com/CDAT/cdat/wiki/Installation-Instruction-pre-2.6)
 
