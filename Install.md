@@ -64,7 +64,7 @@ source activate cdat8
 
 ## Installing from conda channels
 
-Alternatively, you can use regular conda commands to generate the environment
+Alternatively, you can use regular conda commands to generate the environment.
 
 
 ### Creating the environment
@@ -75,7 +75,7 @@ conda activate cdat8
 ```
 For Python3 use `python=3.6`
 
-On older version of anconda you might need:
+On an older version of anaconda you might need:
 
 ```
 source activate cdat8
@@ -87,7 +87,7 @@ conda create -n cdat8 -c cdat/label/v80 -c conda-forge -c cdat python=2.7 cdat m
 ```
 For Python3 use `python=3.6`
 
-or simply install it after the fact
+or simply install it after the fact.
 
 ```
 conda install -c conda-forge -c cdat mesalib
