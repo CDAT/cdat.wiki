@@ -16,7 +16,7 @@ The easiest way to install an official stable release of CDAT is to download the
 
 We provide env files for both Mac and Linux and for Python2 and Python3.
 
-For each of these we also provide the **mesalib-enabled** version which is especially useful for users running batch jobs remotely on "headless" machines that do not have a graphics card or display attached.  In the mesalib-enabled version plot will **NOT** require a X11 connection and images will be rendered in memory rather than onscreen. A user will not see any results until he or she saves the output to a .png file.
+For each of these we also provide a **mesalib-enabled** version which is especially useful for users running batch jobs remotely on "headless" machines that do not have a graphics card or display attached.  In the mesalib-enabled version plot will **NOT** require a X11 connection and images will be rendered in memory rather than onscreen. A user will not see any results until he or she saves the output to a .png file.
 
 ### Python 2
 
