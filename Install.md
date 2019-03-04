@@ -70,10 +70,14 @@ Alternatively, you can use regular conda commands to generate the environment.
 ### Creating the environment
 
 ```
-conda create -n cdat8 -c cdat/label/v80 -c conda-forge -c cdat python=2.7 cdat
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=2.7 cdat
 conda activate cdat8
 ```
-For Python3 use `python=3.6`
+For Python3 use:
+```
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=3.6 cdat
+conda activate cdat8
+```
 
 On older versions of anaconda you might need:
 
@@ -81,16 +85,19 @@ On older versions of anaconda you might need:
 source activate cdat8
 ```
 
-If you wish to obtain the **mesalib-enabled** version simply add `mesalib` at the end of the install line:
+If you wish to obtain the **mesalib-enabled** version (headless display) simply add `mesalib` at the end of the install line:
 ```
-conda create -n cdat8 -c cdat/label/v80 -c conda-forge -c cdat python=2.7 cdat mesalib
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=2.7 cdat mesalib
 ```
-For Python3 use `python=3.6`
+For Python3 use:
+```
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=3.6 cdat mesalib
+```
 
 or simply install it after the fact.
 
 ```
-conda install -c conda-forge -c cdat mesalib
+conda install -c cdat/label/v81 -c conda-forge mesalib vtk-cdat
 ```
 
 
