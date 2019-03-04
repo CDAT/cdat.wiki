@@ -24,42 +24,11 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 ## Installing
 ### Installing from environment file
 
-The easiest way to install an official stable release of uvcdat is to download the corresponding conda environment
+The easiest way to install an official stable release of CDAT is to download the corresponding conda environment
 
 For each of these we also provide the **mesalib-enabled** version. This means plot will **NOT** require a X11 connection and will be rendered in memory rather than onscreen. This is a desirable solution for batch jobs our user working remotely.
 
-#### Python 2
-
-##### Linux (and Windows)
-* [8.0 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Linux.yaml)
-* [8.0 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Linux.yaml)
-
-##### Mac OSX
-* [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
-* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml)
-
-#### Python 3
-
-##### Linux (and Windows)
-* [8.0 Linux Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
-* [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml)
-
-##### Mac OSX
-* [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
-* [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml)
-
-Once downloaded simply run:
-
-```
-conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
-conda activate cdat8
-```
-
-on older conda installation you might need:
-
-```
-source activate cdat8
-```
+See [our install page](https://github.com/CDAT/cdat/wiki/install) for full info and links to the yaml files
 
 ## Installing from conda channels
 
@@ -68,42 +37,48 @@ Alternatively you can regular conda commands to generate the environment
 ### Actual install
 
 ```
-conda create -n cdat8 -c cdat/label/v80 -c conda-forge -c cdat python=2.7 cdat
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=3.6 cdat
 conda activate cdat8
 ```
 
-For python 3 use `python=3.6`
+For python 2 use `python=2.7`
+
+```
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=2.7 cdat
+conda activate cdat8
+```
 
 older version of anaconda might need: `source activate cdat8`
 
 If you wish to obtain the **mesalib-enabled** version simply add `mesalib` at the end of the install line:
 ```
-conda create -n cdat8 -c cdat/label/v80 -c conda-forge -c cdat python=2.7 cdat mesalib
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=3.6 cdat mesalib
 ```
 
-For Python3 use: `python=3.6`
+For Python7 use: `python=2.7`
+```
+conda create -n cdat8 -c cdat/label/v81 -c conda-forge -c cdat python=2.7 cdat mesalib
+```
 
 or simply install it after the fact
 
 ```
-conda install -c conda-forge -c cdat mesalib
+conda install -c cdat/label/v81 -c conda-forge mesalib vtk-cdat
 ```
-
-
 
 
 ## Partial Installation
 
 If you're interested in a "cdat-lite", you can install just a few packages instead of everything:
 
-  * `conda create -n myvcs vcs -c conda-forge -c cdat` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
-  * `conda create -n mycdms2 cdms2 -c conda-forge -c cdat` will install just the `cdms2` module
-  * `conda create -n cdat_lite cdms2 cdutil -c conda-forge -c cdat` will get you both `cdms2` and `cdutil`.
+  * `conda create -n myvcs vcs -c cdat/label/v81 -c conda-forge ` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n mycdms2 cdms2 -c cdat/label/v81  -c conda-forge ` will install just the `cdms2` module
+  * `conda create -n cdat_lite cdms2 cdutil -c cdat/label/v81 -c conda-forge` will get you both `cdms2` and `cdutil`.
 
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c cdat python=2.7 cdat` For Python3 use: `python=3.6`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c conda-forge -c cdat python=3.6 cdat` For Python2 use: `python=2.7`
   * `conda activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
@@ -111,11 +86,11 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
 ## Creating your own environment with additional packages
 
-The beauty of anaconda is that it let you create and add enviroments at
+The beauty of anaconda is that it let you create and add environments at
 will, you can create you own environment with whatever python package you
 fancy using the following command
 ```
-conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c cdat/label/nightly -c conda-forge -c cdat [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
+conda create -n [YOUR_ENV_NAME_HERE] uvcdat -c cdat/label/nightly -c conda-forge [YOUR_DESIRED_ADDITIONAL_PACKAGES_HERE]
 ```
 ## Adding additional packages after the fact
 
