@@ -21,27 +21,27 @@ For each of these we also provide a **mesalib-enabled** version which is especia
 ### Python 2
 
 #### Linux (and Windows)
-* [8.0 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Linux.yaml)
-* [8.0 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Linux.yaml)
+* [8.1 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81_py2.7.Linux.yaml)
+* [8.1 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81-nox_py2.7.Linux.yaml)
 
 #### Mac OSX
-* [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
-* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml)
+* [8.1 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81_py2.7.Darwin.yaml)
+* [8.1 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81-nox_py2.7.Darwin.yaml)
 
 ### Python 3
 
 #### Linux (and Windows)
-* [8.0 Linux Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
-* [8.0 Linux Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml)
+* [8.1 Linux Py36](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81_py3.6.Linux.yaml)
+* [8.1 Linux Py36 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81-nox_py3.6.Linux.yaml)
 
 #### Mac OSX
-* [8.0 OSX Py3](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
-* [8.0 OSX Py3 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml)
+* [8.1 OSX Py36](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81_py3.6.Darwin.yaml)
+* [8.1 OSX Py36 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v81-nox_py3.6.Darwin.yaml)
 
 Once downloaded simply run:
 
 ```
-conda env create -n cdat8 -f cdat-v80_py2.Linux.yaml
+conda env create -n cdat8 -f cdat-v81_py3.6.Linux.yaml
 conda activate cdat8
 ```
 
@@ -50,6 +50,16 @@ On older conda versions you might need:
 ```
 source activate cdat8
 ```
+
+### Earlier Releases
+* [8.0 Linux Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Linux.yaml)
+* [8.0 Linux Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Linux.yaml)
+* [8.0 OSX Py2](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py2.Darwin.yaml)
+* [8.0 OSX Py2 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py2.Darwin.yaml)
+* [8.0 Linux Py36](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Linux.yaml)
+* [8.0 Linux Py36 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Linux.yaml)
+* [8.0 OSX Py36](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80_py3.Darwin.yaml)
+* [8.0 OSX Py36 Mesalib](https://raw.githubusercontent.com/cdat/cdat/master/conda/cdat-v80-nox_py3.Darwin.yaml)
 
 ### Earlier Releases (UV-CDAT)
 * [2.12](https://raw.githubusercontent.com/UV-CDAT/uvcdat/master/conda/2.12.yml) **Linux**
