@@ -1,7 +1,7 @@
 [CDAT](http://cdat.llnl.gov/) is a powerful and complete front-end to a rich set of visual-data exploration and analysis capabilities well suited for climate-data analysis problems.
 
 ## Support
-* uvcdat-support@llnl.gov - Send us an email for bug reports and feature requests
+* cdat-support@llnl.gov - Send us an email for bug reports and feature requests
 * [Issues](https://github.com/CDAT/cdat/issues) - File a bug report or feature request, track issue
 
 ## Documentation and Tutorials
