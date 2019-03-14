@@ -94,13 +94,13 @@ Alternatively, you can use regular conda commands to generate the environment.
 ### Creating the environment
 
 ```
-conda create -n cdat81 -c cdat/label/v81 -c conda-forge -c cdat python=3.6 cdat
+conda create -n cdat81 -c cdat/label/v81 -c conda-forge python=3.6 cdat
 
 conda activate cdat81
 ```
 For Python 2 use:
 ```
-conda create -n cdat81 -c cdat/label/v81 -c conda-forge -c cdat python=2.7 cdat
+conda create -n cdat81 -c cdat/label/v81 -c conda-forge python=2.7 cdat
 
 conda activate cdat81
 ```
