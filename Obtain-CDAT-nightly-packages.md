@@ -1,20 +1,20 @@
+Nightly versions are versions of CDAT packages that have passed all of the CDAT test suites but have not yet been officially released. These are generally safe to use (but probably not for production).
+
 Nightly (or near nightly) versions of CDAT can be obtained as follow:
 
-Substitute `$PYVER` with your python version `3.6` or `2.7`
-
-Linux
 ```
-conda create -n nightly cdat python=$PYVER -c cdat/label/nightly -c conda-forge
+conda create -n nightly -c cdat/label/nightly -c conda-forge cdat python=3.6
 ```
 
-Mac
+For Python 2
 ```
-conda create -n nightly cdat python=$PYVER  -c cdat/label/nightly -c conda-forge
+conda create -n nightly -c cdat/label/nightly -c cdat/label/v81 -c conda-forge cdat python=2.7
 ```
 
-This command creates a version named nightly which is used in the next command to activate it. It takes some of the packages from the nightly indicated in  ```-c cdat/label/nightly``` and some of them from the most recent release of CDAT indicated in ```-c cdat cdat```
+This command creates a version named nightly. It takes some of the packages from the nightly channel as indicated by `-c cdat/label/nightly` and from the most recent CDAT release as indicated by `-c cdat/label/v81`
 
+To use this, type:
 ```
-source activate nightly
+conda activate nightly
 ```
-This commands sets up the environment for execution of python with the uvcdat packages.
+This sets up the environment with a nightly version of CDAT.
