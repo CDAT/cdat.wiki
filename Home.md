@@ -9,7 +9,6 @@
 * [[Install]] - Installation instructions for each platform.
 * [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
-* [[Manual Testing of UVCDAT using GUI]] - Brief Guide for testing UVCDAT using GUI
 * [[Remote server setup for VNC]] - Instructions for setting up VirtualGL and TurboVNC on a remote server
 
 ## Related
