@@ -8,7 +8,7 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 ## **All** Platforms System Requirements
 
   * [Anaconda](https://www.continuum.io/) or Miniconda
-  * If you didn't let anaconda set your .profile, make sure anaconda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda
+  * If you didn't let anaconda set your .profile, make sure conda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda:
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
   * Make sure you have no left over from an old CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
