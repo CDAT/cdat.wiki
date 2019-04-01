@@ -11,7 +11,7 @@ Support for Windows is also available via the Windows Subsystem for Linux.
   * If you didn't let anaconda set your .profile, make sure conda is in your PATH (assuming ananconda is installed in ${HOME}/anaconda:
       * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
       * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
-  * Make sure you have no left over from an old CDAT in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
+  * Make sure you have nothing left over from an old CDAT installation in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
 
 ## Windows Specific Requirements
   * Windows is supported via the [**Windows Subsystem for Linux**](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) which comes with Windows 10. 
