@@ -54,10 +54,11 @@ For each of these we also provide a **mesalib-enabled** version which is especia
 Once downloaded simply run:
 
 ```
-conda env create -n cdat81 -f cdat-v80_py2.Linux.yaml
+conda env create -n cdat81 -f [YOUR_DOWNLOADED_FILE_HERE].yaml
 
 conda activate cdat81
 ```
+
 
 On older conda versions you might need:
 
