@@ -136,8 +136,9 @@ conda activate [your_env]
 Next enter the following line of code:
 
 ```
-python -c “import vcs, MV2; x=vcs.init();x.plot(MV2.array([[1,2,3],[4,5,6]])); input(\"Press Enter to continue...\")”
+python -c "import vcs, MV2; x=vcs.init();x.open();x.plot(MV2.array([[1,2,3],[4,5,6]])); input('Press Enter to continue...')"
 ```
+
 
 If CDAT has been installed correctly, you should see the following graph:
 
