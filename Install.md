@@ -128,12 +128,13 @@ conda install -c cdat/label/v81 -c conda-forge mesalib vtk-cdat
 ```
 
 ## To Test Your CDAT Installation
-To make sure CDAT was installed correctly make sure your environment has been activated:
+To test that CDAT was installed correctly make sure your environment has been activated:
 ```
 conda activate [your_env]
-``` where [your_env] is the name of the environment you created, e.g. cdat81.
+``` 
 
 Next enter the following line of code:
+
 ```
 python -c “import vcs, MV2; x=vcs.init();x.plot(MV2.array([[1,2,3],[4,5,6]])); input(\"Press Enter to continue...\")”
 ```
