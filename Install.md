@@ -140,7 +140,10 @@ python -c "import vcs, MV2; x=vcs.init();x.open();x.plot(MV2.array([[1,2,3],[4,5
 ```
 
 
-If CDAT has been installed correctly, you should see the following graph:
+If CDAT has been installed correctly, you should see a graph. If it is not installed correctly you will get an error.
+
+
+
 
 
 
