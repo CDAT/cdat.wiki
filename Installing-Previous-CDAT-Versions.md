@@ -1,3 +1,30 @@
+> [Wiki](Home) ▸ [[Documentation]] ▸ **Installing Previous CDAT Versions**
+
+# CDAT is installed via Conda
+
+We offer an installation for conda users under linux-64 or osx-64.
+Support for Windows is also available via the Windows Subsystem for Linux.
+
+## **All** Platforms System Requirements
+
+  * [Anaconda](https://www.continuum.io/) or Miniconda
+  * If you didn't let Anaconda or Miniconda prepend the Anaconda<2 or 3> install location to PATH, make sure conda is in your PATH (for more information see the [Anaconda Documentation](https://docs.anaconda.com/anaconda/user-guide/faq/#installing-anaconda)). Assuming Ananconda is installed in ${HOME}/anaconda:
+      * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
+      * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
+  * Make sure you have nothing left over from an old CDAT installation in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
+
+## Windows Specific Requirements
+  * Windows is supported via the [**Windows Subsystem for Linux**](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide) which comes with Windows 10. 
+  * You will need to set things up as instructed [here](https://github.com/CDAT/cdat/wiki/CDAT-under-windows) and then follow the regular instructions for Linux.
+
+## Bypassing firewalls
+
+  * If your institution has tight ssl certificate/security issues try:
+      * `conda config --set ssl_verify false`
+      * `binstar config --set ssl_verify False`
+
+***
+
 ## Installing from environment file
 
 The easiest way to install earlier official stable releases of CDAT is to download the corresponding conda environment using the provided links below.
