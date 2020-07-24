@@ -56,10 +56,11 @@ conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/lab
 #### Saving the environment
 
 After creating the conda environment, you can activate it, and take a snapshot in case you want to replicate the exact environment later on.
- 
-   conda activate cdat
-   conda list --explicit > cdat.8.2.1.rc1.yaml
 
+```
+conda activate cdat
+conda list --explicit > cdat.8.2.1.rc1.yaml
+```
 
 ***
 
