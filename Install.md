@@ -74,13 +74,13 @@ conda activate [your_env]
 Next enter the following line of code:
 
 ```
-python -c "import vcs, MV2; x=vcs.init(); x.open(); x.plot(MV2.array([[1,2,3],[4,5,6]])); x.png("mybox.png")"
+python -c "import vcs, MV2; x=vcs.init(); x.open(); x.plot(MV2.array([[1,2,3],[4,5,6]])); x.png('mybox.png'); exit();"
 ```
 
-Now you can view the saved plot by opening: 'mybox.png'
+After the plot is generated and saved, you can view it by opening 'mybox.png'.
 
 
-If CDAT has not installed correctly, you will get an error. If it has installed correctly you should see the following graph. When you are done looking at the graph, just press "enter" in the command line window and the graph will disappear.
+If CDAT has not installed correctly, you will get an error. If it has installed correctly you should see the following graph:
 
 ![CDAT Installed Correctly Graph](https://cdat.llnl.gov/cdat/vcdat/images/CDAT_Installed_Correctly.png)
 
