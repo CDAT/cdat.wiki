@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [[Documentation]] ▸ **Dashboard, Testing, and Validation**
 
-The CDAT project is tested in CircleCI cloud. We have a workflow that exercises the installation of CDAT packages from cdat/label/nightly and conda-forge channels and run tests on both Linux and MacOS with all the supported python versions.
+The CDAT project is tested in CircleCI cloud. We have a workflow that exercises the installation of CDAT packages from cdat/label/nightly and conda-forge channels and runs tests on both Linux and MacOS with all the supported python versions.
 
 ## Resources
 * [CircleCI CDAT nightly workflow config] (https://github.com/CDAT/cdat_validate_nightly/blob/master/.circleci/config.yml)
