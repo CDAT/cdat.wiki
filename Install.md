@@ -29,6 +29,9 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 
 The latest CDAT Release Candidate supports both _MacOS_ and _Linux_, for **python 3.6**, **3.7** and **3.8**.
 We currently only support running with **libnetcdf mpi_openmpi** or **libnetcdf nompi**.
+If you need to use MPI in the conda environment, you can install CDAT specifying "libnetcdf=*=mpi_openmpi_*". It will install MPI and MPI4py and “libnetcdf with mpi_openmpi”. This enables MPI support in libnetcdf/CDMS2.
+If you do not need MPI, you can install CDAT specifying "libnetcdf=*=nompi_*".
+**NOTE**: We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.rc1.
 
 ### For MacOS:
 ```
