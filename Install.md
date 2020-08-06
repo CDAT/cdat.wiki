@@ -25,37 +25,37 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 
 ***
 
-## Installing latest CDAT - 8.2.1.rc2
+## Installing latest CDAT - 8.2.1
 
-The latest **CDAT Release Candidate** supports both _MacOS_ and _Linux_, for **python 3.6**, **3.7** and **3.8**.
+The latest **CDAT** supports both _MacOS_ and _Linux_, for **python 3.6**, **3.7** and **3.8**.
 We currently only support running with **libnetcdf mpi_openmpi** or **libnetcdf nompi**.
 If you need to use **MPI** in the conda environment, you can install **CDAT** specifying "libnetcdf=*=mpi_openmpi_*". 
 It will install **MPI** and **MPI4py** and “libnetcdf with mpi_openmpi”. This enables MPI support in libnetcdf/CDMS2.
 If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nompi_*".
 
-**NOTE**: We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.rc2.
+**NOTE**: We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
 
 ### For MacOS:
 ```
 # Python 3.7 with libnetcdf mpi_openmpi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1.rc2 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=17.3.9" "python=3.7"
+conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=17.3.9" "python=3.7"
 ```
 Or
 ```
 # Python 3.7 with libnetcdf nompi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1.rc2 cdat "libnetcdf=*=nompi_*" "mesalib=17.3.9" "python=3.7"
+conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=17.3.9" "python=3.7"
 ```
 
 ### For Linux Python:
 
 ```
 # Python 3.7 with libnetcdf mpi_openmpi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1.rc2 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=18.3.1" "python=3.7"
+conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=18.3.1" "python=3.7"
 ```
 Or
 ```
 # Python 3.7 with libnetcdf nompi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1.rc2 cdat "libnetcdf=*=nompi_*" "mesalib=18.3.1" "python=3.7"
+conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=18.3.1" "python=3.7"
 ```
 
 #### Saving the environment
@@ -64,7 +64,7 @@ After creating the conda environment, you can activate it, and take a snapshot i
 
 ```
 conda activate cdat
-conda list --explicit > cdat.8.2.1.rc2.yaml
+conda list --explicit > cdat.8.2.1.yaml
 ```
 
 ***
