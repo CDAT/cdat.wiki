@@ -38,24 +38,24 @@ If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nom
 ### For MacOS:
 ```
 # Python 3.7 with libnetcdf mpi_openmpi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=17.3.9" "python=3.7"
+conda create -y -n cdat -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=17.3.9" "python=3.7"
 ```
 Or
 ```
 # Python 3.7 with libnetcdf nompi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=17.3.9" "python=3.7"
+conda create -y -n cdat -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=17.3.9" "python=3.7"
 ```
 
 ### For Linux Python:
 
 ```
 # Python 3.7 with libnetcdf mpi_openmpi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=18.3.1" "python=3.7"
+conda create -y -n cdat -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=18.3.1" "python=3.7"
 ```
 Or
 ```
 # Python 3.7 with libnetcdf nompi
-conda create -y -n cdat -c conda-forge/label/cdat_dev -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=18.3.1" "python=3.7"
+conda create -y -n cdat -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=nompi_*" "mesalib=18.3.1" "python=3.7"
 ```
 
 #### Saving the environment
