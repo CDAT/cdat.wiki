@@ -8,10 +8,8 @@
 [CDAT Documentation](wiki/Documentation)
 * [[Install]] - Installation instructions for each platform.
 * [Tutorials](https://cdat.llnl.gov/tutorials.html)
-* [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
 * [[Remote server setup for VNC]] - Instructions for setting up VirtualGL and TurboVNC on a remote server
 
 ## Related
-* [Releases Roadmaps](https://github.com/CDAT/cdat/wiki/Roadmap-to-Release)
 * [Use Cases](https://github.com/CDAT/cdat/wiki/Use-Cases)
