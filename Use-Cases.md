@@ -12,7 +12,6 @@
 10. [Interactive Processing](https://github.com/UV-CDAT/uvcdat/wiki/Use-Case-10)
 11. [Time Dependent](https://github.com/UV-CDAT/uvcdat/wiki/Use-Case-11)
 12. [Non-Time Dependent](https://github.com/UV-CDAT/uvcdat/wiki/Use-Case-12)
-13. [Parallelizing CDAT Core Use Cases](https://github.com/UV-CDAT/uvcdat/wikiUses-Cases-For-Parallelizing)
 
 ##Real Life Examples (serial)
 1. [Mike Wehner's examples at NERSC](https://github.com/UV-CDAT/uvcdat/wiki/Embarrassingly-Parallel-Examples-Run-In-Serial)
