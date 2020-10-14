@@ -15,5 +15,4 @@ Within both paradigms, UV-CDAT will provide data-provenance capture and mechanis
 ## Specific Components
 * [[Install]] - How to get UV-CDAT up and running on your system
 * [[System Requirements]] - Runtime dependencies of UV-CDAT
-* [[Developers]] - Git workflow, build process, and other resources for developers
 * [[Dashboard, Testing, and Validation]] - Resources for Administrators and Developers
