@@ -6,7 +6,7 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
   * `conda create -n mycdms2 cdms2 -c conda-forge` will install just the `cdms2` module
   * `conda create -n cdat_lite cdms2 cdutil -c conda-forge` will get you both `cdms2` and `cdutil`.
-  * `conda create -n myvcs vcs -c cdat/label/v81 -c conda-forge` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
+  * `conda create -n myvcs vcs -c cdat/label/v8.2.1 -c conda-forge` will get you the `vcs` module (along with CDMS2, which is one of its dependencies)
 
 ## Conda environment
 
