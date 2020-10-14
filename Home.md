@@ -14,5 +14,4 @@
 
 ## Related
 * [Releases Roadmaps](https://github.com/CDAT/cdat/wiki/Roadmap-to-Release)
-* [What is actually built?](https://github.com/CDAT/cdat/wiki/What-Is-Built)
 * [Use Cases](https://github.com/CDAT/cdat/wiki/Use-Cases)
