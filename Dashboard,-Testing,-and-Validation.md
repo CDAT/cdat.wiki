@@ -3,8 +3,8 @@
 The CDAT project is tested in CircleCI cloud. We have a workflow that exercises the installation of CDAT packages from cdat/label/nightly and conda-forge channels and runs tests on both Linux and MacOS with all the supported python versions.
 
 ## Resources
-* [CircleCI CDAT nightly workflow config] (https://github.com/CDAT/cdat_validate_nightly/blob/master/.circleci/config.yml)
-* [CircleCI CDAT nightly Dashboard] (https://app.circleci.com/pipelines/github/CDAT/cdat_validate_nightly?branch=master)
+* [CircleCI CDAT nightly workflow config] (https://github.com/CDAT/cdat/blob/master/.circleci/config.yml)
+* [CircleCI CDAT nightly Dashboard] (https://app.circleci.com/pipelines/github/CDAT/cdat?branch=master)
 
 ## How it works
 The CircleCI CDAT nightly workflow creates a nightly conda test environment. It installed all CDAT nightly packages pulled from cdat/label/nightly and conda-forge channels. It runs all CDAT test suites, and stores the test artifacts for review. The workflow uses CircleCI matrix to create workflows for Linux and MacOS, all the supported python versions and libnetcdf variants.
@@ -13,7 +13,7 @@ The CircleCI CDAT nightly workflow creates a nightly conda test environment. It 
 
 #### Testdata Repository
 
-The [uvcdat-testdata repository](https://github.com/UV-CDAT/uvcdat-testdata) contains the baseline images for the regression tests. It is cloned by default to `${CMAKE_BINARY_DIR}/uvcdat-testdata`, though this can be configured to use another (possibly shared) location by changing the `UVCDAT_GIT_TESTDATA_DIR` cmake variable.
+The [uvcdat-testdata repository](https://github.com/CDAT/uvcdat-testdata) contains the baseline images for the regression tests. It is cloned by default to `${CMAKE_BINARY_DIR}/uvcdat-testdata`, though this can be configured to use another (possibly shared) location by changing the `UVCDAT_GIT_TESTDATA_DIR` cmake variable.
 
 ##### Fetching/Updating the baseline images
 The "update-testdata" build target (e.g. `make update-testdata`) will:
