@@ -10,7 +10,7 @@ If you're interested in a "cdat-lite", you can install just a few packages inste
 
 ## Conda environment
 
-  * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/v81 -c conda-forge python=3.6 cdat` For Python 2 use: `python=2.7`
+  * `conda create -n [YOUR_ENV_NAME_HERE] -c cdat/label/v8.2.1 -c conda-forge python=3.6 cdat`
   * `conda activate [YOUR_ENV_NAME_HERE]`
   * `conda env list` list your available conda envs
   * `conda create -n [YOUR_ENV_NAME_HERE] --clone ENV` to clone an environment and add to it
