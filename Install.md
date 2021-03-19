@@ -33,11 +33,15 @@ If you need to use **MPI** in the conda environment, you can install **CDAT** sp
 It will install **MPI** and **MPI4py** and “libnetcdf with mpi_openmpi”. This enables MPI support in libnetcdf/CDMS2.
 If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nompi_*".
 
-**NOTE**: We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
+**NOTES**: 
+
+* We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
+* The commands below are run using **bash**, with tcsh there are issues when using the wildcard characters.
+* The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8. 
 
 ### For MacOS:
 ```
-# Python 3.7 with libnetcdf mpi_openmpi
+# Python 3.7 (can replace with 3.6 or 3.7) with libnetcdf mpi_openmpi
 conda create -y -n cdat -c conda-forge -c cdat/label/v8.2.1 cdat "libnetcdf=*=mpi_openmpi_*" "mesalib=17.3.9" "python=3.7"
 ```
 Or
