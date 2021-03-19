@@ -37,7 +37,10 @@ If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nom
 
 * We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
 * The commands below are run using **bash**, with tcsh there are issues when using the wildcard characters.
-* The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8. 
+* The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8.
+* Packages currently included with the CDAT distribution:
+  * cdat_info, cdtime, cdms2, genutil, cdutil, dv3d, vcs, wk, vcsaddons
+  * Packages above are listed in the [Makefile](https://github.com/CDAT/cdat/blob/4244a8fcabb9d62f6977f63a2b250b29414286e4/Makefile#L35)
 
 ### For MacOS:
 ```
