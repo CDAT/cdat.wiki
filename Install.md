@@ -35,8 +35,8 @@ If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nom
 
 **NOTES**: 
 
+* The commands shown below use **_bash_**. **Do not use _tcsh_**, as there are issues when using the wildcard characters to specify the libnetcdf version.
 * We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
-* The commands below are run using **bash**, with tcsh there are issues when using the wildcard characters.
 * The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8.
 * Packages currently included with the CDAT distribution:
   * cdat_info, cdtime, cdms2, genutil, cdutil, dv3d, vcs, wk, vcsaddons
@@ -86,7 +86,7 @@ conda activate [your_env]
 Next enter the following line of code:
 
 ```
-python -c "import vcs, MV2; x=vcs.init(); x.open(); x.plot(MV2.array([[1,2,3],[4,5,6]])); x.png('mybox.png'); exit();"
+python -c "import vcs, MV2; x=vcs.init(); x.open(); x.plot(MV2.array([[1,2,3],[4,5,6]])); x.png('mybox.png');"
 ```
 
 After the plot is generated and saved, you can view it by opening 'mybox.png'.
