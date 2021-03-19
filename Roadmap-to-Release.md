@@ -1,19 +1,12 @@
-##  [3.0](https://github.com/UV-CDAT/uvcdat/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0) ##
-### Due for release: First quarter, 2017 ###
+## Currently CDAT is in **maintenance** and further development is on hold.
 
-* Build System
-  * Windows version (not Linux sub-layer?)
-* Python 3.0
-* vCDAT
-* VCS
-  * Revamp of default setting for prettier plots
-  * log10 axes scaling in VCS
-  * Use newer VTK 2D backend for interactive plots
-  * `images` primary vcs object
-* Potential
-  * [OCGIS](https://github.com/NCPP/ocgis) integration with cdms and vcs
-  * PyVisus integration with cdms
-
+## 8.2.1 ##
+### [Released: August 6th, 2020](https://github.com/CDAT/cdat/releases/tag/v8.2.1)
+## 8.1 ##
+### [Released: March 6th, 2019](https://github.com/CDAT/cdat/releases/tag/v8.1)
+###
+## 8.0 ##
+### [Released: March 28th, 2018](https://github.com/CDAT/cdat/releases/tag/v8.0)
 
 ## 2.12 ##
 ### [Released: September 6th, 2017](https://github.com/UV-CDAT/uvcdat/releases/tag/v2.12) ###
