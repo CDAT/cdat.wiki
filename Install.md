@@ -35,7 +35,7 @@ If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nom
 
 **NOTES**: 
 
-* The commands shown below use **_[bash]_**. **Do not use _[tcsh]_**, as there are issues when using the wildcard characters to specify the libnetcdf version.
+* The commands shown below use **_BASH_**. **Do not use _TCSH_**, as there are issues when using the wildcard characters to specify the libnetcdf version.
 * We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
 * The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8.
 * Packages currently included with the CDAT distribution:
