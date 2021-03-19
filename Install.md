@@ -9,8 +9,8 @@ Support for Windows is also available via the Windows Subsystem for Linux.
 
   * [Anaconda](https://www.continuum.io/) or Miniconda
   * If you didn't let Anaconda or Miniconda prepend the Anaconda<2 or 3> install location to PATH, make sure conda is in your PATH (for more information see the [Anaconda Documentation](https://docs.anaconda.com/anaconda/user-guide/faq/#installing-anaconda)). Assuming Ananconda is installed in ${HOME}/anaconda:
-      * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [ba]sh
-      * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [t]csh
+      * `export PATH=${HOME}/anaconda/bin:${PATH}` # for [bash]
+      * `setenv PATH ${HOME}/anaconda/bin:${PATH}` # for [tcsh]
   * Make sure you have nothing left over from an old CDAT installation in your `PATH`/`PYTHONPATH`,`LD_LIBRARY_PATH` etc...
 
 ## Windows Specific Requirements
@@ -35,7 +35,7 @@ If you do not need **MPI**, you can install **CDAT** specifying "libnetcdf=*=nom
 
 **NOTES**: 
 
-* The commands shown below use **_bash_**. **Do not use _tcsh_**, as there are issues when using the wildcard characters to specify the libnetcdf version.
+* The commands shown below use **_[bash]_**. **Do not use _[tcsh]_**, as there are issues when using the wildcard characters to specify the libnetcdf version.
 * We run into some issues when we have an environment with libnetcdf mpi_mpich variant, hence we leave it out from CDAT 8.2.1.
 * The commands below are using python 3.7, but python 3.6 or 3.8 can be specified instead. Just replace python=3.7 with python=3.6 or python=3.8.
 * Packages currently included with the CDAT distribution:
